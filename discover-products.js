@@ -47,10 +47,14 @@ const START_PAGES = [
 ];
 
 // ── Sicherheitsgrenzen ──
-const MAX_DEPTH = 1;          // wie viele Klick-Ebenen tief maximal gefolgt wird (vorerst niedrig für Test)
-const MAX_PAGES_TOTAL = 6;    // absolute Obergrenze an besuchten Seiten (vorerst niedrig für Test, siehe README)
-const MAX_PRODUCTS_TOTAL = 300; // Sicherheitsgrenze für gesammelte Produkt-URLs
-const DELAY_MS = 2000;        // Wartezeit zwischen Seitenaufrufen – schont den Server
+// Deutlich erhöht, nachdem sich gezeigt hat, dass die Website zuverlässig
+// und schnell antwortet (realer Testlauf: 2:52 Min. Gesamtdauer). Damit
+// kann jetzt ein Großteil des Kategoriebaums erfasst werden, statt nur
+// einer Handvoll Seiten wie beim vorsichtigen Erstversuch.
+const MAX_DEPTH = 2;           // 2 Klick-Ebenen tief (Kategorie → Unterkategorie)
+const MAX_PAGES_TOTAL = 150;   // bis zu 150 besuchte Seiten insgesamt
+const MAX_PRODUCTS_TOTAL = 5000; // Sicherheitsgrenze für gesammelte Produkt-URLs (Obergrenze, kein Ziel)
+const DELAY_MS = 2000;        // Wartezeit zwischen Seitenaufrufen – schont den Server (bewusst unverändert)
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 
