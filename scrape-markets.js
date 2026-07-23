@@ -37,12 +37,33 @@ const STORES = require("./stores.config.js");
 
 // ── Hier die Produkt-URLs eintragen: jeweils mit dem passenden Markt-
 //    Schlüssel aus stores.config.js (z.B. "aldi", "edeka", "rewe", ...) ──
-const PRODUCTS_TO_SCRAPE = [
+const PRODUCTS_TO_SCRAPE_MANUAL = [
   { store: "aldi", url: "https://www.aldi-nord.de/produkt/oesterreichische-kaesespezialitaet-9319.html" },
   // Weitere Produkte hier ergänzen, z.B.:
   // { store: "kaufland", url: "https://www.kaufland.de/produkt/....html" },
   // { store: "rewe", url: "https://shop.rewe.de/p/....html" },
 ];
+
+// Zusätzlich automatisch entdeckte Produkt-URLs einlesen, falls vorhanden
+// (siehe discover-products.js). Manuell eingetragene und automatisch
+// entdeckte URLs werden zusammengeführt und dedupliziert.
+function loadDiscoveredProducts() {
+  try {
+    const raw = fs.readFileSync("product-urls.json", "utf-8");
+    const list = JSON.parse(raw);
+    console.log(`ℹ️  ${list.length} automatisch entdeckte Produkt-URL(s) aus product-urls.json geladen.`);
+    return list;
+  } catch {
+    return []; // Datei existiert nicht oder ist ungültig – einfach ignorieren
+  }
+}
+const discovered = loadDiscoveredProducts();
+const seenUrls = new Set();
+const PRODUCTS_TO_SCRAPE = [...PRODUCTS_TO_SCRAPE_MANUAL, ...discovered].filter(p => {
+  if (seenUrls.has(p.url)) return false;
+  seenUrls.add(p.url);
+  return true;
+});
 
 const DELAY_MS = 3000; // Wartezeit zwischen Abrufen – schont die Server
 
@@ -172,6 +193,7 @@ async function scrapeProduct(page, storeKey, url) {
 }
 
 async function main() {
+  console.log(`📋 ${PRODUCTS_TO_SCRAPE.length} Produkt(e) insgesamt zu scrapen (manuell + automatisch entdeckt).`);
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({
     userAgent:
