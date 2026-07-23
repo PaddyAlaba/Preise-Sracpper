@@ -67,10 +67,17 @@ const mergedProducts = [...PRODUCTS_TO_SCRAPE_MANUAL, ...discovered].filter(p =>
 
 // Feste Obergrenze: verhindert, dass ein einzelner Lauf zu viele Produkte
 // abarbeitet und dadurch das Zeitlimit des GitHub-Actions-Jobs sprengt.
-// Bei DELAY_MS=3000 + max. 20s Zeitlimit pro Seite passen ca. 15 Produkte
-// sicher in das 10-Minuten-Zeitlimit des Workflow-Schritts. Die Auswahl,
-// WELCHE Produkte pro Lauf drankommen (neue zuerst), passiert in main().
-const MAX_PRODUCTS_PER_RUN = 15;
+// Erhöht auf Basis eines echten Laufs (2:52 Min. Gesamtdauer statt der
+// vorsichtig kalkulierten ~18 Min.) – die meisten Seiten laden in der
+// Praxis in wenigen Sekunden, nicht im Worst-Case-Zeitlimit von 20s.
+// Sicherheitsrechnung für den ungünstigsten Fall (alle Seiten scheitern
+// am vollen Zeitlimit): 50 × (20s Zeitlimit + 3s DELAY_MS) ≈ 19 Min. –
+// passt sicher in das angepasste 22-Minuten-Zeitlimit unten (scrape.yml).
+// DELAY_MS (Wartezeit ZWISCHEN Anfragen) bleibt bewusst unverändert – das
+// ist eine Frage der Rücksicht gegenüber dem Server, keine Frage der
+// Geschwindigkeit unseres Skripts. Die Auswahl, WELCHE Produkte pro Lauf
+// drankommen (neue zuerst), passiert in main().
+const MAX_PRODUCTS_PER_RUN = 50;
 
 const DELAY_MS = 3000; // Wartezeit zwischen Abrufen – schont die Server
 
