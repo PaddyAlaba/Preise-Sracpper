@@ -26,7 +26,7 @@ on:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     permissions:
       contents: write   # nötig, damit der Job die Ergebnis-Datei zurück committen darf
 
@@ -44,14 +44,15 @@ jobs:
 
       - name: Playwright-Browser installieren
         run: npx playwright install --with-deps chromium
+
       - name: Produkt-URLs entdecken (Kategorieseiten durchsuchen)
         run: node discover-products.js
-        timeout-minutes: 5
-        continue-on-error: true
-        
+        continue-on-error: true  # falls keine Kategorieseiten konfiguriert sind, soll das den Lauf nicht abbrechen
+        timeout-minutes: 5        # eigenes Zeitlimit – blockiert nicht den ganzen restlichen Lauf
+
       - name: Scraper ausführen
         run: node scrape-markets.js
-        timeout-minutes: 10
+        timeout-minutes: 22
 
       - name: In FoCoSm-Format umwandeln
         run: node convert-to-focosm.js
