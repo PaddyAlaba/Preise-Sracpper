@@ -47,10 +47,10 @@ const START_PAGES = [
 ];
 
 // ── Sicherheitsgrenzen ──
-const MAX_DEPTH = 2;          // wie viele Klick-Ebenen tief maximal gefolgt wird
-const MAX_PAGES_TOTAL = 30;   // absolute Obergrenze an besuchten Seiten (über alle Startseiten hinweg)
+const MAX_DEPTH = 1;          // wie viele Klick-Ebenen tief maximal gefolgt wird (vorerst niedrig für Test)
+const MAX_PAGES_TOTAL = 6;    // absolute Obergrenze an besuchten Seiten (vorerst niedrig für Test, siehe README)
 const MAX_PRODUCTS_TOTAL = 300; // Sicherheitsgrenze für gesammelte Produkt-URLs
-const DELAY_MS = 2500;        // Wartezeit zwischen Seitenaufrufen – schont den Server
+const DELAY_MS = 2000;        // Wartezeit zwischen Seitenaufrufen – schont den Server
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 
@@ -84,21 +84,17 @@ function classify(storeKey, href) {
 async function visitPage(page, url) {
   // "networkidle" scheitert auf vielen modernen Seiten, weil Tracking-/
   // Analytics-Skripte dauerhaft im Hintergrund kommunizieren und die Seite
-  // nie komplett zur Ruhe kommt. "domcontentloaded" ist robuster – wir
-  // warten danach zusätzlich manuell, damit das JavaScript (React/Vue o.ä.)
-  // Zeit hat, die eigentlichen Inhalte nachzuladen.
-  try {
-    await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
-  } catch (err) {
-    // Letzter Versuch mit der einfachsten Bedingung, falls auch das scheitert
-    console.log(`    ⚠️  domcontentloaded fehlgeschlagen (${err.message}), versuche "load" …`);
-    await page.goto(url, { waitUntil: "load", timeout: 45000 });
-  }
-  await page.waitForTimeout(2500); // Zeit für clientseitiges Nachladen der Inhalte
+  // nie komplett zur Ruhe kommt. "domcontentloaded" ist robuster.
+  // WICHTIG: nur EIN Versuch mit kurzem Zeitlimit (15s) – schlägt eine Seite
+  // fehl, geben wir schnell auf, statt fast das gesamte Zeitbudget mit
+  // wiederholten langen Versuchen auf einer einzigen, evtl. blockierten
+  // Seite zu verbrennen (siehe Hinweis zu möglichem Bot-Schutz in der README).
+  await page.goto(url, { waitUntil: "domcontentloaded", timeout: 15000 });
+  await page.waitForTimeout(2000); // Zeit für clientseitiges Nachladen der Inhalte
   // Ein paar Mal scrollen, falls Inhalte per "Infinite Scroll" nachladen
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 3; i++) {
     await page.mouse.wheel(0, 2000);
-    await page.waitForTimeout(600);
+    await page.waitForTimeout(500);
   }
   return page.evaluate(() => Array.from(document.querySelectorAll("a[href]")).map(a => a.href));
 }
