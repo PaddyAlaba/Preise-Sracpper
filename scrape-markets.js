@@ -59,11 +59,18 @@ function loadDiscoveredProducts() {
 }
 const discovered = loadDiscoveredProducts();
 const seenUrls = new Set();
-const PRODUCTS_TO_SCRAPE = [...PRODUCTS_TO_SCRAPE_MANUAL, ...discovered].filter(p => {
+const mergedProducts = [...PRODUCTS_TO_SCRAPE_MANUAL, ...discovered].filter(p => {
   if (seenUrls.has(p.url)) return false;
   seenUrls.add(p.url);
   return true;
 });
+
+// Feste Obergrenze: verhindert, dass ein einzelner Lauf zu viele Produkte
+// abarbeitet und dadurch das Zeitlimit des GitHub-Actions-Jobs sprengt.
+// Bei DELAY_MS=3000 + max. 20s Zeitlimit pro Seite passen ca. 15 Produkte
+// sicher in das 10-Minuten-Zeitlimit des Workflow-Schritts. Die Auswahl,
+// WELCHE Produkte pro Lauf drankommen (neue zuerst), passiert in main().
+const MAX_PRODUCTS_PER_RUN = 15;
 
 const DELAY_MS = 3000; // Wartezeit zwischen Abrufen – schont die Server
 
@@ -169,8 +176,14 @@ async function scrapeProduct(page, storeKey, url) {
     console.log(`  ⚠️  Dieser Markt ist als "unclear" markiert – Angebote evtl. nur als Prospekt-Bild/PDF verfügbar.`);
   }
 
-  await page.goto(url, { waitUntil: "networkidle", timeout: 30000 });
-  await page.waitForTimeout(1500); // spät nachladende Widgets abwarten
+  // "networkidle" kann bei Seiten mit dauerhaften Hintergrundverbindungen
+  // (Tracking/Analytics) in einen Timeout laufen, obwohl die Seite längst
+  // sichtbar geladen ist. "domcontentloaded" ist robuster. Nur EIN Versuch
+  // mit moderatem Zeitlimit – bei vielen Produkten in der Liste würde ein
+  // zweiter, langer Rückfallversuch pro fehlgeschlagener Seite das
+  // Gesamt-Zeitbudget des Workflows schnell sprengen (siehe README).
+  await page.goto(url, { waitUntil: "domcontentloaded", timeout: 20000 });
+  await page.waitForTimeout(2000); // spät nachladende Widgets abwarten
 
   const extractFn = buildExtractorScript();
   const data = await page.evaluate(
@@ -192,8 +205,46 @@ async function scrapeProduct(page, storeKey, url) {
   };
 }
 
+// Bereits vorhandene Ergebnisse laden (falls von einem früheren Lauf vorhanden),
+// damit der Katalog sich über mehrere automatische Läufe hinweg aufbaut,
+// statt bei jedem Lauf komplett neu bei 0 anzufangen.
+function loadExistingResults() {
+  try {
+    const raw = fs.readFileSync("markt-produkte.json", "utf-8");
+    const list = JSON.parse(raw);
+    console.log(`ℹ️  ${list.length} Ergebnis(se) aus einem vorherigen Lauf geladen.`);
+    return list;
+  } catch {
+    return [];
+  }
+}
+
 async function main() {
-  console.log(`📋 ${PRODUCTS_TO_SCRAPE.length} Produkt(e) insgesamt zu scrapen (manuell + automatisch entdeckt).`);
+  const existing = loadExistingResults();
+  const existingByUrl = new Map(existing.map(r => [r.url, r]));
+
+  // Priorisierung für diesen Lauf: Produkte, die NOCH NIE erfolgreich
+  // ausgelesen wurden (kein Preis bekannt), kommen zuerst dran – so wächst
+  // der Katalog Lauf für Lauf, statt immer nur dieselben ersten Einträge zu
+  // wiederholen. Ist noch Kapazität übrig, werden zusätzlich die am
+  // längsten nicht mehr aktualisierten bekannten Produkte aufgefrischt.
+  const neverScraped = mergedProducts.filter(p => {
+    const prev = existingByUrl.get(p.url);
+    return !prev || prev.error || !prev.price;
+  });
+  const alreadyKnown = mergedProducts.filter(p => {
+    const prev = existingByUrl.get(p.url);
+    return prev && !prev.error && prev.price;
+  }).sort((a, b) => {
+    const ta = new Date(existingByUrl.get(a.url)?.scrapedAt || 0).getTime();
+    const tb = new Date(existingByUrl.get(b.url)?.scrapedAt || 0).getTime();
+    return ta - tb; // am längsten nicht aktualisiert zuerst
+  });
+
+  const batch = [...neverScraped, ...alreadyKnown].slice(0, MAX_PRODUCTS_PER_RUN);
+  console.log(`📋 ${mergedProducts.length} Produkt(e) insgesamt bekannt (manuell + entdeckt), ${neverScraped.length} davon noch nie erfolgreich ausgelesen.`);
+  console.log(`📋 Dieser Lauf verarbeitet ${batch.length} Produkt(e) (Obergrenze: ${MAX_PRODUCTS_PER_RUN} pro Lauf, siehe MAX_PRODUCTS_PER_RUN).`);
+
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({
     userAgent:
@@ -203,26 +254,31 @@ async function main() {
   });
   const page = await context.newPage();
 
-  const results = [];
-  for (const { store, url } of PRODUCTS_TO_SCRAPE) {
+  const newResults = [];
+  for (const { store, url } of batch) {
     try {
       const data = await scrapeProduct(page, store, url);
-      results.push(data);
+      newResults.push(data);
       console.log(
         `  ✓ Preis: ${data.price ?? "— nicht gefunden —"} | Sorten: ${data.variants.length} | Lagerhinweis: ${data.storage ?? "—"}`
       );
     } catch (err) {
       console.error(`  ✗ Fehler bei ${url}:`, err.message);
-      results.push({ store, url, error: err.message, scrapedAt: new Date().toISOString() });
+      newResults.push({ store, url, error: err.message, scrapedAt: new Date().toISOString() });
     }
     await sleep(DELAY_MS);
   }
 
   await browser.close();
 
+  // Neue Ergebnisse mit den bisherigen zusammenführen (nach URL) – alte
+  // Einträge, die in diesem Lauf nicht erneut besucht wurden, bleiben erhalten.
+  for (const r of newResults) existingByUrl.set(r.url, r);
+  const results = [...existingByUrl.values()];
+
   fs.writeFileSync("markt-produkte.json", JSON.stringify(results, null, 2), "utf-8");
   const ok = results.filter(r => !r.error && r.price).length;
-  console.log(`\n✅ Fertig. ${ok}/${results.length} Produkte mit Preis gefunden → markt-produkte.json`);
+  console.log(`\n✅ Fertig. ${ok}/${results.length} Produkte insgesamt mit Preis im Katalog (${newResults.length} in diesem Lauf aktualisiert) → markt-produkte.json`);
   if (ok < results.length) {
     console.log(`ℹ️  Bei den übrigen ${results.length - ok} fehlen Daten – Selektoren in stores.config.js prüfen (siehe README.md).`);
   }
