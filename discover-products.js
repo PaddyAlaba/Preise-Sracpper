@@ -82,8 +82,19 @@ function classify(storeKey, href) {
 }
 
 async function visitPage(page, url) {
-  await page.goto(url, { waitUntil: "networkidle", timeout: 30000 });
-  await page.waitForTimeout(1200);
+  // "networkidle" scheitert auf vielen modernen Seiten, weil Tracking-/
+  // Analytics-Skripte dauerhaft im Hintergrund kommunizieren und die Seite
+  // nie komplett zur Ruhe kommt. "domcontentloaded" ist robuster – wir
+  // warten danach zusätzlich manuell, damit das JavaScript (React/Vue o.ä.)
+  // Zeit hat, die eigentlichen Inhalte nachzuladen.
+  try {
+    await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
+  } catch (err) {
+    // Letzter Versuch mit der einfachsten Bedingung, falls auch das scheitert
+    console.log(`    ⚠️  domcontentloaded fehlgeschlagen (${err.message}), versuche "load" …`);
+    await page.goto(url, { waitUntil: "load", timeout: 45000 });
+  }
+  await page.waitForTimeout(2500); // Zeit für clientseitiges Nachladen der Inhalte
   // Ein paar Mal scrollen, falls Inhalte per "Infinite Scroll" nachladen
   for (let i = 0; i < 4; i++) {
     await page.mouse.wheel(0, 2000);
