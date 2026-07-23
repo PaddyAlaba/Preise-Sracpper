@@ -1,0 +1,18 @@
+[
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/oesterreichische-kaesespezialitaet-9319.html",
+    "scrapedAt": "2026-07-23T14:07:33.628Z",
+    "storeStatus": "unverified",
+    "title": "Österreichische Käsespezialität",
+    "price": "MILSANIÖsterreichische KäsespezialitätAm Stück; verschiedene Sorten und Gewichte2.49Packungkg = 13.83 / 12.45Gekühltes Produkt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/9319_27_2026_alpengoesterkaesespez_on_comp_110626_154156?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [
+      "Alter Tiroler, 180 g",
+      "Tiroler Bergzirler, 200 g",
+      "Tiroler Felsenkaiser, 200 g"
+    ],
+    "storage": "Gekühltes Produkt"
+  }
+]
