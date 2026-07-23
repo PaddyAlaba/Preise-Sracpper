@@ -97,6 +97,17 @@ function buildExtractorScript() {
       );
       price = text(cand);
     }
+    // Bereinigung: Falls der Selektor eine ganze Produktkarte statt nur den
+    // Preis getroffen hat (z.B. "...2.49Packungkg = 13.83 / 12.45..."),
+    // den eigentlichen Verkaufspreis herausfiltern. Erkennungsmuster: eine
+    // Zahl mit 2 Nachkommastellen, direkt gefolgt von einem Mengen-/
+    // Verpackungswort (Packung, Stück, Beutel, Flasche, Dose, Glas) –
+    // das unterscheidet den Verkaufspreis vom separat angegebenen
+    // Grundpreis (z.B. "13.83/kg"), der KEIN solches Wort direkt danach hat.
+    if (price && price.length > 12) {
+      const m = price.match(/(\d+[.,]\d{2})\s*(?=Packung|Stück|St\.|Beutel|Flasche|Dose|Glas|Becher)/);
+      if (m) price = m[1].replace(".", ",") + " €";
+    }
 
     // BILD
     let imgEl = firstMatch(selectors.image) || firstMatch(fallback.image);
