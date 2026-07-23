@@ -1,0 +1,189 @@
+/**
+ * discover-products.js
+ * ─────────────────────────────────────────────────────────────────────
+ * Findet automatisch Produkt-URLs, ausgehend von EINER Startseite (z.B.
+ * einer obersten Übersichtsseite wie "sortiment.html"). Anders als eine
+ * einzelne Seite abzugrasen, folgt dieses Skript auch Links zu vermuteten
+ * UNTERKATEGORIEN – bis zu einer einstellbaren Tiefe (siehe MAX_DEPTH).
+ *
+ * WIE ES FUNKTIONIERT (Breitensuche mit Sicherheitsgrenzen):
+ *   1. Startseite öffnen (z.B. "sortiment.html")
+ *   2. Alle Links darauf einsammeln, in zwei Töpfe sortieren:
+ *      a) sieht aus wie eine PRODUKT-Seite  → direkt merken
+ *      b) sieht aus wie eine KATEGORIE-Seite → merken, um sie als
+ *         Nächstes ebenfalls zu besuchen (bis MAX_DEPTH erreicht ist)
+ *   3. Schritt 2 wiederholen für jede gefundene Unterkategorie-Seite,
+ *      bis entweder MAX_DEPTH erreicht ist oder MAX_PAGES_TOTAL Seiten
+ *      besucht wurden (Sicherheitsgrenze!)
+ *
+ * ⚠️ WARUM DIE SICHERHEITSGRENZEN WICHTIG SIND:
+ * Ohne Begrenzung könnte ein rekursiver Crawler theoretisch die halbe
+ * Website abgrasen – das wäre weder fair gegenüber dem Server noch in
+ * unserem Sinne (siehe Hinweise zu Nutzungsbedingungen in der README).
+ * MAX_PAGES_TOTAL und MAX_DEPTH sorgen dafür, dass der Lauf überschaubar
+ * bleibt. Erhöhe sie nur bewusst und moderat.
+ *
+ * ⚠️ Die Muster, an denen "Produkt-Seite" vs. "Kategorie-Seite" erkannt
+ * werden (PRODUCT_LINK_PATTERNS / CATEGORY_LINK_PATTERNS), sind
+ * ungetestete Vermutungen – ich (Claude) konnte die Website-Struktur
+ * nicht selbst einsehen. Nach dem ersten Lauf prüfen und ggf. anpassen
+ * (siehe README.md, Abschnitt "Selektoren/Muster anpassen").
+ *
+ * AUSFÜHRUNG:
+ *   node discover-products.js
+ *
+ * Ergebnis: product-urls.json – wird von scrape-markets.js automatisch
+ * mitgelesen.
+ * ─────────────────────────────────────────────────────────────────────
+ */
+
+const { chromium } = require("playwright");
+const fs = require("fs");
+const STORES = require("./stores.config.js");
+
+// ── Startseite(n) eintragen – z.B. eine oberste Übersichtsseite ──
+const START_PAGES = [
+  { store: "aldi", url: "https://www.aldi-nord.de/sortiment.html" },
+];
+
+// ── Sicherheitsgrenzen ──
+const MAX_DEPTH = 2;          // wie viele Klick-Ebenen tief maximal gefolgt wird
+const MAX_PAGES_TOTAL = 30;   // absolute Obergrenze an besuchten Seiten (über alle Startseiten hinweg)
+const MAX_PRODUCTS_TOTAL = 300; // Sicherheitsgrenze für gesammelte Produkt-URLs
+const DELAY_MS = 2500;        // Wartezeit zwischen Seitenaufrufen – schont den Server
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+// Muster für Produkt-Seiten (wie in scrape-markets.js/stores.config.js verwendet)
+const PRODUCT_LINK_PATTERNS = {
+  aldi: /\/produkt\/.+\.html$/,
+  aldi_s: /\/produkte\/.+\.html$/,
+  kaufland: /\/produkt\/.+/,
+  dm: /\/p\d+\.html$/,
+  rossmann: /\/p\/.+/,
+  rewe: /\/p\/.+/,
+};
+
+// Muster für (vermutete) Kategorie-/Unterkategorie-Seiten – bewusst weiter
+// gefasst, da wir nicht wissen, wie genau Unterkategorien benannt sind.
+// Schließt Produkt-URLs aus, damit nichts doppelt eingeordnet wird.
+const CATEGORY_LINK_PATTERNS = {
+  aldi: /aldi-nord\.de\/(sortiment|kategorie|c\/).+/,
+  aldi_s: /aldi-sued\.de\/(sortiment|kategorie|c\/).+/,
+  kaufland: /kaufland\.de\/(kategorie|c\/).+/,
+};
+
+function classify(storeKey, href) {
+  const productPattern = PRODUCT_LINK_PATTERNS[storeKey];
+  const categoryPattern = CATEGORY_LINK_PATTERNS[storeKey];
+  if (productPattern && productPattern.test(href)) return "product";
+  if (categoryPattern && categoryPattern.test(href)) return "category";
+  return null;
+}
+
+async function visitPage(page, url) {
+  await page.goto(url, { waitUntil: "networkidle", timeout: 30000 });
+  await page.waitForTimeout(1200);
+  // Ein paar Mal scrollen, falls Inhalte per "Infinite Scroll" nachladen
+  for (let i = 0; i < 4; i++) {
+    await page.mouse.wheel(0, 2000);
+    await page.waitForTimeout(600);
+  }
+  return page.evaluate(() => Array.from(document.querySelectorAll("a[href]")).map(a => a.href));
+}
+
+async function crawlFromStartPage(page, storeKey, startUrl, stats) {
+  const productUrls = new Set();
+  const visitedPages = new Set();
+  let frontier = [{ url: startUrl, depth: 0 }];
+
+  while (frontier.length > 0) {
+    if (stats.pagesVisited >= MAX_PAGES_TOTAL) {
+      console.log(`  ⛔ Sicherheitsgrenze erreicht (${MAX_PAGES_TOTAL} Seiten insgesamt) – breche Suche ab.`);
+      break;
+    }
+    if (productUrls.size >= MAX_PRODUCTS_TOTAL) {
+      console.log(`  ⛔ Sicherheitsgrenze erreicht (${MAX_PRODUCTS_TOTAL} Produkte) – breche Suche ab.`);
+      break;
+    }
+
+    const { url, depth } = frontier.shift();
+    if (visitedPages.has(url)) continue;
+    visitedPages.add(url);
+    stats.pagesVisited++;
+
+    console.log(`  ${"  ".repeat(depth)}→ (Ebene ${depth}) ${url}`);
+    let links;
+    try {
+      links = await visitPage(page, url);
+    } catch (err) {
+      console.log(`  ${"  ".repeat(depth)}✗ Fehler: ${err.message}`);
+      continue;
+    }
+    await sleep(DELAY_MS);
+
+    const uniqueLinks = [...new Set(links)];
+    let foundProducts = 0, foundCategories = 0;
+    for (const href of uniqueLinks) {
+      const kind = classify(storeKey, href);
+      if (kind === "product" && !productUrls.has(href)) {
+        productUrls.add(href);
+        foundProducts++;
+      } else if (kind === "category" && depth < MAX_DEPTH && !visitedPages.has(href)) {
+        frontier.push({ url: href, depth: depth + 1 });
+        foundCategories++;
+      }
+    }
+    console.log(`  ${"  ".repeat(depth)}  ✓ ${foundProducts} Produkt-Link(s), ${foundCategories} weitere Kategorie-Link(s) gefunden`);
+  }
+
+  return [...productUrls];
+}
+
+async function main() {
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({
+    userAgent:
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    locale: "de-DE",
+  });
+  const page = await context.newPage();
+
+  const stats = { pagesVisited: 0 };
+  let allFound = [];
+
+  for (const { store, url } of START_PAGES) {
+    const storeInfo = STORES[store];
+    console.log(`\n📂 [${storeInfo?.name || store}] Starte Suche ab: ${url}`);
+    if (!PRODUCT_LINK_PATTERNS[store]) {
+      console.log(`  ⚠️  Kein Produkt-Muster für "${store}" hinterlegt – überspringe.`);
+      continue;
+    }
+    if (!CATEGORY_LINK_PATTERNS[store]) {
+      console.log(`  ℹ️  Kein Kategorie-Muster für "${store}" hinterlegt – es wird NUR die Startseite selbst durchsucht (keine Unterkategorien).`);
+    }
+    const found = await crawlFromStartPage(page, store, url, stats);
+    console.log(`  ✅ Insgesamt ${found.length} Produkt-URL(s) für "${storeInfo?.name || store}" gefunden.`);
+    allFound = allFound.concat(found.map(u => ({ store, url: u })));
+  }
+
+  await browser.close();
+
+  const seen = new Set();
+  const deduped = allFound.filter(p => {
+    const key = p.store + "|" + p.url;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+
+  fs.writeFileSync("product-urls.json", JSON.stringify(deduped, null, 2), "utf-8");
+  console.log(`\n✅ Fertig. ${deduped.length} eindeutige Produkt-URLs gefunden (${stats.pagesVisited} Seiten besucht) → product-urls.json`);
+  console.log("   Als Nächstes: node scrape-markets.js (liest product-urls.json automatisch mit ein)");
+}
+
+main().catch(err => {
+  console.error("Unerwarteter Fehler:", err);
+  process.exit(1);
+});
