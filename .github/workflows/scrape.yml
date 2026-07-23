@@ -44,7 +44,10 @@ jobs:
 
       - name: Playwright-Browser installieren
         run: npx playwright install --with-deps chromium
-
+      - name: Produkt-URLs entdecken (Kategorieseiten durchsuchen)
+        run: node discover-products.js
+        continue-on-error: true
+        
       - name: Scraper ausführen
         run: node scrape-markets.js
 
@@ -55,7 +58,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add markt-produkte.json focosm-snippet.txt
+          git add markt-produkte.json focosm-snippet.txt product-urls.json
           # Nur committen, wenn sich tatsächlich etwas geändert hat
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           git push
