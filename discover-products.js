@@ -43,7 +43,26 @@ const STORES = require("./stores.config.js");
 
 // ── Startseite(n) eintragen – z.B. eine oberste Übersichtsseite ──
 const START_PAGES = [
-  { store: "aldi", url: "https://www.aldi-nord.de/sortiment.html" },
+  { store: "aldi",      url: "https://www.aldi-nord.de/sortiment.html" },          // ✅ bestätigt funktionierend
+  { store: "aldi_s",    url: "https://www.aldi-sued.de/sortiment.html" },          // Vermutung nach demselben Muster wie Aldi Nord
+  { store: "kaufland",  url: "https://www.kaufland.de/angebote/" },
+  { store: "rewe",      url: "https://www.rewe.de/angebote/" },
+  { store: "dm",        url: "https://www.dm.de/angebote/" },
+  { store: "rossmann",  url: "https://www.rossmann.de/de/angebote.html" },
+  { store: "edeka",     url: "https://www.edeka.de/angebote/" },
+  { store: "netto",     url: "https://www.netto-online.de/angebote/" },
+  { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
+  { store: "penny",     url: "https://www.penny.de/angebote" },
+  { store: "norma",     url: "https://www.norma-online.de/de/angebote/" },
+  { store: "globus",    url: "https://www.globus.de/angebote/" },
+  { store: "famila",    url: "https://www.famila.de/angebote/" },
+  { store: "marktkauf", url: "https://www.marktkauf.de/angebote/" },
+  { store: "nahkauf",   url: "https://www.nahkauf.de/angebote/" },
+  { store: "denns",     url: "https://www.biomarkt.de/angebote/" },
+  { store: "mueller",   url: "https://www.mueller.de/angebote/" },
+  // "real" bewusst ausgelassen: real.de existiert seit 2021 nicht mehr
+  // eigenständig, sondern leitet zu kaufland.de weiter (siehe stores.config.js,
+  // status "defunct") – wird bereits über den "kaufland"-Eintrag abgedeckt.
 ];
 
 // ── Sicherheitsgrenzen ──
@@ -52,20 +71,39 @@ const START_PAGES = [
 // kann jetzt ein Großteil des Kategoriebaums erfasst werden, statt nur
 // einer Handvoll Seiten wie beim vorsichtigen Erstversuch.
 const MAX_DEPTH = 2;           // 2 Klick-Ebenen tief (Kategorie → Unterkategorie)
-const MAX_PAGES_TOTAL = 150;   // bis zu 150 besuchte Seiten insgesamt
+const MAX_PAGES_TOTAL = 150;   // bis zu 150 besuchte Seiten insgesamt (alle Märkte zusammen)
+const MAX_PAGES_PER_STORE = 15; // zusätzlich: max. Seiten PRO Markt, damit bei 17 Märkten
+                                 // nicht die ersten paar (z.B. Aldi) das gesamte Budget
+                                 // aufbrauchen und die übrigen Märkte gar nicht drankommen
 const MAX_PRODUCTS_TOTAL = 5000; // Sicherheitsgrenze für gesammelte Produkt-URLs (Obergrenze, kein Ziel)
 const DELAY_MS = 2000;        // Wartezeit zwischen Seitenaufrufen – schont den Server (bewusst unverändert)
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 
-// Muster für Produkt-Seiten (wie in scrape-markets.js/stores.config.js verwendet)
+// Muster für Produkt-Seiten (wie in scrape-markets.js/stores.config.js verwendet).
+// ⚠️ Für alle Märkte außer ALDI Nord sind das UNGETESTETE VERMUTUNGEN nach
+// üblichen Mustern – erwarte, dass viele davon beim ersten Lauf 0 Treffer
+// liefern und angepasst werden müssen (siehe README, Abschnitt "Selektoren
+// anpassen"). Generische Fallback-Muster (z.B. "/produkt/", "/p/", "/artikel/")
+// decken oft mehrere Plattformen gleichzeitig ab.
 const PRODUCT_LINK_PATTERNS = {
-  aldi: /\/produkt\/.+\.html$/,
-  aldi_s: /\/produkte\/.+\.html$/,
+  aldi: /\/produkt\/.+\.html$/,                    // ✅ bestätigt funktionierend
+  aldi_s: /\/produkt\/.+\.html$/,                  // Vermutung: dieselbe Struktur wie Aldi Nord
   kaufland: /\/produkt\/.+/,
   dm: /\/p\d+\.html$/,
   rossmann: /\/p\/.+/,
   rewe: /\/p\/.+/,
+  edeka: /\/(produkte|artikel)\/.+/,
+  netto: /\/(produkt|artikel)\/.+/,
+  lidl: /\/p\/.+/,
+  penny: /\/(produkt|artikel)\/.+/,
+  norma: /\/(produkt|artikel)\/.+/,
+  globus: /\/(produkt|artikel)\/.+/,
+  famila: /\/(produkt|artikel)\/.+/,
+  marktkauf: /\/(produkt|artikel)\/.+/,
+  nahkauf: /\/(produkt|artikel)\/.+/,
+  denns: /\/(produkt|artikel)\/.+/,
+  mueller: /\/p\/.+/,
 };
 
 // Muster für (vermutete) Kategorie-/Unterkategorie-Seiten – bewusst weiter
@@ -74,7 +112,21 @@ const PRODUCT_LINK_PATTERNS = {
 const CATEGORY_LINK_PATTERNS = {
   aldi: /aldi-nord\.de\/(sortiment|kategorie|c\/).+/,
   aldi_s: /aldi-sued\.de\/(sortiment|kategorie|c\/).+/,
-  kaufland: /kaufland\.de\/(kategorie|c\/).+/,
+  kaufland: /kaufland\.de\/(kategorie|c\/|angebote).+/,
+  rewe: /rewe\.de\/(angebote|kategorie|c\/).+/,
+  dm: /dm\.de\/(angebote|kategorie|c\/).+/,
+  rossmann: /rossmann\.de\/(angebote|kategorie|c\/).+/,
+  edeka: /edeka\.de\/(angebote|kategorie|c\/).+/,
+  netto: /netto-online\.de\/(angebote|kategorie|c\/).+/,
+  lidl: /lidl\.de\/(angebote|c\/).+/,
+  penny: /penny\.de\/(angebote|kategorie|c\/).+/,
+  norma: /norma-online\.de\/(angebote|kategorie|c\/).+/,
+  globus: /globus\.de\/(angebote|kategorie|c\/).+/,
+  famila: /famila\.de\/(angebote|kategorie|c\/).+/,
+  marktkauf: /marktkauf\.de\/(angebote|kategorie|c\/).+/,
+  nahkauf: /nahkauf\.de\/(angebote|kategorie|c\/).+/,
+  denns: /biomarkt\.de\/(angebote|kategorie|c\/).+/,
+  mueller: /mueller\.de\/(angebote|kategorie|c\/).+/,
 };
 
 function classify(storeKey, href) {
@@ -107,10 +159,15 @@ async function crawlFromStartPage(page, storeKey, startUrl, stats) {
   const productUrls = new Set();
   const visitedPages = new Set();
   let frontier = [{ url: startUrl, depth: 0 }];
+  let pagesForThisStore = 0;
 
   while (frontier.length > 0) {
     if (stats.pagesVisited >= MAX_PAGES_TOTAL) {
-      console.log(`  ⛔ Sicherheitsgrenze erreicht (${MAX_PAGES_TOTAL} Seiten insgesamt) – breche Suche ab.`);
+      console.log(`  ⛔ Globale Sicherheitsgrenze erreicht (${MAX_PAGES_TOTAL} Seiten insgesamt, alle Märkte zusammen) – breche Suche ab.`);
+      break;
+    }
+    if (pagesForThisStore >= MAX_PAGES_PER_STORE) {
+      console.log(`  ⛔ Budget für diesen Markt erreicht (${MAX_PAGES_PER_STORE} Seiten) – weiter zum nächsten Markt, damit alle Märkte drankommen.`);
       break;
     }
     if (productUrls.size >= MAX_PRODUCTS_TOTAL) {
@@ -122,6 +179,7 @@ async function crawlFromStartPage(page, storeKey, startUrl, stats) {
     if (visitedPages.has(url)) continue;
     visitedPages.add(url);
     stats.pagesVisited++;
+    pagesForThisStore++;
 
     console.log(`  ${"  ".repeat(depth)}→ (Ebene ${depth}) ${url}`);
     let links;
