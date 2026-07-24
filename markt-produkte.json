@@ -2693,214 +2693,436 @@
     "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/waschpulver-1036511.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/waschpulver-1036511.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:23:38.747Z"
+    "scrapedAt": "2026-07-24T11:30:12.949Z",
+    "storeStatus": "unverified",
+    "title": "Waschpulver",
+    "price": "10,95 €",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1036511_38_2025_arielpulver_36wlmkregulaer_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/matador-dark-mix-1036485.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/matador-dark-mix-1036485.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:24:01.759Z"
+    "scrapedAt": "2026-07-24T11:30:18.769Z",
+    "storeStatus": "unverified",
+    "title": "Matador Dark mix",
+    "price": "HARIBOMatador Dark mixSüßwaren-Mischung mit Lakritz1.49*340-g-Beutelkg = 4.38",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1036485_48_2024_haribomatadormix340g_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/tropi-frutti-phantasia-1036484.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/tropi-frutti-phantasia-1036484.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:24:24.782Z"
+    "scrapedAt": "2026-07-24T11:30:24.442Z",
+    "storeStatus": "unverified",
+    "title": "Tropi Frutti / Phantasia",
+    "price": "HARIBOTropi Frutti / PhantasiaFruchtgummimischung; verschiedene Sorten1.49**340-g-Beutelkg = 4.38",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1036484_48_2024_haribotropifruttiphantasia340g_02_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/color-rado-1036483.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/color-rado-1036483.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:24:47.800Z"
+    "scrapedAt": "2026-07-24T11:30:30.066Z",
+    "storeStatus": "unverified",
+    "title": "Color-Rado",
+    "price": "HARIBOColor-RadoSüßwaren-Mischung mit Lakritz1.49**340-g-Beutelkg = 4.38",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1036483_48_2024_colorrado340g_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/goldbaeren-1036482.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/goldbaeren-1036482.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:25:10.824Z"
+    "scrapedAt": "2026-07-24T11:30:35.564Z",
+    "storeStatus": "unverified",
+    "title": "Goldbären",
+    "price": "HARIBOGoldbärenFruchtgummi1.49**340-g-Beutelkg = 4.38",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1036482_48_2024_haribogoldbaeren340g_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/weichspueler-1036363.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/weichspueler-1036363.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:25:33.840Z"
+    "scrapedAt": "2026-07-24T11:30:41.200Z",
+    "storeStatus": "unverified",
+    "title": "Weichspüler",
+    "price": "2,95 €",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1036363_36_2025_weichspueler_orchidee_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/weichspueler-aprilfrisch-1036362.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/weichspueler-aprilfrisch-1036362.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:25:56.864Z"
+    "scrapedAt": "2026-07-24T11:30:46.843Z",
+    "storeStatus": "unverified",
+    "title": "Weichspüler Aprilfrisch",
+    "price": "2,95 €",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1036362_36_2025_weichspueler_aprilfrisch_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/extrar-professional-white-1035870.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/extrar-professional-white-1035870.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:26:19.875Z"
+    "scrapedAt": "2026-07-24T11:30:52.464Z",
+    "storeStatus": "unverified",
+    "title": "Extra® Professional White",
+    "price": "WRIGLEY'SExtra® Professional WhiteKaugummi-Dragees; zuckerfrei; je 50 Dragees; verschiedene Sorten3.4550er-DoseStück = 0.07",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1035870_35_2025_wrigleys_white_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/vegane-pfannenartikel-1034765.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/vegane-pfannenartikel-1034765.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:26:42.893Z"
+    "scrapedAt": "2026-07-24T11:30:58.112Z",
+    "storeStatus": "unverified",
+    "title": "Vegane Pfannenartikel",
+    "price": "3,29 €",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1034765_02_2025_ruegenwaeldervpfannenartikel_03_comp2?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [
+      "Typ Hähnchen, 180 g",
+      "Frikadellen, 180 g",
+      "Schnitzel, 180 g"
+    ],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/vegane-spicker-1034763.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/vegane-spicker-1034763.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:27:05.916Z"
+    "scrapedAt": "2026-07-24T11:31:03.743Z",
+    "storeStatus": "unverified",
+    "title": "Vegane Spicker",
+    "price": "RÜGENWALDERVegane SpickerAuf Basis von Sonnenblumenkernen; verschiedene Sorten1.5980-g-Packungkg = 19.88Gekühltes Produkt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1034763_02_2025_ruegenwaendervegspocker_03_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/tauschzylinder-a-quick-connect-1034592.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/tauschzylinder-a-quick-connect-1034592.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:27:28.928Z"
+    "scrapedAt": "2026-07-24T11:31:09.513Z",
+    "storeStatus": "unverified",
+    "title": "Tauschzylinder (A) Quick Connect",
+    "price": "SODASTREAMTauschzylinder (A) Quick ConnectEnthält CO2; für bis zu 60 L kohlensäurehaltiges Getränk(A) Nur Tausch, keine reine Rücknahme möglich6.95425-g-Zylinderkg = 16.35",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1034592_33_2024_sodastreamqctauschzylinder_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/caps-tabs-1033973.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/caps-tabs-1033973.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:27:51.936Z"
+    "scrapedAt": "2026-07-24T11:31:15.128Z",
+    "storeStatus": "unverified",
+    "title": "Caps / Tabs",
+    "price": "9,45 €",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1029606_07_2025_somatdisplayreinigermixfesttagsedition_04_on_comp2?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/feinwaschmittel-1033971.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/feinwaschmittel-1033971.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:28:14.960Z"
+    "scrapedAt": "2026-07-24T11:31:20.778Z",
+    "storeStatus": "unverified",
+    "title": "Feinwaschmittel",
+    "price": "PERWOLLFeinwaschmittelVerschiedene Sorten; für je 27 Anwendungen6.75**FlascheAnwendung = 0.25",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1033971_09_2026_perwoll_03_comp2_230226_160641?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/lust-auf-kuchen-1033569.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/lust-auf-kuchen-1033569.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:28:37.977Z"
+    "scrapedAt": "2026-07-24T11:31:26.442Z",
+    "storeStatus": "unverified",
+    "title": "Lust auf Kuchen",
+    "price": "4,99 €",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1033569_34_2024_kuchen_02_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [
+      "Brownie, 465 g",
+      "Cheesecake, 515 g",
+      "Cheesecake, 550 g"
+    ],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/felix-geschmacksvielfalt-in-gelee-1033243.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/felix-geschmacksvielfalt-in-gelee-1033243.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:29:01.000Z"
+    "scrapedAt": "2026-07-24T11:31:32.119Z",
+    "storeStatus": "unverified",
+    "title": "Felix Geschmacksvielfalt in Gelee",
+    "price": "PURINAFelix Geschmacksvielfalt in GeleeFür Katzen; verschiedene Sorten6.7518x85g-Packungkg = 4.41",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1033243_19_2024_felix_02_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/original-zero-zucker-1033031.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/original-zero-zucker-1033031.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:29:24.024Z"
+    "scrapedAt": "2026-07-24T11:31:37.784Z",
+    "storeStatus": "unverified",
+    "title": "Original / Zero Zucker",
+    "price": "PEPSIOriginal / Zero ZuckerKoffeinhaltig; z. T. ohne Zucker; verschiedene Sorten1.49*1,25-L-FlascheLiter = 1.19zzgl. Pfand: 0.25",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1033031_24_2025_pepsiregularzero_02_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/knoppers-goodies-1032982.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/knoppers-goodies-1032982.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:29:47.041Z"
+    "scrapedAt": "2026-07-24T11:31:43.438Z",
+    "storeStatus": "unverified",
+    "title": "Knoppers Goodies",
+    "price": "STORCKKnoppers GoodiesGefüllte Waffelkugeln mit Milch- und Nougatcreme, umhüllt von Schokolade2.49180-g-Packungkg = 13.83",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1032982_23_2026_knoppersgoodies_01_on_260526_112239?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/cerealien-1032934.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/cerealien-1032934.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:30:10.058Z"
+    "scrapedAt": "2026-07-24T11:31:48.988Z",
+    "storeStatus": "unverified",
+    "title": "Cerealien",
+    "price": "KELLOGG’SCerealienVerschiedene Sorten und Gewichte4.49**Packungkg = 11.23 / 10.69",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1032934_25_2026_kelloggscereals_03_on_comp_190526_195046?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [
+      "Frosties, 400 g",
+      "Smacks, 400 g",
+      "Krispies, 420 g"
+    ],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/magnum-stieleis-1032070.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/magnum-stieleis-1032070.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:30:33.073Z"
+    "scrapedAt": "2026-07-24T11:31:54.625Z",
+    "storeStatus": "unverified",
+    "title": "Magnum-Stieleis",
+    "price": "LANGNESEMagnum-StieleisVerschiedene Sorten und Gewichte; je 6 Stück5.49**PackungLiter = 9.47 / 9.15Tiefkühlprodukt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1032070_23_2024_magnum_02_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/cremissimo-1032048.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/cremissimo-1032048.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:30:56.082Z"
+    "scrapedAt": "2026-07-24T11:32:00.089Z",
+    "storeStatus": "unverified",
+    "title": "Cremissimo",
+    "price": "LANGNESECremissimoVerschiedene Sorten und Gewichte; enthält z. T. Alkohol3.99**PackungLiter = 4.84 / 4.43Tiefkühlprodukt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1032048_24_2024_cremissimo_vanille_on_comp1?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/kiddies-big-box-1031992.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/kiddies-big-box-1031992.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:31:19.104Z"
+    "scrapedAt": "2026-07-24T11:32:05.774Z",
+    "storeStatus": "unverified",
+    "title": "Kiddies Big Box",
+    "price": "HARIBOKiddies Big BoxFruchtgummi- und Schaumzucker-Mischung4.99**900-g-Dosekg = 5.54",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1031992_13_2024_haribokiddiesbox900g_02_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/fruchtbuttermilch-1031190.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/fruchtbuttermilch-1031190.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:31:42.123Z"
+    "scrapedAt": "2026-07-24T11:32:11.449Z",
+    "storeStatus": "unverified",
+    "title": "Fruchtbuttermilch",
+    "price": "MÜLLERFruchtbuttermilchVerschiedene Sorten1.39**500-g-Flaschekg = 2.78zzgl. Pfand: 0.25Gekühltes Produkt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1031190_13_2026_muellerfruchtbuttermilch500ml_multivitamin_on_comp_090326_172604?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/kalinka-kefir-ayran-1030495.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/kalinka-kefir-ayran-1030495.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:32:05.146Z"
+    "scrapedAt": "2026-07-24T11:32:17.085Z",
+    "storeStatus": "unverified",
+    "title": "Kalinka Kefir / Ayran",
+    "price": "MÜLLERKalinka Kefir / AyranVerschiedene Sorten1.29**500-ml-FlascheLiter = 2.58zzgl. Pfand: 0.25Gekühltes Produkt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1030495_07_2024_muellerkalinka_02_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/muellermilch-1030494.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/muellermilch-1030494.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:32:28.160Z"
+    "scrapedAt": "2026-07-24T11:32:22.711Z",
+    "storeStatus": "unverified",
+    "title": "Müllermilch",
+    "price": "MÜLLERMüllermilchVerschiedene Sorten1.49**400-ml-FlascheLiter = 3.73zzgl. Pfand: 0.25Gekühltes Produkt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1030494_05_2024_muellermilch400ml_04_on_comp2?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/fruit-1030066.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/fruit-1030066.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:32:51.178Z"
+    "scrapedAt": "2026-07-24T11:32:28.338Z",
+    "storeStatus": "unverified",
+    "title": "Fruit",
+    "price": "CHUPA CHUPSFruitFrucht-Lutscher; verschiedene Sorten0.2912-g-Stückkg = 24.17",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1030066_21_2024_chupachups_02_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/zahncreme-xxl-1028927.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/zahncreme-xxl-1028927.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:33:14.201Z"
+    "scrapedAt": "2026-07-24T11:32:33.992Z",
+    "storeStatus": "unverified",
+    "title": "Zahncreme XXL",
+    "price": "ODOL-MED 3Zahncreme XXLVerschiedene Sorten1.99125-ml-TubeLiter = 15.92",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1028927_41_2026_odolmed3_125_on_comp_010426_201639?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/fluessigwaschmittel-1028822.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/fluessigwaschmittel-1028822.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:33:37.216Z"
+    "scrapedAt": "2026-07-24T11:32:39.464Z",
+    "storeStatus": "unverified",
+    "title": "Flüssigwaschmittel",
+    "price": "ARIELFlüssigwaschmittelVerschiedene Sorten; für 40 Anwendungen10.952-L-FlascheAnwendung = 0.27",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1028822_50_2023_arielfluessig2l40wlcolor_02_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/all-in-1-pods-1028821.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/all-in-1-pods-1028821.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:34:00.235Z"
+    "scrapedAt": "2026-07-24T11:32:45.034Z",
+    "storeStatus": "unverified",
+    "title": "All-in-1-Pods",
+    "price": "ARIELAll-in-1-PodsVerschiedene Sorten; für 30 Anwendungen10.9530x22,6-g-PackungAnwendung = 0.37",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1028821_50_2023_arielpodscolor30wl_universal_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/mundspuelung-1028383.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/mundspuelung-1028383.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:34:23.252Z"
+    "scrapedAt": "2026-07-24T11:32:50.505Z",
+    "storeStatus": "unverified",
+    "title": "Mundspülung",
+    "price": "LISTERINEMundspülungVerschiedene Sorten6.951.000-ml-FlascheLiter = 6.95",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1028383_24_2026_listerinemundspuelung1000ml_on_comp_110626_085415?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/extra-fresh-1027795.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/extra-fresh-1027795.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:34:46.264Z"
+    "scrapedAt": "2026-07-24T11:32:56.429Z",
+    "storeStatus": "unverified",
+    "title": "Extra Fresh",
+    "price": "WRIGLEY'SExtra FreshJe 50 Dragees; verschiedene Sorten2.9570-g-Dosekg = 42.14",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1027795_34_2023_wrigleysextra_04_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/die-ofenfrische-vier-kaese-1026736.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/die-ofenfrische-vier-kaese-1026736.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:35:09.284Z"
+    "scrapedAt": "2026-07-24T11:33:02.095Z",
+    "storeStatus": "unverified",
+    "title": "Die Ofenfrische Vier Käse",
+    "price": "DR. OETKERDie Ofenfrische Vier KäseMit Backpapier3.69**410-g-Packungkg = 9.00Tiefkühlprodukt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1026736_23_2024_tkdroetkerofenfrischevierkaese410g_02_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/duschgel-1026571.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/duschgel-1026571.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:35:32.297Z"
+    "scrapedAt": "2026-07-24T11:33:07.587Z",
+    "storeStatus": "unverified",
+    "title": "Duschgel",
+    "price": "DUSCHDASDuschgelVerschiedene Sorten2.99450-ml-FlascheLiter = 6.64",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1026571_27_2023_duschdasduschgel_04_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/zahncreme-1026229.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/zahncreme-1026229.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:35:55.320Z"
+    "scrapedAt": "2026-07-24T11:33:13.209Z",
+    "storeStatus": "unverified",
+    "title": "Zahncreme",
+    "price": "COLGATEZahncremeVerschiedene Sorten1.89100-ml-TubeLiter = 18.90",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1026229_34_2023_colgatetrend_sparklediamons_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/energy-drink-sea-blue-edition-1026196.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/energy-drink-sea-blue-edition-1026196.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:36:18.338Z"
+    "scrapedAt": "2026-07-24T11:33:18.702Z",
+    "storeStatus": "unverified",
+    "title": "Energy Drink Sea Blue Edition",
+    "price": "RED BULLEnergy Drink Sea Blue EditionKoffein- und taurinhaltig1.49*0,25-L-DoseLiter = 5.96zzgl. Pfand: 0.25",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1026196_12_2025_redbulljuneberry_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
-    "store": "aldi",
+    "store": "ALDI Nord",
+    "storeId": "aldi",
     "url": "https://www.aldi-nord.de/produkt/knoppers-riegel-1025905.html",
-    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/knoppers-riegel-1025905.html\", waiting until \"domcontentloaded\"\n",
-    "scrapedAt": "2026-07-24T10:36:41.361Z"
+    "scrapedAt": "2026-07-24T11:33:24.376Z",
+    "storeStatus": "unverified",
+    "title": "Knoppers Riegel",
+    "price": "STORCKKnoppers RiegelVerschiedene Sorten2.49**200-g-Packungkg = 12.45",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1025905_25_2023_knoppersriegel3fachsortiert_03_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   },
   {
     "store": "ALDI Nord",
@@ -3035,6 +3257,188 @@
     "title": "Bonbons",
     "price": "VIVILBonbonsOhne Zucker; verschiedene Sorten1.99**120-g-Packungkg = 16.58",
     "image": "https://s7g10.scene7.com/is/image/aldinord/1023822_08_2023_vivilbonbonsozucker120g_04_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schmelzkaesezubereitung-1022990.html",
+    "scrapedAt": "2026-07-24T11:33:30.002Z",
+    "storeStatus": "unverified",
+    "title": "Schmelzkäsezubereitung",
+    "price": "MILKANASchmelzkäsezubereitungVerschiedene Sorten2.69**190-g-Packungkg = 14.16",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022990_16_2024_milkanafrischeschalesahne_comp2?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/ristorante-pizza-pepperoni-salame-1022982.html",
+    "scrapedAt": "2026-07-24T11:33:35.654Z",
+    "storeStatus": "unverified",
+    "title": "Ristorante Pizza Pepperoni-Salame",
+    "price": "DR. OETKERRistorante Pizza Pepperoni-SalameKnusprig-dünn3.49**320-g-Packungkg = 10.91Tiefkühlprodukt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022982_36_2024_droetkerristorantepepperonisalami_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/brunch-1022872.html",
+    "scrapedAt": "2026-07-24T11:33:41.315Z",
+    "storeStatus": "unverified",
+    "title": "Brunch",
+    "price": "BrunchBrotaufstrich; verschiedene Sorten1.89**185-g-Packungkg = 10.22Gekühltes Produkt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022872_08_2025_brunch185g_06_comp2?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vegane-falafel-gemuesebaellchen-1022809.html",
+    "scrapedAt": "2026-07-24T11:33:46.944Z",
+    "storeStatus": "unverified",
+    "title": "Vegane Falafel- / Gemüsebällchen",
+    "price": "MYVAYVegane Falafel- / GemüsebällchenVerschiedene Sorten1.79200-g-Packungkg = 8.95Gekühltes Produkt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022809_01_2024_veganefalafelgemuesebaellchen_02_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/scheibenkaese-1022666.html",
+    "scrapedAt": "2026-07-24T11:33:52.447Z",
+    "storeStatus": "unverified",
+    "title": "Scheibenkäse",
+    "price": "LEERDAMMERScheibenkäseVerschiedene Sorten und Gewichte2.69**Packungkg = 21.52 / 19.21Gekühltes Produkt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022666_20_2024_leerdammerscheibenkaesesortiert_original7s140g_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [
+      "Original, 140 g"
+    ],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kaugummi-1022205.html",
+    "scrapedAt": "2026-07-24T11:33:58.153Z",
+    "storeStatus": "unverified",
+    "title": "Kaugummi",
+    "price": "AIRWAVESKaugummiZuckerfreies Kaugummi; verschiedene Sorten; je 70 g2.9550er-DoseStück = 0.06",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022205_39_2023_airwaves50erdose_2_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tortillas-1022091.html",
+    "scrapedAt": "2026-07-24T11:34:03.712Z",
+    "storeStatus": "unverified",
+    "title": "Tortillas",
+    "price": "CHIOTortillasVerschiedene Sorten1.99**110-g-Beutelkg = 18.09",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022091_25_2026_chio_tortillas_110g_6_on_comp_010626_125353?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/chipsfrisch-1022089.html",
+    "scrapedAt": "2026-07-24T11:34:09.357Z",
+    "storeStatus": "unverified",
+    "title": "Chipsfrisch",
+    "price": "FUNNY-FRISCHChipsfrischVerschiedene Sorten1.99**150-g-Beutelkg = 13.27",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022089_43_2022_chipsfrisch_gesalzen_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/chipsfrisch-1022088.html",
+    "scrapedAt": "2026-07-24T11:34:15.013Z",
+    "storeStatus": "unverified",
+    "title": "Chipsfrisch",
+    "price": "FUNNY-FRISCHChipsfrischIn der Sorte ungarisch1.99**150-g-Beutelkg = 13.27",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1022088_46_2024_chipsfrisch_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kraft-aktiv-duo-1021898.html",
+    "scrapedAt": "2026-07-24T11:34:20.715Z",
+    "storeStatus": "unverified",
+    "title": "Kraft-Aktiv Duo",
+    "price": "WC FRISCHKraft-Aktiv DuoAnti-Kalk-Effekt; lang anhaltender, frischer Duft; verschiedene Sorten3.452x50-g-Packungkg = 34.50",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1021898_49_2022_wcfrischduo_02_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-1021584.html",
+    "scrapedAt": "2026-07-24T11:34:26.359Z",
+    "storeStatus": "unverified",
+    "title": "Original",
+    "price": "RAMAOriginal100 % pflanzlich; zum Streichen, Backen und Kochen2.29**400-g-Packungkg = 5.73",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1021584_44_2024_ramaoriginal400g_02_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-1021583.html",
+    "scrapedAt": "2026-07-24T11:34:32.066Z",
+    "storeStatus": "unverified",
+    "title": "Original",
+    "price": "LÄTTAOriginalHalbfettmargarine2.29**450-g-Packungkg = 5.09",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1021583_01_2024_laettaoriginal_03_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/pico-balla-1021429.html",
+    "scrapedAt": "2026-07-24T11:34:37.707Z",
+    "storeStatus": "unverified",
+    "title": "Pico-Balla",
+    "price": "HARIBOPico-Balla1.19**160-g-Packungkg = 7.44",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1021429_29_2024_picoballa_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fertiggericht-1020844.html",
+    "scrapedAt": "2026-07-24T11:34:43.359Z",
+    "storeStatus": "unverified",
+    "title": "Fertiggericht",
+    "price": "FROSTAFertiggerichtVerschiedene Sorten3.59375-g-Packungkg = 9.57Tiefkühlprodukt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1020844_48_2022_frostapfannengerichte_pastawildlachs375g_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/merci-lovelies-1020823.html",
+    "scrapedAt": "2026-07-24T11:34:49.196Z",
+    "storeStatus": "unverified",
+    "title": "merci lovelies",
+    "price": "STORCKmerci loveliesPralinenkugeln mit Füllung, verschiedene Sorten3.49**185-g-Packungkg = 18.86",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1020823_52_2022_mercilovelies185g_06_20221018_comp?bfc=on&wid=256&fmt=webp-alpha",
     "variants": [],
     "storage": "Gekühltes Produkt"
   }
