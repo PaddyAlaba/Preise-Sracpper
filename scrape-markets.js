@@ -83,4 +83,221 @@ const DELAY_MS = 3000; // Wartezeit zwischen Abrufen – schont die Server
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 
-// Generische Fallback-Selektoren, falls die mar
+// Generische Fallback-Selektoren, falls die marktspezifischen aus
+// stores.config.js nichts finden (letzter Versuch, bevor "nicht gefunden")
+const GENERIC_FALLBACK = {
+  price: [".price", "[class*='price']", "[data-testid*='price']"],
+  image: ["main img", ".product-image img", "picture img"],
+  variants: ["li"],
+  storage: [],
+};
+
+/**
+ * Versucht eine Liste von CSS-Selektoren der Reihe nach im Browser-Kontext.
+ * (Läuft INNERHALB von page.evaluate, siehe scrapeProduct.)
+ */
+function buildExtractorScript() {
+  // Diese Funktion wird als String an page.evaluate übergeben (siehe unten),
+  // da sie im Browser-Kontext läuft, nicht in Node.js.
+  return function extract(selectors, fallback) {
+    const text = (el) => (el ? el.textContent.trim().replace(/\s+/g, " ") : null);
+
+    function firstMatch(list) {
+      for (const sel of list) {
+        try {
+          const el = document.querySelector(sel);
+          if (el) return el;
+        } catch { /* ungültiger Selektor überspringen */ }
+      }
+      return null;
+    }
+    function allMatches(list) {
+      for (const sel of list) {
+        try {
+          const els = document.querySelectorAll(sel);
+          if (els.length) return Array.from(els);
+        } catch { /* ungültiger Selektor überspringen */ }
+      }
+      return [];
+    }
+
+    // PREIS
+    let priceEl = firstMatch(selectors.price) || firstMatch(fallback.price);
+    let price = text(priceEl);
+    if (!price) {
+      // Letzter Fallback: irgendein Element, das wie "2,49 €" aussieht
+      const all = Array.from(document.querySelectorAll("body *"));
+      const cand = all.find(el =>
+        el.children.length === 0 && /^\d+[.,]\d{2}\s?€$/.test(el.textContent.trim())
+      );
+      price = text(cand);
+    }
+    // Bereinigung: Falls der Selektor eine ganze Produktkarte statt nur den
+    // Preis getroffen hat, den eigentlichen Verkaufspreis herausfiltern.
+    // Zwei bekannte Muster (je nach Markt-Website):
+    //   1) Aldi: Zahl direkt gefolgt von einem Mengen-/Verpackungswort
+    //      (z.B. "...2.49Packungkg = 13.83 / 12.45...") – unterscheidet den
+    //      Verkaufspreis vom Grundpreis (z.B. "13.83/kg").
+    //   2) LIDL: der AKTUELLE Preis steht immer direkt vor einem Sternchen
+    //      (z.B. "...vorher: 7.99-25%5.99*je 0.75-l..." → 5.99 ist richtig,
+    //      7.99 ist der alte Preis vor Rabatt). Das Sternchen-Muster wird
+    //      zuerst versucht, da es eindeutiger ist (verwechselt sonst leicht
+    //      den alten mit dem neuen Preis).
+    if (price && price.length > 12) {
+      const starMatch = price.match(/(\d+[.,]\d{2})\*/);
+      const packMatch = price.match(/(\d+[.,]\d{2})\s*(?=Packung|Stück|St\.|Beutel|Flasche|Dose|Glas|Becher)/);
+      const m = starMatch || packMatch;
+      if (m) price = m[1].replace(".", ",") + " €";
+    }
+
+    // BILD
+    let imgEl = firstMatch(selectors.image) || firstMatch(fallback.image);
+    const image = imgEl ? (imgEl.currentSrc || imgEl.src) : null;
+
+    // SORTEN/VARIANTEN
+    let variantEls = allMatches(selectors.variants);
+    let variants = variantEls.map(el => text(el)).filter(Boolean);
+    if (variants.length === 0) {
+      const descEl = document.querySelector(".product-description") || document.querySelector("main");
+      const fullText = text(descEl) || "";
+      const matches = fullText.match(/[A-ZÄÖÜ][a-zäöüß]+(?:\s[A-ZÄÖÜ][a-zäöüß]+)*,\s*\d+\s?g/g);
+      if (matches) variants = matches;
+    }
+
+    // LAGERHINWEIS
+    let storageEl = firstMatch(selectors.storage);
+    let storageText = text(storageEl);
+    if (!storageText) {
+      const bodyText = document.body.textContent;
+      const m = bodyText.match(/(gekühlt(?:es)?\s*Produkt|Kühlung erforderlich|bei\s*\+?\d+\s?°?C\s*(bis|-)\s*\+?\d+\s?°?C\s*lagern)/i);
+      storageText = m ? m[0] : null;
+    }
+
+    return {
+      title: document.querySelector("h1")?.textContent?.trim() || null,
+      price, image, variants, storage: storageText,
+    };
+  };
+}
+
+async function scrapeProduct(page, storeKey, url) {
+  const store = STORES[storeKey];
+  if (!store) throw new Error(`Unbekannter Markt-Schlüssel "${storeKey}" – prüfe stores.config.js`);
+
+  console.log(`→ [${store.name}] ${url}`);
+  if (store.type === "unclear") {
+    console.log(`  ⚠️  Dieser Markt ist als "unclear" markiert – Angebote evtl. nur als Prospekt-Bild/PDF verfügbar.`);
+  }
+
+  // "networkidle" kann bei Seiten mit dauerhaften Hintergrundverbindungen
+  // (Tracking/Analytics) in einen Timeout laufen, obwohl die Seite längst
+  // sichtbar geladen ist. "domcontentloaded" ist robuster. Nur EIN Versuch
+  // mit moderatem Zeitlimit – bei vielen Produkten in der Liste würde ein
+  // zweiter, langer Rückfallversuch pro fehlgeschlagener Seite das
+  // Gesamt-Zeitbudget des Workflows schnell sprengen (siehe README).
+  await page.goto(url, { waitUntil: "domcontentloaded", timeout: 20000 });
+  await page.waitForTimeout(2000); // spät nachladende Widgets abwarten
+
+  const extractFn = buildExtractorScript();
+  const data = await page.evaluate(
+    ({ selectors, fallback, fnStr }) => {
+      // eslint-disable-next-line no-new-func
+      const fn = new Function("return " + fnStr)();
+      return fn(selectors, fallback);
+    },
+    { selectors: store.selectors, fallback: GENERIC_FALLBACK, fnStr: extractFn.toString() }
+  );
+
+  return {
+    store: store.name,
+    storeId: store.storeId,
+    url,
+    scrapedAt: new Date().toISOString(),
+    storeStatus: store.status, // "unverified" | "unclear" | "defunct" – zur Einordnung im Ergebnis
+    ...data,
+  };
+}
+
+// Bereits vorhandene Ergebnisse laden (falls von einem früheren Lauf vorhanden),
+// damit der Katalog sich über mehrere automatische Läufe hinweg aufbaut,
+// statt bei jedem Lauf komplett neu bei 0 anzufangen.
+function loadExistingResults() {
+  try {
+    const raw = fs.readFileSync("markt-produkte.json", "utf-8");
+    const list = JSON.parse(raw);
+    console.log(`ℹ️  ${list.length} Ergebnis(se) aus einem vorherigen Lauf geladen.`);
+    return list;
+  } catch {
+    return [];
+  }
+}
+
+async function main() {
+  const existing = loadExistingResults();
+  const existingByUrl = new Map(existing.map(r => [r.url, r]));
+
+  // Priorisierung für diesen Lauf: Produkte, die NOCH NIE erfolgreich
+  // ausgelesen wurden (kein Preis bekannt), kommen zuerst dran – so wächst
+  // der Katalog Lauf für Lauf, statt immer nur dieselben ersten Einträge zu
+  // wiederholen. Ist noch Kapazität übrig, werden zusätzlich die am
+  // längsten nicht mehr aktualisierten bekannten Produkte aufgefrischt.
+  const neverScraped = mergedProducts.filter(p => {
+    const prev = existingByUrl.get(p.url);
+    return !prev || prev.error || !prev.price;
+  });
+  const alreadyKnown = mergedProducts.filter(p => {
+    const prev = existingByUrl.get(p.url);
+    return prev && !prev.error && prev.price;
+  }).sort((a, b) => {
+    const ta = new Date(existingByUrl.get(a.url)?.scrapedAt || 0).getTime();
+    const tb = new Date(existingByUrl.get(b.url)?.scrapedAt || 0).getTime();
+    return ta - tb; // am längsten nicht aktualisiert zuerst
+  });
+
+  const batch = [...neverScraped, ...alreadyKnown].slice(0, MAX_PRODUCTS_PER_RUN);
+  console.log(`📋 ${mergedProducts.length} Produkt(e) insgesamt bekannt (manuell + entdeckt), ${neverScraped.length} davon noch nie erfolgreich ausgelesen.`);
+  console.log(`📋 Dieser Lauf verarbeitet ${batch.length} Produkt(e) (Obergrenze: ${MAX_PRODUCTS_PER_RUN} pro Lauf, siehe MAX_PRODUCTS_PER_RUN).`);
+
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({
+    userAgent:
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    locale: "de-DE",
+  });
+  const page = await context.newPage();
+
+  const newResults = [];
+  for (const { store, url } of batch) {
+    try {
+      const data = await scrapeProduct(page, store, url);
+      newResults.push(data);
+      console.log(
+        `  ✓ Preis: ${data.price ?? "— nicht gefunden —"} | Sorten: ${data.variants.length} | Lagerhinweis: ${data.storage ?? "—"}`
+      );
+    } catch (err) {
+      console.error(`  ✗ Fehler bei ${url}:`, err.message);
+      newResults.push({ store, url, error: err.message, scrapedAt: new Date().toISOString() });
+    }
+    await sleep(DELAY_MS);
+  }
+
+  await browser.close();
+
+  // Neue Ergebnisse mit den bisherigen zusammenführen (nach URL) – alte
+  // Einträge, die in diesem Lauf nicht erneut besucht wurden, bleiben erhalten.
+  for (const r of newResults) existingByUrl.set(r.url, r);
+  const results = [...existingByUrl.values()];
+
+  fs.writeFileSync("markt-produkte.json", JSON.stringify(results, null, 2), "utf-8");
+  const ok = results.filter(r => !r.error && r.price).length;
+  console.log(`\n✅ Fertig. ${ok}/${results.length} Produkte insgesamt mit Preis im Katalog (${newResults.length} in diesem Lauf aktualisiert) → markt-produkte.json`);
+  if (ok < results.length) {
+    console.log(`ℹ️  Bei den übrigen ${results.length - ok} fehlen Daten – Selektoren in stores.config.js prüfen (siehe README.md).`);
+  }
+}
+
+main().catch(err => {
+  console.error("Unerwarteter Fehler:", err);
+  process.exit(1);
+});
