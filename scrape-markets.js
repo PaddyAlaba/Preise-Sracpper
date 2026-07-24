@@ -67,17 +67,20 @@ const mergedProducts = [...PRODUCTS_TO_SCRAPE_MANUAL, ...discovered].filter(p =>
 
 // Feste Obergrenze: verhindert, dass ein einzelner Lauf zu viele Produkte
 // abarbeitet und dadurch das Zeitlimit des GitHub-Actions-Jobs sprengt.
-// Erhöht auf Basis eines echten Laufs (2:52 Min. Gesamtdauer statt der
-// vorsichtig kalkulierten ~18 Min.) – die meisten Seiten laden in der
-// Praxis in wenigen Sekunden, nicht im Worst-Case-Zeitlimit von 20s.
+// Erneut erhöht: Der Rossmann-Lauf vom 24.07.2026 zeigte 50 Produkte in
+// 4:39 Min. (≈5,6s/Produkt im Schnitt) – deutlich schneller als das
+// vorsichtig kalkulierte Worst-Case-Zeitlimit. Bei jetzt 1.239+ bekannten
+// Produkten über viele Märkte lohnt sich mehr Durchsatz PRO LAUF, statt
+// die Lauf-HÄUFIGKEIT zu erhöhen (das würde die Server öfter am Tag
+// belasten – reine Rücksicht-Frage, nicht Geschwindigkeits-Frage).
 // Sicherheitsrechnung für den ungünstigsten Fall (alle Seiten scheitern
-// am vollen Zeitlimit): 50 × (20s Zeitlimit + 3s DELAY_MS) ≈ 19 Min. –
-// passt sicher in das angepasste 22-Minuten-Zeitlimit unten (scrape.yml).
+// am vollen Zeitlimit): 100 × (20s Zeitlimit + 3s DELAY_MS) ≈ 38 Min. –
+// passt in das entsprechend angepasste 40-Minuten-Zeitlimit (scrape.yml).
 // DELAY_MS (Wartezeit ZWISCHEN Anfragen) bleibt bewusst unverändert – das
 // ist eine Frage der Rücksicht gegenüber dem Server, keine Frage der
 // Geschwindigkeit unseres Skripts. Die Auswahl, WELCHE Produkte pro Lauf
 // drankommen (neue zuerst), passiert in main().
-const MAX_PRODUCTS_PER_RUN = 50;
+const MAX_PRODUCTS_PER_RUN = 100;
 
 const DELAY_MS = 3000; // Wartezeit zwischen Abrufen – schont die Server
 
@@ -133,15 +136,33 @@ function buildExtractorScript() {
       price = text(cand);
     }
     // Bereinigung: Falls der Selektor eine ganze Produktkarte statt nur den
-    // Preis getroffen hat (z.B. "...2.49Packungkg = 13.83 / 12.45..."),
-    // den eigentlichen Verkaufspreis herausfiltern. Erkennungsmuster: eine
-    // Zahl mit 2 Nachkommastellen, direkt gefolgt von einem Mengen-/
-    // Verpackungswort (Packung, Stück, Beutel, Flasche, Dose, Glas) –
-    // das unterscheidet den Verkaufspreis vom separat angegebenen
-    // Grundpreis (z.B. "13.83/kg"), der KEIN solches Wort direkt danach hat.
+    // Preis getroffen hat, den eigentlichen Verkaufspreis herausfiltern.
+    // Drei bekannte Muster (je nach Markt-Website):
+    //   1) Aldi: Zahl direkt gefolgt von einem Mengen-/Verpackungswort
+    //      (z.B. "...2.49Packungkg = 13.83 / 12.45...") – unterscheidet den
+    //      Verkaufspreis vom Grundpreis (z.B. "13.83/kg").
+    //   2) LIDL: der AKTUELLE Preis steht immer direkt vor einem Sternchen
+    //      (z.B. "...vorher: 7.99-25%5.99*je 0.75-l..." → 5.99 ist richtig,
+    //      7.99 ist der alte Preis vor Rabatt). Das Sternchen-Muster wird
+    //      zuerst versucht, da es eindeutiger ist (verwechselt sonst leicht
+    //      den alten mit dem neuen Preis).
+    //   3) Müller: der AKTUELLE Preis ist immer die ERSTE Preisangabe direkt
+    //      nach "Inhalt:" (z.B. "...Inhalt: 30 ml98,95 €3.298,33 € / 1 l..."
+    //      → 98,95 ist richtig, 3.298,33 ist der Grundpreis pro Liter).
+    //      WICHTIG: Müllers Format nutzt bereits deutsches Komma-Dezimal
+    //      (nicht wie bei Aldi/LIDL Punkt-Dezimal) – KEINE Punkt→Komma-
+    //      Umwandlung anwenden, sonst würde ein Tausender-Punkt verfälscht
+    //      (z.B. "1.234,56" dürfte NICHT zu "1,234,56" werden).
     if (price && price.length > 12) {
-      const m = price.match(/(\d+[.,]\d{2})\s*(?=Packung|Stück|St\.|Beutel|Flasche|Dose|Glas|Becher)/);
-      if (m) price = m[1].replace(".", ",") + " €";
+      const starMatch = price.match(/(\d+[.,]\d{2})\*/);
+      const packMatch = price.match(/(\d+[.,]\d{2})\s*(?=Packung|Stück|St\.|Beutel|Flasche|Dose|Glas|Becher)/);
+      const inhaltMatch = price.match(/Inhalt:[\s\S]*?(\d[\d.]*,\d{2})\s?€/);
+      if (starMatch || packMatch) {
+        const m = starMatch || packMatch;
+        price = m[1].replace(".", ",") + " €";
+      } else if (inhaltMatch) {
+        price = inhaltMatch[1] + " €"; // schon im deutschen Format, keine Umwandlung nötig
+      }
     }
 
     // BILD
