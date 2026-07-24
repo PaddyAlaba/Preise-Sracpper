@@ -257,8 +257,12 @@ module.exports = {
     name: "Müller",
     storeId: "mueller",
     domain: "mueller.de",
-    status: "unclear",
-    type: "unclear",
+    // ✅ Bestätigt funktionierend (Lauf vom 24.07.2026): echte, einzelne
+    // Produktseiten. Preis-Fallback findet Werte zuverlässig, brauchte ein
+    // Müller-spezifisches Bereinigungsmuster (siehe scrape-markets.js:
+    // aktueller Preis = erste Preisangabe direkt nach "Inhalt:").
+    status: "verified",
+    type: "product-page",
     selectors: { price: [], image: [], variants: [], storage: [] },
   },
 };
