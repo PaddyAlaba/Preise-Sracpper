@@ -133,20 +133,14 @@ function buildExtractorScript() {
       price = text(cand);
     }
     // Bereinigung: Falls der Selektor eine ganze Produktkarte statt nur den
-    // Preis getroffen hat, den eigentlichen Verkaufspreis herausfiltern.
-    // Zwei bekannte Muster (je nach Markt-Website):
-    //   1) Aldi: Zahl direkt gefolgt von einem Mengen-/Verpackungswort
-    //      (z.B. "...2.49Packungkg = 13.83 / 12.45...") – unterscheidet den
-    //      Verkaufspreis vom Grundpreis (z.B. "13.83/kg").
-    //   2) LIDL: der AKTUELLE Preis steht immer direkt vor einem Sternchen
-    //      (z.B. "...vorher: 7.99-25%5.99*je 0.75-l..." → 5.99 ist richtig,
-    //      7.99 ist der alte Preis vor Rabatt). Das Sternchen-Muster wird
-    //      zuerst versucht, da es eindeutiger ist (verwechselt sonst leicht
-    //      den alten mit dem neuen Preis).
+    // Preis getroffen hat (z.B. "...2.49Packungkg = 13.83 / 12.45..."),
+    // den eigentlichen Verkaufspreis herausfiltern. Erkennungsmuster: eine
+    // Zahl mit 2 Nachkommastellen, direkt gefolgt von einem Mengen-/
+    // Verpackungswort (Packung, Stück, Beutel, Flasche, Dose, Glas) –
+    // das unterscheidet den Verkaufspreis vom separat angegebenen
+    // Grundpreis (z.B. "13.83/kg"), der KEIN solches Wort direkt danach hat.
     if (price && price.length > 12) {
-      const starMatch = price.match(/(\d+[.,]\d{2})\*/);
-      const packMatch = price.match(/(\d+[.,]\d{2})\s*(?=Packung|Stück|St\.|Beutel|Flasche|Dose|Glas|Becher)/);
-      const m = starMatch || packMatch;
+      const m = price.match(/(\d+[.,]\d{2})\s*(?=Packung|Stück|St\.|Beutel|Flasche|Dose|Glas|Becher)/);
       if (m) price = m[1].replace(".", ",") + " €";
     }
 
