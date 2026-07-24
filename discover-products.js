@@ -45,10 +45,10 @@ const STORES = require("./stores.config.js");
 const START_PAGES = [
   { store: "aldi",      url: "https://www.aldi-nord.de/sortiment.html" },          // ✅ bestätigt funktionierend
   { store: "aldi_s",    url: "https://www.aldi-sued.de/sortiment.html" },          // Vermutung nach demselben Muster wie Aldi Nord
-  { store: "kaufland",  url: "https://www.kaufland.de/angebote/" },
+  { store: "kaufland",  url: "https://filiale.kaufland.de/sortiment.html?intcid=Home+Marketplace_None_None_Assortment%3ANavi-Marktplatz" },
   { store: "rewe",      url: "https://www.rewe.de/angebote/" },
   { store: "dm",        url: "https://www.dm.de/angebote/" },
-  { store: "rossmann",  url: "https://www.rossmann.de/de/angebote.html" },
+  { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/neu-im-sortiment" },
   { store: "edeka",     url: "https://www.edeka.de/angebote/" },
   { store: "netto",     url: "https://www.netto-online.de/angebote/" },
   { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
@@ -96,7 +96,12 @@ const PRODUCT_LINK_PATTERNS = {
   edeka: /\/(produkte|artikel)\/.+/,
   netto: /\/(produkt|artikel)\/.+/,
   lidl: /\/p\/.+/,
-  penny: /\/(produkt|artikel)\/.+/,
+  // PENNY: Einzelne Angebots-/Produktseiten sehen aus wie
+  // "/angebote/top-angebote/coca-cola-fanta-sprite-oder-mezzo-mix" – also
+  // GENAU ZWEI Pfad-Segmente nach "/angebote/". Seiten mit nur EINEM
+  // Segment (z.B. "/angebote/top-angebote/") sind dagegen echte
+  // Kategorien. Bestätigt durch echten Lauf vom 24.07.2026.
+  penny: /penny\.de\/angebote\/[^/#?]+\/[^/#?]+\/?(?:[?#].*)?$/,
   norma: /\/(produkt|artikel)\/.+/,
   globus: /\/(produkt|artikel)\/.+/,
   famila: /\/(produkt|artikel)\/.+/,
@@ -112,10 +117,16 @@ const PRODUCT_LINK_PATTERNS = {
 const CATEGORY_LINK_PATTERNS = {
   aldi: /aldi-nord\.de\/(sortiment|kategorie|c\/).+/,
   aldi_s: /aldi-sued\.de\/(sortiment|kategorie|c\/).+/,
-  kaufland: /kaufland\.de\/(kategorie|c\/|angebote).+/,
+  // Kaufland nutzt teils die Subdomain "filiale.kaufland.de" statt "www." –
+  // das Muster unten matcht "kaufland.de/" als Teilstring, funktioniert also
+  // unabhängig von der Subdomain. "sortiment" ergänzt (echte URL vom Nutzer).
+  kaufland: /kaufland\.de\/(sortiment|kategorie|c\/|angebote).+/,
   rewe: /rewe\.de\/(angebote|kategorie|c\/).+/,
   dm: /dm\.de\/(angebote|kategorie|c\/).+/,
-  rossmann: /rossmann\.de\/(angebote|kategorie|c\/).+/,
+  // Rossmann hat ein Sprachpräfix im Pfad (z.B. "/de/angebote/m/...") –
+  // Muster daher nicht direkt an "rossmann.de/" gebunden, sondern sucht die
+  // Schlüsselwörter irgendwo im weiteren Pfad.
+  rossmann: /rossmann\.de\/.*(angebote|kategorie|sortiment)/,
   edeka: /edeka\.de\/(angebote|kategorie|c\/).+/,
   netto: /netto-online\.de\/(angebote|kategorie|c\/).+/,
   lidl: /lidl\.de\/(angebote|c\/).+/,
