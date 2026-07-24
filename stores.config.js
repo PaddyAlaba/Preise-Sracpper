@@ -177,8 +177,13 @@ module.exports = {
     name: "LIDL",
     storeId: "lidl",
     domain: "lidl.de",
-    status: "unclear",
-    type: "unclear",
+    // ✅ Bestätigt funktionierend (Lauf vom 24.07.2026): lidl.de hat echte,
+    // einzelne Produktseiten (nicht nur Prospekt-Bilder wie ursprünglich
+    // vermutet) – der Preis-Fallback findet Werte zuverlässig, musste aber
+    // um ein LIDL-spezifisches Bereinigungsmuster ergänzt werden (siehe
+    // scrape-markets.js: aktueller Preis steht bei LIDL direkt vor "*").
+    status: "verified",
+    type: "product-page",
     selectors: { price: [".price"], image: [".product-image img"], variants: [], storage: [] },
   },
   penny: {
