@@ -189,11 +189,15 @@
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/pizza-ariosa-1038636.html"
+    "url": "https://www.aldi-nord.de/produkt/high-protein-fruchtjoghurt-1039023.html"
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruity-sticks-1039771.html"
+    "url": "https://www.aldi-nord.de/produkt/kaesesnack-1039098.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/milk-und-crisp-1039484.html"
   },
   {
     "store": "aldi",
@@ -202,6 +206,14 @@
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/high-protein-pudding-1042794.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/pizza-ariosa-1038636.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruity-sticks-1039771.html"
   },
   {
     "store": "aldi",
@@ -229,10 +241,6 @@
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/milk-und-crisp-1039484.html"
-  },
-  {
-    "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/caffe-crema-intenso-1042504.html"
   },
   {
@@ -242,10 +250,6 @@
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/fischfrikadelle-backfisch-1041924.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaesesnack-1039098.html"
   },
   {
     "store": "aldi",
@@ -338,10 +342,6 @@
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/cabernet-sauvignon-pays-doc-igp-1039591.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-fruchtjoghurt-1039023.html"
   },
   {
     "store": "aldi",
@@ -1425,78 +1425,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-alu-premium-set-toronto-5-teilig-ausziehtisch-4-klappsessel/p800012120"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-alu-liegestuhl-houston-anthrazit/p100400384"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-sonnenliegen-polsterauflage-houston/p100400790"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-led-sommerlichterkette/p100401353"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-windspiel/p100407599"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-kuppelzelt-4-personen/p100388985"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-x-f2-sup-allround-doppelkammer-einsteiger-150-kg/p100406021"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-schlauchboot-mit-sicherheitskonstruktion/p100375263"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-camping-luftbett-fuer-1-person/p100400817"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/aqua-marina-aluminium-paddel-verstellbar/p100369862"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-dutch-oven-set/p100405809"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/char-broil-3-brenner-gasgrill-convective-310-b-mit-deckelthermometer/p100389813"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-holzkohle-rundgrill/p100400696"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-pizzastein/p100401013"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-elektrische-wasserpistole/p100405710"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-holz-wasserspieltische/p100401084"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-nestschaukel/p100399598"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-holzsandkasten-mit-dach-und-eisdiele/p100400239"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/romanetti-aperitivo-rosato-15-vol/p100291472"
   },
   {
@@ -1506,26 +1434,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/romanetti-aperitivo-rosato-15-vol/p100291472?shopLookId=900000281"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/monalie-cotes-de-provence-rose-aop-trocken-rosewein-2025/p100314480#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/ca-dei-frati-rosa-dei-frati-trocken-rosewein-2025/p100329305#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grauburgunder-rheinhessen-qba-trocken-weisswein-2025/p100384304#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/ca-dei-frati-i-frati-lugana-doc-trocken-weisswein-2025/p100250025#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/ca-del-lago-winemaker-s-choice-lugana-dop-trocken-weisswein-2024/p100393262#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
   },
   {
     "store": "lidl",
@@ -1825,6 +1733,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/lupilu-holzsandkasten-mit-dach-und-eisdiele/p100400239"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/playtive-tipi-mit-rutsche-aus-echtholz/p100372872"
   },
   {
@@ -1873,35 +1785,35 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/cuvee-mosel-qba-lieblich-literflasche-weisswein-2024/p100074269#searchTrackingMasterId=Product.100074269&searchTrackingTitle=Cuv%25C3%25A9e%2BMosel%2BQbA%2Blieblich%252C%2BLiterflasche%252C%2BWei%25C3%259Fwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100074269&searchTrackingOrigPos=1&searchTrackingPos=5&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
+    "url": "https://www.lidl.de/p/bordeaux-aop-superieur-trocken-rotwein-2024/p100363526#searchTrackingMasterId=Product.100363526&searchTrackingTitle=Bordeaux%2BAOP%2BSup%25C3%25A9rieur%2Btrocken%252C%2BRotwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100363526&searchTrackingOrigPos=1&searchTrackingPos=5&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/mueller-thurgau-franken-qba-halbtrocken-literflasche-weisswein-2023/p100384375#searchTrackingMasterId=Product.100384375&searchTrackingTitle=M%25C3%25BCller-Thurgau%2BFranken%2BQbA%2Bhalbtrocken%252C%2BLiterflasche%252C%2BWei%25C3%259Fwein%2B2023&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100384375&searchTrackingOrigPos=1&searchTrackingPos=6&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
+    "url": "https://www.lidl.de/p/cimarosa-chardonnay-south-eastern-australia-trocken-weisswein-2024/p100359222#searchTrackingMasterId=Product.100359222&searchTrackingTitle=Chardonnay%2BSouth%2BEastern%2BAustralia%2Btrocken%252C%2BWei%25C3%259Fwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100359222&searchTrackingOrigPos=1&searchTrackingPos=6&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/cimarosa-chardonnay-south-eastern-australia-trocken-weisswein-2024/p100359222#searchTrackingMasterId=Product.100359222&searchTrackingTitle=Chardonnay%2BSouth%2BEastern%2BAustralia%2Btrocken%252C%2BWei%25C3%259Fwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100359222&searchTrackingOrigPos=1&searchTrackingPos=7&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
+    "url": "https://www.lidl.de/p/breisgauer-spaetburgunder-qba-halbtrocken-literflasche-rotwein-2024/p100238786#searchTrackingMasterId=Product.100238786&searchTrackingTitle=Breisgauer%2BSp%25C3%25A4tburgunder%2BQbA%2Bhalbtrocken%252C%2BLiterflasche%252C%2BRotwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100238786&searchTrackingOrigPos=1&searchTrackingPos=7&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/duca-di-sasseta-carricante-terre-siciliane-igt-trocken-weisswein-2024/p100256335#searchTrackingMasterId=Product.100256335&searchTrackingTitle=Carricante%2BTerre%2BSiciliane%2BIGT%2Btrocken%252C%2BWei%25C3%259Fwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100256335&searchTrackingOrigPos=1&searchTrackingPos=8&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
+    "url": "https://www.lidl.de/p/terres-du-midi-rose-igp-trocken-rosewein-2023/p100387561#searchTrackingMasterId=Product.100387561&searchTrackingTitle=Terres%2Bdu%2BMidi%2BRos%25C3%25A9%2BIGP%2Btrocken%252C%2BRos%25C3%25A9wein%2B2023&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100387561&searchTrackingOrigPos=1&searchTrackingPos=8&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grauburgunder-rheinhessen-qba-trocken-weisswein-2025/p100384304#searchTrackingMasterId=Product.100384304&searchTrackingTitle=Grauburgunder%2BRheinhessen%2BQbA%2Btrocken%252C%2BWei%25C3%259Fwein%2B2025&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100384304&searchTrackingOrigPos=1&searchTrackingPos=9&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
+    "url": "https://www.lidl.de/p/gruener-veltliner-reserve-niederoesterreich-trocken-weisswein-2025/p100359201#searchTrackingMasterId=Product.100359201&searchTrackingTitle=Gr%25C3%25BCner%2BVeltliner%2BReserve%2BNieder%25C3%25B6sterreich%2Btrocken%252C%2BWei%25C3%259Fwein%2B2025&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100359201&searchTrackingOrigPos=1&searchTrackingPos=9&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/doppio-selone-primitivo-puglia-igt-halbtrocken-rotwein-2024/p100352838#searchTrackingMasterId=Product.100352838&searchTrackingTitle=Doppio%2BSelone%2BPrimitivo%2BPuglia%2BIGT%2Bhalbtrocken%252C%2BRotwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100352838&searchTrackingOrigPos=1&searchTrackingPos=10&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
+    "url": "https://www.lidl.de/p/duca-di-sasseta-carricante-terre-siciliane-igt-trocken-weisswein-2024/p100256335#searchTrackingMasterId=Product.100256335&searchTrackingTitle=Carricante%2BTerre%2BSiciliane%2BIGT%2Btrocken%252C%2BWei%25C3%259Fwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100256335&searchTrackingOrigPos=1&searchTrackingPos=10&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/monalie-cotes-de-provence-rose-aop-trocken-rosewein-2025/p100314480#searchTrackingMasterId=Product.100314480&searchTrackingTitle=Monalie%2BC%25C3%25B4tes%2Bde%2BProvence%2Bros%25C3%25A9%2BAOP%2Btrocken%252C%2BRos%25C3%25A9wein%2B2025&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100314480&searchTrackingOrigPos=1&searchTrackingPos=11&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
+    "url": "https://www.lidl.de/p/doppio-selone-primitivo-puglia-igt-halbtrocken-rotwein-2024/p100352838#searchTrackingMasterId=Product.100352838&searchTrackingTitle=Doppio%2BSelone%2BPrimitivo%2BPuglia%2BIGT%2Bhalbtrocken%252C%2BRotwein%2B2024&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100352838&searchTrackingOrigPos=1&searchTrackingPos=11&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/terres-du-midi-rose-igp-trocken-rosewein-2023/p100387561#searchTrackingMasterId=Product.100387561&searchTrackingTitle=Terres%2Bdu%2BMidi%2BRos%25C3%25A9%2BIGP%2Btrocken%252C%2BRos%25C3%25A9wein%2B2023&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100387561&searchTrackingOrigPos=1&searchTrackingPos=12&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
+    "url": "https://www.lidl.de/p/mueller-thurgau-franken-qba-halbtrocken-literflasche-weisswein-2023/p100384375#searchTrackingMasterId=Product.100384375&searchTrackingTitle=M%25C3%25BCller-Thurgau%2BFranken%2BQbA%2Bhalbtrocken%252C%2BLiterflasche%252C%2BWei%25C3%259Fwein%2B2023&searchTrackingPageSize=12&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100384375&searchTrackingOrigPos=1&searchTrackingPos=12&searchTrackingOrigPageSize=12&searchTrackingChannel=DE&list=search"
   },
   {
     "store": "lidl",
@@ -1922,6 +1834,18 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/monte-plogar-gran-reserva-carinena-do-trocken-rotwein-2019/p100354556#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/grauburgunder-rheinhessen-qba-trocken-weisswein-2025/p100384304#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/ca-dei-frati-i-frati-lugana-doc-trocken-weisswein-2025/p100250025#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/ca-del-lago-winemaker-s-choice-lugana-dop-trocken-weisswein-2024/p100393262#fromRecommendation=true&scenario=flexible_bestsellers&list=reco_static_flexible_bestsellers"
   },
   {
     "store": "lidl",
@@ -2285,6 +2209,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/pap-art-sticker-schildkroeten-867405/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/folia-washi-sticker-blueten-blau-2527417/"
   },
   {
@@ -2310,10 +2238,6 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/herlitz-my-book-notizbuch-lady-dream-garden-a5-liniert-657764/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/pap-art-sticker-schildkroeten-867405/"
   },
   {
     "store": "mueller",
