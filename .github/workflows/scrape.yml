@@ -31,6 +31,14 @@ on:
     # - cron: "0 5 * * *"   # ← NORMALER Rhythmus: täglich 5:00 Uhr UTC (6:00/7:00 Uhr deutscher Zeit)
   workflow_dispatch:        # erlaubt manuellen Start über die GitHub-Oberfläche
 
+# Verhindert, dass sich zwei Läufe überschneiden (z.B. geplanter Lauf +
+# gleichzeitiger manueller Start). Ein neuer Lauf wartet, bis der vorherige
+# fertig ist, statt parallel zu laufen – das ist die Hauptursache für den
+# "! [rejected] main -> main"-Push-Fehler.
+concurrency:
+  group: markt-preise-scraper
+  cancel-in-progress: false
+
 jobs:
   scrape:
     runs-on: ubuntu-latest
@@ -72,4 +80,11 @@ jobs:
           git add markt-produkte.json focosm-snippet.txt product-urls.json
           # Nur committen, wenn sich tatsächlich etwas geändert hat
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
-          git push
+          # Sicherheitsnetz: falls zwischenzeitlich (z.B. durch eine manuelle
+          # Bearbeitung im Browser) etwas anderes gepusht wurde, zuerst
+          # nachziehen (rebase) und dann erneut versuchen – bis zu 3 Versuche.
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            echo "Push fehlgeschlagen, Versuch $i/3 – erneuter Anlauf nach kurzer Pause…"
+            sleep 5
+          done
