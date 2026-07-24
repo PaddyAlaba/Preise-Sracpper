@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-24T06:38:38.134Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-24T10:38:22.402Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -272,3 +272,20 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Energydrink Pink Edtion Sugarfree – Energydrink Pink Edtion Sugarfree",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.7533,newP:1.7533,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Tomato-Ketchup – Tomato-Ketchup",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Haferdrink – Haferdrink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:30.07,newP:30.07,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Fruchtgummi – Fruchtgummi",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.193,newP:1.193,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Haferdrink – Haferdrink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.551,newP:2.551,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Cremissimo Vanille – Cremissimo Vanille",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.991,newP:3.991,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Power-Gel Rohrfrei – Power-Gel Rohrfrei",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.751,newP:3.751,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"NicNac’s XL – NicNac’s XL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.9917,newP:2.9917,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Eisriegel – Eisriegel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Kaugummi – Kaugummi",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3,newP:3,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Blütenzarte Haferflocken – Blütenzarte Haferflocken",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:100,newP:100,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Erdnusslocken – Jumbos, 150 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Erdnusslocken – Western Style, 150 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Erdnusslocken – Classic, 175 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Kids- / Family-Mix – Kids- / Family-Mix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"One Bifensis Trockenfutter – One Bifensis Trockenfutter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.89,newP:3.89,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Energy Drink – Energy Drink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Energy Drink – Energy Drink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Fruchtgummi – Fruchtgummi",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.0915,newP:1.0915,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Bonbons – Bonbons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},

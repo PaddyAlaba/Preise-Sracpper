@@ -2643,5 +2643,399 @@
     "image": "https://s7g10.scene7.com/is/image/aldinord/1037471_37_2025_oatlyhaferbarista_on?bfc=on&wid=1440&fmt=webp-alpha",
     "variants": [],
     "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruchtgummi-1039638.html",
+    "scrapedAt": "2026-07-24T10:22:58.923Z",
+    "storeStatus": "unverified",
+    "title": "Fruchtgummi",
+    "price": "SWEETLANDFruchtgummiVerschiedene Sorten1.19300-g-Beutelkg = 3.97",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1039638_34_2026_sweetland_fruchtgummi_mix_300g_3_on_comp_230726_125039?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/haferdrink-1037471.html",
+    "scrapedAt": "2026-07-24T10:23:04.551Z",
+    "storeStatus": "unverified",
+    "title": "Haferdrink",
+    "price": "OATLYHaferdrinkBarista Edition2.551-L-PackungLiter = 2.55",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1037471_37_2025_oatlyhaferbarista_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cremissimo-vanille-1037311.html",
+    "scrapedAt": "2026-07-24T10:23:10.101Z",
+    "storeStatus": "unverified",
+    "title": "Cremissimo Vanille",
+    "price": "LANGNESECremissimo VanilleMit Bourbon Vanille3.991,3-L-Packungl = 3.07Tiefkühlprodukt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1037311_15_2025_cremissimovanille_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/power-gel-rohrfrei-1036565.html",
+    "scrapedAt": "2026-07-24T10:23:15.726Z",
+    "storeStatus": "unverified",
+    "title": "Power-Gel Rohrfrei",
+    "price": "DRANOPower-Gel RohrfreiBeseitigt stärkste Rohrverstopfungen; löst Haare3.751-L-Flaschel = 3.75",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1036565_05_2025_drano_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/waschpulver-1036511.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/waschpulver-1036511.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:23:38.747Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/matador-dark-mix-1036485.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/matador-dark-mix-1036485.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:24:01.759Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tropi-frutti-phantasia-1036484.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/tropi-frutti-phantasia-1036484.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:24:24.782Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/color-rado-1036483.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/color-rado-1036483.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:24:47.800Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/goldbaeren-1036482.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/goldbaeren-1036482.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:25:10.824Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/weichspueler-1036363.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/weichspueler-1036363.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:25:33.840Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/weichspueler-aprilfrisch-1036362.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/weichspueler-aprilfrisch-1036362.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:25:56.864Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/extrar-professional-white-1035870.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/extrar-professional-white-1035870.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:26:19.875Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vegane-pfannenartikel-1034765.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/vegane-pfannenartikel-1034765.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:26:42.893Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vegane-spicker-1034763.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/vegane-spicker-1034763.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:27:05.916Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tauschzylinder-a-quick-connect-1034592.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/tauschzylinder-a-quick-connect-1034592.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:27:28.928Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/caps-tabs-1033973.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/caps-tabs-1033973.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:27:51.936Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/feinwaschmittel-1033971.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/feinwaschmittel-1033971.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:28:14.960Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/lust-auf-kuchen-1033569.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/lust-auf-kuchen-1033569.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:28:37.977Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/felix-geschmacksvielfalt-in-gelee-1033243.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/felix-geschmacksvielfalt-in-gelee-1033243.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:29:01.000Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-zero-zucker-1033031.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/original-zero-zucker-1033031.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:29:24.024Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/knoppers-goodies-1032982.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/knoppers-goodies-1032982.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:29:47.041Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cerealien-1032934.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/cerealien-1032934.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:30:10.058Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/magnum-stieleis-1032070.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/magnum-stieleis-1032070.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:30:33.073Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cremissimo-1032048.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/cremissimo-1032048.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:30:56.082Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kiddies-big-box-1031992.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/kiddies-big-box-1031992.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:31:19.104Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruchtbuttermilch-1031190.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/fruchtbuttermilch-1031190.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:31:42.123Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kalinka-kefir-ayran-1030495.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/kalinka-kefir-ayran-1030495.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:32:05.146Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/muellermilch-1030494.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/muellermilch-1030494.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:32:28.160Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruit-1030066.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/fruit-1030066.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:32:51.178Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/zahncreme-xxl-1028927.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/zahncreme-xxl-1028927.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:33:14.201Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fluessigwaschmittel-1028822.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/fluessigwaschmittel-1028822.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:33:37.216Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/all-in-1-pods-1028821.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/all-in-1-pods-1028821.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:34:00.235Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mundspuelung-1028383.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/mundspuelung-1028383.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:34:23.252Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/extra-fresh-1027795.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/extra-fresh-1027795.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:34:46.264Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/die-ofenfrische-vier-kaese-1026736.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/die-ofenfrische-vier-kaese-1026736.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:35:09.284Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/duschgel-1026571.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/duschgel-1026571.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:35:32.297Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/zahncreme-1026229.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/zahncreme-1026229.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:35:55.320Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-sea-blue-edition-1026196.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/energy-drink-sea-blue-edition-1026196.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:36:18.338Z"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/knoppers-riegel-1025905.html",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.aldi-nord.de/produkt/knoppers-riegel-1025905.html\", waiting until \"domcontentloaded\"\n",
+    "scrapedAt": "2026-07-24T10:36:41.361Z"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nicnacs-xl-1025602.html",
+    "scrapedAt": "2026-07-24T10:37:04.169Z",
+    "storeStatus": "unverified",
+    "title": "NicNac’s XL",
+    "price": "LORENZNicNac’s XLErdnüsse in knuspriger Teighülle; verschiedene Sorten2.99170-g-Beutelkg = 17.59",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1025602_20_2026_nicnacsoriginalxlfunpack170g_02_on_comp_280526_125325?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/eisriegel-1025501.html",
+    "scrapedAt": "2026-07-24T10:37:28.260Z",
+    "storeStatus": "unverified",
+    "title": "Eisriegel",
+    "price": "MARSEisriegelVerschiedene Sorten und Gewichte3.69**PackungLiter = 16.55 / 14.88 / 14.70 / 14.64Tiefkühlprodukt",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1025501_21_2024_marssnickerssnickerswhite6er_03_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kaugummi-1025428.html",
+    "scrapedAt": "2026-07-24T10:37:33.958Z",
+    "storeStatus": "unverified",
+    "title": "Kaugummi",
+    "price": "AIRWAVESKaugummiZuckerfreies Kaugummi; je 3 x 10 Dragees; verschiedene Sorten1.9930er-PackungStück = 0.07",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1025428_46_2023_aiwavesmultipack_03_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bluetenzarte-haferflocken-1025364.html",
+    "scrapedAt": "2026-07-24T10:37:39.837Z",
+    "storeStatus": "unverified",
+    "title": "Blütenzarte Haferflocken",
+    "price": "KÖLLNBlütenzarte Haferflocken100 % Vollkorn-Haferflocken1.69**500-g-Beutelkg = 3.38",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1025364_05_2025_koellnbluetenzart_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/erdnusslocken-1025363.html",
+    "scrapedAt": "2026-07-24T10:37:45.479Z",
+    "storeStatus": "unverified",
+    "title": "Erdnusslocken",
+    "price": "2,29 €",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1025363_39_2025_erdnusslocken_04_on_comp_090226_162352?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [
+      "Jumbos, 150 g",
+      "Western Style, 150 g",
+      "Classic, 175 g"
+    ],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kids-family-mix-1024900.html",
+    "scrapedAt": "2026-07-24T10:37:51.111Z",
+    "storeStatus": "unverified",
+    "title": "Kids- / Family-Mix",
+    "price": "4,49 €",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1024900_28_2024_langnesefamilybox_04_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/one-bifensis-trockenfutter-1024833.html",
+    "scrapedAt": "2026-07-24T10:37:56.806Z",
+    "storeStatus": "unverified",
+    "title": "One Bifensis Trockenfutter",
+    "price": "PURINA ONEOne Bifensis TrockenfutterFür ausgewachsene Katzen; Alleinfuttermittel; verschiedene Sorten3.89**750-g-Beutelkg = 5.19",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1024833_19_2026_purina_lachs_on_comp_170426_135215?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-1024624.html",
+    "scrapedAt": "2026-07-24T10:38:02.243Z",
+    "storeStatus": "unverified",
+    "title": "Energy Drink",
+    "price": "MONSTER ENERGYEnergy DrinkKoffein- und taurinhaltig; verschiedene Sorten; z. T. ohne Zucker1.49**0,5-L-DoseLiter = 2.98zzgl. Pfand: 0.25",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1024624_50_2023_monsterenergy05lmixtray_02_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-1024623.html",
+    "scrapedAt": "2026-07-24T10:38:07.925Z",
+    "storeStatus": "unverified",
+    "title": "Energy Drink",
+    "price": "MONSTER ENERGYEnergy DrinkKoffein- und taurinhaltig; in der Sorte Green1.49**0,5-L-DoseLiter = 2.98zzgl. Pfand: 0.25",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1024623_50_2023_monsterenergy05l_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruchtgummi-1024577.html",
+    "scrapedAt": "2026-07-24T10:38:13.638Z",
+    "storeStatus": "unverified",
+    "title": "Fruchtgummi",
+    "price": "TROLLIFruchtgummiVerschiedene Sorten1.09150-g-Beutelkg = 7.27",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1024577_47_2023_trolli_03_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
+  },
+  {
+    "store": "ALDI Nord",
+    "storeId": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bonbons-1023822.html",
+    "scrapedAt": "2026-07-24T10:38:19.291Z",
+    "storeStatus": "unverified",
+    "title": "Bonbons",
+    "price": "VIVILBonbonsOhne Zucker; verschiedene Sorten1.99**120-g-Packungkg = 16.58",
+    "image": "https://s7g10.scene7.com/is/image/aldinord/1023822_08_2023_vivilbonbonsozucker120g_04_on_comp?bfc=on&wid=256&fmt=webp-alpha",
+    "variants": [],
+    "storage": "Gekühltes Produkt"
   }
 ]
