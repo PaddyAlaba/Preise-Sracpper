@@ -42,7 +42,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 85
+    timeout-minutes: 130
     permissions:
       contents: write   # nötig, damit der Job die Ergebnis-Datei zurück committen darf
 
@@ -68,7 +68,7 @@ jobs:
 
       - name: Scraper ausführen
         run: node scrape-markets.js
-        timeout-minutes: 40       # Sicherheitsrechnung für 100 Produkte im ungünstigsten Fall (siehe scrape-markets.js)
+        timeout-minutes: 90       # realistische Kalkulation für 300 Produkte (siehe scrape-markets.js) – nicht der absolute Worst-Case
 
       - name: In FoCoSm-Format umwandeln
         run: node convert-to-focosm.js
