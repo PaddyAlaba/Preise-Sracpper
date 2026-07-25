@@ -1477,6 +1477,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-more-protein-wafer-bar-milk-chocolate-hazelnut/p/4255719314504"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-wellmix-proteinriegel-cookies-und-cream-flavour/p/4068134204349"
   },
   {
@@ -1534,10 +1538,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-reise-duo-set-pearl/p/7350113022141"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-atmungsaktive-sitzauflage-universal/p/4305615747507"
   },
   {
     "store": "rossmann",
@@ -1837,6 +1837,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-atmungsaktive-sitzauflage-universal/p/4305615747507"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-nuss-nougat-creme/p/4068134211446"
   },
   {
@@ -2034,10 +2038,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-fussreinigungsmatte-gruen/p/4068134178763"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-eisschaelchen-set-pastell/p/4068134165213"
   },
   {
     "store": "rossmann",
@@ -2865,10 +2865,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/romanetti-aperitivo-rosato-15-vol/p100291472?shopLookId=900000281"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/monalie-cotes-de-provence-rose-aop-trocken-rosewein-2025/p100314480"
   },
   {
@@ -2921,18 +2917,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-grillzubehoer-mit-holzgriff/p100399779?shopLookId=900000209"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-anzuendkamin/p100399206?shopLookId=900000209"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-grillwagen/p100399368?shopLookId=900000209"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/silvercrest-folienrollen-fuer-vakuumierer/p100396044?shopLookId=900000029"
   },
   {
@@ -2977,14 +2961,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-elektro-heckenschere-pehs-450-a2/p100399896?shopLookId=900000206"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-elektro-rasenmaeher-perm-1800-a1/p100398793?shopLookId=900000206"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/parkside-20-v-akku-rasenmaeher-parm-20-a1-ohne-akku-und-ladegeraet/p100399707?shopLookId=900000346"
   },
   {
@@ -3013,10 +2989,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-20-v-akku-rasenmaeher-parm-20-a1-ohne-akku-und-ladegeraet/p100399707"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/crivit-e-bike-mountainbike-peak-709-shimano-cues-27-5-29-zoll/p100388033"
   },
   {
@@ -3034,26 +3006,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/crivit-fahrradwerkzeugkoffer-set/p100400327"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-fahrrad-drehmomentschluessel/p100398957?shopLookId=900000218"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-fahrradwerkzeugkoffer-set/p100400327?shopLookId=900000218"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-fahrrad-multifunktionswerkzeug-untersatteltasche-mit-werkzeug-minipumpe-mit-manometer/p100399126?shopLookId=900000218"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-fahrrad-montagestaender/p100400297?shopLookId=900000218"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-e-bike-mountainbike-peak-709-shimano-cues-27-5-29-zoll/p100388033?shopLookId=900000218"
   },
   {
     "store": "lidl",
@@ -3078,10 +3030,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-gartenbox/p100400781"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-klappsessel-sevilla/p100399588?shopLookId=900000199"
   },
   {
     "store": "lidl",
@@ -3122,14 +3070,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/esmara-men-herren-jeans/p100400589"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-men-herren-sneaker/p100400568?shopLookId=900000274"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-men-herren-jeans/p100400589?shopLookId=900000274"
   },
   {
     "store": "lidl",
@@ -3177,19 +3117,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-sandwich-set-obst-set-fleisch-und-fisch-set-gemuese-set/p100394170?shopLookId=900000258"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-kleinkinder-sweatpullover/p100399766?shopLookId=900000233"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-spiel-kuechenzubehoer/p100394107?shopLookId=900000258"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-holz-kueche-3-fach-hoehenverstellbar-mit-bespielbarer-rueckseite/p100395556?shopLookId=900000258"
   },
   {
     "store": "lidl",
