@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T15:13:56.326Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T15:55:40.998Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -32,7 +32,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Bio-Kaffee, Fairtrade – Bio-Kaffee, Fairtrade",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.45,newP:7.45,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Unser Bester – Unser Bester",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Gold - entkoffeiniert – Gold - entkoffeiniert",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.49,newP:5.49,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Mahlkaffee Mild – Mahlkaffee Mild",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5,newP:5,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Mahlkaffee Mild – Mahlkaffee Mild",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.49,newP:5.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Mahlkaffee Gold – Mahlkaffee Gold",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.49,newP:5.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Sonnenmilch LSF 50 – Sonnenmilch LSF 50",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:3.25,newP:3.25,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Sonnenmilch LSF 30 – Sonnenmilch LSF 30",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:2.75,newP:2.75,disc:0,unit:""},
@@ -55,61 +55,61 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Espresso Classico – Espresso Classico",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Caffè Gustoso – Caffè Gustoso",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Caffè Crema Dolce – Caffè Crema Dolce",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Chocolat Amandes / Noisettes – Chocolat Amandes / Noisettes",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.5915,newP:2.5915,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Geflügelsalami – Geflügelsalami",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.9913,newP:1.9913,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Chocolat Amandes / Noisettes – Chocolat Amandes / Noisettes",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.59,newP:2.59,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Geflügelsalami – Geflügelsalami",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Pizza Ariosa – Margherita, 346 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Pizza Ariosa – Salami, 383 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Pizza Ariosa – Verdure, 391 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Fruity Sticks – Fruity Sticks",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Fruity Sticks – Fruity Sticks",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Waffeln – Waffeln, 175 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Waffeln – Waffeln, 180 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Pudding – High-Protein-Pudding",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Sour Bites – Sour Bites",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Gefriergetrocknete Früchte – Gefriergetrocknete Früchte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.4925,newP:2.4925,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Elektrolyte – Elektrolyte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Skyr – High-Protein-Skyr",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.7915,newP:0.7915,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Bio-Shot – Bio-Shot",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.2915,newP:1.2915,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Gefriergetrocknete Früchte – Gefriergetrocknete Früchte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Elektrolyte – Elektrolyte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.95,newP:3.95,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Skyr – High-Protein-Skyr",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.79,newP:0.79,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Bio-Shot – Bio-Shot",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Stieleis – Stieleis",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Milk & Crisp – Milk & Crisp",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9,newP:9,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Caffè Crema Intenso – Caffè Crema Intenso",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.991,newP:10.991,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Milk & Crisp – Milk & Crisp",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Caffè Crema Intenso – Caffè Crema Intenso",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Vitaminwasser – Vitaminwasser",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.69,newP:0.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fischfrikadelle / Backfisch – Fischfrikadelle, 140 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fischfrikadelle / Backfisch – Backfisch, 160 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Käsesnack – Käsesnack",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:30,newP:30,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Rohrreiniger-Gel – Rohrreiniger-Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.151,newP:1.151,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Allesreiniger – Allesreiniger",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.391,newP:1.391,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Käsesnack – Käsesnack",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Rohrreiniger-Gel – Rohrreiniger-Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.15,newP:1.15,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Allesreiniger – Allesreiniger",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.39,newP:1.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Frischhaltefolie – Frischhaltefolie",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Scheuerschwämme – Scheuerschwämme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.756,newP:0.756,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Duft-Müllbeutel – Duft-Müllbeutel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:35,newP:35,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Haushaltstücher – Haushaltstücher",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.956,newP:0.956,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Haarspray / Haarlack – Haarspray / Haarlack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.494,newP:1.494,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Fleischsalat – Fleischsalat",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:1.7915,newP:1.7915,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Schmand – Schmand",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24,newP:24,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Aperitivo Spritz – Aperitivo Spritz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.793,newP:2.793,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Professional Conditioner – Professional Conditioner",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.653,newP:1.653,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Weiße Riesenbohnen – In Tomatensauce, 295 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99295,newP:0.99295,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Protein-Nuss-Mix – Protein-Nuss-Mix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.9915,newP:1.9915,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Scheuerschwämme – Scheuerschwämme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.75,newP:0.75,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Duft-Müllbeutel – Duft-Müllbeutel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.79,newP:1.79,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Haushaltstücher – Haushaltstücher",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Haarspray / Haarlack – Haarspray / Haarlack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Fleischsalat – Fleischsalat",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:1.79,newP:1.79,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Schmand – Schmand",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.89,newP:0.89,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Aperitivo Spritz – Aperitivo Spritz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Professional Conditioner – Professional Conditioner",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.65,newP:1.65,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Weiße Riesenbohnen – In Tomatensauce, 295 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Protein-Nuss-Mix – Protein-Nuss-Mix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Ländertee – Marokkanische Minze, 45 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Handseife – Handseife",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.953,newP:1.953,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Blätterteiggebäck – Blätterteiggebäck",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.39112,newP:1.39112,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Handseife – Handseife",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.95,newP:1.95,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Blätterteiggebäck – Blätterteiggebäck",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.39,newP:1.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Prima Donna – Maturo, 125 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.89,newP:2.89,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Prima Donna – Fino, 150 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.89,newP:2.89,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Käsescheiben mit Gewürzen – Käsescheiben mit Gewürzen",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:50,newP:50,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Käsescheiben mit Gewürzen – Käsescheiben mit Gewürzen",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Helles – Helles",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.55,newP:0.55,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Premium-Eisbecher – Premium-Eisbecher",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Joghurterzeugnis – Joghurterzeugnis",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.792,newP:0.792,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Joghurterzeugnis – Joghurterzeugnis",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.79,newP:0.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Cabernet Sauvignon Pays d´Oc IGP – Cabernet Sauvignon Pays d´Oc IGP",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Fruchtjoghurt – High-Protein-Fruchtjoghurt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.998,newP:2.998,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Fruchtjoghurt – High-Protein-Fruchtjoghurt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Pudding – High-Protein-Pudding",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspültabs Classic – Geschirrspültabs Classic",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:60,newP:60,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspültabs All-in-One – Geschirrspültabs All-in-One",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:40,newP:40,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspülmittel – Geschirrspülmittel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.851,newP:0.851,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Spray-Conditioner – Spray-Conditioner",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.952,newP:2.952,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspültabs Classic – Geschirrspültabs Classic",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.69,newP:2.69,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspültabs All-in-One – Geschirrspültabs All-in-One",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspülmittel – Geschirrspülmittel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.85,newP:0.85,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Spray-Conditioner – Spray-Conditioner",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.95,newP:2.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Bodycream – Bodycream",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:250,newP:250,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Swirly – Swirly",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3,newP:3,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Snack Bunnys – Snack Bunnys",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19125,newP:1.19125,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Protein Coffee – Protein Coffee",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.3539,newP:10.3539,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Erdnussriegel – High-Protein-Erdnussriegel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.1946,newP:1.1946,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Swirly – Swirly",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Snack Bunnys – Snack Bunnys",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Protein Coffee – Protein Coffee",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.35,newP:10.35,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Erdnussriegel – High-Protein-Erdnussriegel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Milch-Mäuse-Eis – Milch-Mäuse-Eis",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Brausetabletten – Brausetabletten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.5,newP:0.5,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Magnesium- / Calcium-Brausetabletten – Magnesium- / Calcium-Brausetabletten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.5,newP:0.5,disc:0,unit:""},
@@ -313,6 +313,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Mundspülung – Mundspülung",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.95,newP:6.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Extra Fresh – Extra Fresh",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.95,newP:2.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Die Ofenfrische Vier Käse – Die Ofenfrische Vier Käse",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Duschgel – Duschgel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Zahncreme – Zahncreme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Energy Drink Sea Blue Edition – Energy Drink Sea Blue Edition",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Knoppers Riegel – Knoppers Riegel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -409,6 +410,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Nutella – Nutella",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"nimm2 Lachgummi Veggie – nimm2 Lachgummi Veggie",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Knabbermix – Knabbermix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Fisherman’s Friend Mint – Fisherman’s Friend Mint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fisherman’s Friend Cherry – Fisherman’s Friend Cherry",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Salatkrönung – Kräuter, 40 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Salatkrönung – Italienische Art, 40 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
@@ -444,6 +446,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Geflügel-Fleischwurst – Fleischwurst, 400 g",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Almighurt – Almighurt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.89,newP:0.89,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Cremefine – Cremefine",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Eistee – Eistee",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Sekt halbtrocken – Sekt halbtrocken",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Sekt trocken – Sekt trocken",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kekse – Milka Schoko Wafer, 150 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
@@ -1745,7 +1748,7 @@
 
                                 
         Soft Gel Press Ons Extra Short Pillow Talk",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.5,newP:4.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -2182,11 +2185,12 @@
     
 
                                 
-        Polenta – enerBiO
+        Polenta – Hülsenfrüchte, 500 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
     
 
                                 
-        Polenta",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
+        Polenta – Hülsenfrüchte, 500 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"ISANA
     
 
@@ -3230,7 +3234,7 @@
     
 
                                 
-        Kugelschreiber Mine Eco 725",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+        Kugelschreiber Mine Eco 725",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.5,newP:1.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Schneider
     
 
@@ -3239,7 +3243,7 @@
     
 
                                 
-        Kugelschreiber Reco neon",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+        Kugelschreiber Reco neon",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.5,newP:1.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"enerBiO
     
 
@@ -3420,8 +3424,8 @@
 
                                 
         Nagellack studio nails UV GEL 205 Pool Party",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.8,newP:2.8,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.6,newP:4.6,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.6,newP:4.6,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.5,newP:4.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.5,newP:4.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
     
 
@@ -3440,7 +3444,7 @@
 
                                 
         UV Nagellack – First Hug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.6,newP:4.6,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.5,newP:4.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
     
 
@@ -3449,7 +3453,7 @@
     
 
                                 
-        UV Nagellack - Lady Green",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5,newP:5,disc:0,unit:""},
+        UV Nagellack - Lady Green",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
     
 
@@ -3522,7 +3526,7 @@
 
                                 
         UV Gel Strips Lavender Mist",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.6,newP:4.6,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.5,newP:4.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lip Smacker
     
 
