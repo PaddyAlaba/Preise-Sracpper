@@ -108,11 +108,18 @@ jobs:
       #      Repository-Pfad ersetzen
       # ─────────────────────────────────────────────────────────────────
       - name: Ergebnis-Datei ins öffentliche Mini-Repo veröffentlichen
-        if: ${{ secrets.PUBLIC_REPO_TOKEN != '' }}
         continue-on-error: true  # bricht den restlichen Lauf nicht ab, falls die Einrichtung noch fehlt/fehlerhaft ist
         env:
           PUBLIC_REPO_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN }}
         run: |
+          # Prüfung bewusst HIER im Skript statt in einer YAML-"if:"-Bedingung:
+          # GitHub Actions erlaubt "secrets" nicht direkt in "if:"-Ausdrücken
+          # (Sicherheitseinschränkung) – das führt sonst zu "Unrecognized
+          # named-value: 'secrets'".
+          if [ -z "$PUBLIC_REPO_TOKEN" ]; then
+            echo "ℹ️  PUBLIC_REPO_TOKEN ist nicht gesetzt – Veröffentlichung ins öffentliche Mini-Repo wird übersprungen."
+            exit 0
+          fi
           # ⚠️ Repository-Pfad unten anpassen!
           PUBLIC_REPO="PaddyAlaba/focosm-preise-daten"
           git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/${PUBLIC_REPO}.git" public-mirror
