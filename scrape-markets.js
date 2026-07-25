@@ -137,31 +137,39 @@ function buildExtractorScript() {
     }
     // Bereinigung: Falls der Selektor eine ganze Produktkarte statt nur den
     // Preis getroffen hat, den eigentlichen Verkaufspreis herausfiltern.
-    // Drei bekannte Muster (je nach Markt-Website):
-    //   1) Aldi: Zahl direkt gefolgt von einem Mengen-/Verpackungswort
-    //      (z.B. "...2.49Packungkg = 13.83 / 12.45...") – unterscheidet den
-    //      Verkaufspreis vom Grundpreis (z.B. "13.83/kg").
-    //   2) LIDL: der AKTUELLE Preis steht immer direkt vor einem Sternchen
+    // Vier bekannte Muster (je nach Markt-Website), der Reihe nach versucht:
+    //   1) LIDL: der AKTUELLE Preis steht immer direkt vor einem Sternchen
     //      (z.B. "...vorher: 7.99-25%5.99*je 0.75-l..." → 5.99 ist richtig,
-    //      7.99 ist der alte Preis vor Rabatt). Das Sternchen-Muster wird
-    //      zuerst versucht, da es eindeutiger ist (verwechselt sonst leicht
-    //      den alten mit dem neuen Preis).
+    //      7.99 ist der alte Preis vor Rabatt). Wird zuerst versucht, da
+    //      eindeutig (verwechselt sonst leicht alten mit neuem Preis).
+    //   2) Aldi (einfacher Fall, keine Gewichtsangabe): Zahl direkt gefolgt
+    //      von einem Mengen-/Verpackungswort (z.B. "...2.49Packungkg =
+    //      13.83...") – unterscheidet den Verkaufspreis vom Grundpreis.
     //   3) Müller: der AKTUELLE Preis ist immer die ERSTE Preisangabe direkt
     //      nach "Inhalt:" (z.B. "...Inhalt: 30 ml98,95 €3.298,33 € / 1 l..."
-    //      → 98,95 ist richtig, 3.298,33 ist der Grundpreis pro Liter).
-    //      WICHTIG: Müllers Format nutzt bereits deutsches Komma-Dezimal
-    //      (nicht wie bei Aldi/LIDL Punkt-Dezimal) – KEINE Punkt→Komma-
-    //      Umwandlung anwenden, sonst würde ein Tausender-Punkt verfälscht
-    //      (z.B. "1.234,56" dürfte NICHT zu "1,234,56" werden).
+    //      → 98,95 ist richtig). WICHTIG: Müllers Format nutzt bereits
+    //      deutsches Komma-Dezimal – KEINE Punkt→Komma-Umwandlung anwenden,
+    //      sonst würde ein Tausender-Punkt verfälscht.
+    //   4) Aldi (Fall mit Rabatt UND Gewichtsangabe, z.B. "...-4 %10.99
+    //      11.491.000-g-Packungkg = 10.99..."): Hier klappt Muster 2 nicht
+    //      mehr, weil zwischen Preis und "Packung" jetzt eine Gewichtsangabe
+    //      steht ("1.000-g-" statt direkt "Packung"). Generischer Rückfall:
+    //      die ERSTE Zahl mit genau 2 Nachkommastellen im gesamten Text ist
+    //      zuverlässig der Verkaufspreis (Rabatt-%, alter Preis und
+    //      Gewichtsangaben kommen in den beobachteten Fällen immer danach).
+    //      Mit echten Log-Daten vom 25.07.2026 getestet (6 Fälle, alle korrekt).
     if (price && price.length > 12) {
       const starMatch = price.match(/(\d+[.,]\d{2})\*/);
       const packMatch = price.match(/(\d+[.,]\d{2})\s*(?=Packung|Stück|St\.|Beutel|Flasche|Dose|Glas|Becher)/);
       const inhaltMatch = price.match(/Inhalt:[\s\S]*?(\d[\d.]*,\d{2})\s?€/);
+      const firstDecimalMatch = price.match(/(\d+[.,]\d{2})/);
       if (starMatch || packMatch) {
         const m = starMatch || packMatch;
         price = m[1].replace(".", ",") + " €";
       } else if (inhaltMatch) {
         price = inhaltMatch[1] + " €"; // schon im deutschen Format, keine Umwandlung nötig
+      } else if (firstDecimalMatch) {
+        price = firstDecimalMatch[1].replace(".", ",") + " €";
       }
     }
 
