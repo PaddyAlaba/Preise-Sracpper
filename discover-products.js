@@ -178,8 +178,22 @@ function normalizeUrl(url) {
   return url.split("#")[0];
 }
 
+// Strengerer Vergleichs-Schlüssel NUR zur Duplikat-Erkennung (nicht für die
+// tatsächlich gespeicherte/besuchte URL!): entfernt zusätzlich alle
+// Abfrageparameter (?...). Grund: Manche Märkte (z.B. LIDL, Rossmann)
+// hängen Tracking-Parameter wie "?fromRecommendation=true&scenario=..."
+// an ansonsten identische Produkt-URLs an – ohne diese Zusatzprüfung
+// wurde dasselbe Produkt mehrfach als "neu" erkannt und mehrfach
+// gespeichert (führte zu doppelten Einträgen mit identischem Preis in
+// FoCoSm, siehe Rückmeldung vom 25.07.2026). Die eigentlich gespeicherte
+// URL bleibt unverändert vollständig, damit sie weiterhin funktioniert.
+function dedupKey(url) {
+  return normalizeUrl(url).split("?")[0];
+}
+
 async function crawlFromStartPage(page, storeKey, startUrl, stats) {
   const productUrls = new Set();
+  const seenProductKeys = new Set(); // für die strengere Duplikat-Prüfung (siehe dedupKey)
   const visitedPages = new Set();
   let frontier = [{ url: startUrl, depth: 0 }];
   let pagesForThisStore = 0;
@@ -219,7 +233,8 @@ async function crawlFromStartPage(page, storeKey, startUrl, stats) {
     let foundProducts = 0, foundCategories = 0;
     for (const href of uniqueLinks) {
       const kind = classify(storeKey, href);
-      if (kind === "product" && !productUrls.has(href)) {
+      if (kind === "product" && !seenProductKeys.has(dedupKey(href))) {
+        seenProductKeys.add(dedupKey(href));
         productUrls.add(href);
         foundProducts++;
       } else if (kind === "category" && depth < MAX_DEPTH && !visitedPages.has(href)) {
