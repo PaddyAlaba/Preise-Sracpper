@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T15:55:40.998Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T17:30:08.252Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -141,7 +141,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Mizellenwasser – Mizellenwasser",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.35,newP:1.35,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Riegel Brownie-Geschmack – High-Protein-Riegel Brownie-Geschmack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.85,newP:0.85,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Bio-Landbrötchen Kernig – Bio-Landbrötchen Kernig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Handcreme Olive – Handcreme Olive",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.7,newP:0.7,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Bio-Tofu geräuchert – Bio-Tofu geräuchert",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Feuchtigkeitsfluid Energykick – Feuchtigkeitsfluid Energykick",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.35,newP:2.35,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"WC-Reiniger Zitrone – WC-Reiniger Zitrone",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
@@ -151,7 +150,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Wattestäbchen – Wattestäbchen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.7,newP:0.7,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Knoppers – Knoppers",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Rahm-Spinat – Rahm-Spinat",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Knoppers Riegel – Knoppers Riegel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Pom-Bär – Pom-Bär",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.79,newP:1.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Schlemmerfilet à la Bordelaise – Schlemmerfilet à la Bordelaise",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.89,newP:4.89,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Butterkeks – Butterkeks, 200 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
@@ -245,7 +243,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"nimm2 Lachgummi – Joghurt Softies, 225 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"nimm2 Lachgummi – Joghurt, 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Feuchtfutter – Feuchtfutter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.65,newP:0.65,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Pils – Pils",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Milchreis – Milchreis",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Original Taste / Zero Sugar – Original Taste / Zero Sugar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Die Ofenfrische Salami – Die Ofenfrische Salami",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
@@ -3949,12 +3946,11 @@
     
 
                                 
-        Babys Erste Bio Klößchen – Hafer, 23g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"little BITIES
+        Babys Erste Bio Klößchen – little BITIES
     
 
                                 
-        Babys Erste Bio Klößchen – Hafer, 23g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+        Babys Erste Bio Klößchen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"bebeconfort
     
 
@@ -4108,3 +4104,12 @@
                                 
         Haftnotizwürfel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:119.8,newP:119.8,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"WellMix
+    
+
+                                
+        Zero Sirup Cola Lemon Flavour – WellMix
+    
+
+                                
+        Zero Sirup Cola Lemon Flavour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
