@@ -45,20 +45,21 @@ const STORES = require("./stores.config.js");
 const START_PAGES = [
   { store: "aldi",      url: "https://www.aldi-nord.de/sortiment.html" },          // ✅ bestätigt funktionierend
   { store: "aldi_s",    url: "https://www.aldi-sued.de/sortiment.html" },          // Vermutung nach demselben Muster wie Aldi Nord
-  { store: "kaufland",  url: "https://www.kaufland.de/angebote/" },
+  { store: "kaufland",  url: "https://filiale.kaufland.de/sortiment.html?intcid=Home+Marketplace_None_None_Assortment%3ANavi-Marktplatz" },
   { store: "rewe",      url: "https://www.rewe.de/angebote/" },
   { store: "dm",        url: "https://www.dm.de/angebote/" },
-  { store: "rossmann",  url: "https://www.rossmann.de/de/angebote.html" },
-  { store: "edeka",     url: "https://www.edeka.de/angebote/" },
+  { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/neu-im-sortiment" },
+  { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" }, // echter Online-Shop (EDEKA Südwest), nicht die dezentrale Hauptseite
   { store: "netto",     url: "https://www.netto-online.de/angebote/" },
   { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
-  { store: "penny",     url: "https://www.penny.de/angebote" },
+  { store: "penny",     url: "https://shop.penny.de/" }, // echter Online-Shop, getrennt von der Prospekt-Seite penny.de
   { store: "norma",     url: "https://www.norma-online.de/de/angebote/" },
-  { store: "globus",    url: "https://www.globus.de/angebote/" },
+  { store: "globus",    url: "https://www.globus.de/sortiment/index.php" }, // allgemeine Sortiments-Übersicht statt Wochenangebote
   { store: "famila",    url: "https://www.famila.de/angebote/" },
   { store: "marktkauf", url: "https://www.marktkauf.de/angebote/" },
   { store: "nahkauf",   url: "https://www.nahkauf.de/angebote/" },
-  { store: "denns",     url: "https://www.biomarkt.de/angebote/" },
+  // "denns" bewusst entfernt: bestätigt kein allgemeiner Online-Shop
+  // vorhanden (siehe stores.config.js) – würde nur Zeit/Budget verschwenden.
   { store: "mueller",   url: "https://www.mueller.de/angebote/" },
   // "real" bewusst ausgelassen: real.de existiert seit 2021 nicht mehr
   // eigenständig, sondern leitet zu kaufland.de weiter (siehe stores.config.js,
@@ -93,12 +94,19 @@ const PRODUCT_LINK_PATTERNS = {
   dm: /\/p\d+\.html$/,
   rossmann: /\/p\/.+/,
   rewe: /\/p\/.+/,
-  edeka: /\/(produkte|artikel)\/.+/,
+  edeka: /edeka24\.de\/[^/#?]+-\d+\/?$|edeka24\.de\/.+\/p\/.+/,  // edeka24.de-Produktseiten, Muster ungetestet
   netto: /\/(produkt|artikel)\/.+/,
   lidl: /\/p\/.+/,
-  penny: /\/(produkt|artikel)\/.+/,
+  // PENNY: Einzelne Angebots-/Produktseiten sehen aus wie
+  // "/angebote/top-angebote/coca-cola-fanta-sprite-oder-mezzo-mix" – also
+  // GENAU ZWEI Pfad-Segmente nach "/angebote/". Seiten mit nur EINEM
+  // Segment (z.B. "/angebote/top-angebote/") sind dagegen echte
+  // Kategorien. Bestätigt durch echten Lauf vom 24.07.2026.
+  // PENNY: altes Muster (penny.de/angebote/.../...) bleibt als Fallback, plus
+  // eine Vermutung für den neuen Online-Shop shop.penny.de (Struktur ungetestet)
+  penny: /shop\.penny\.de\/(p|product)\/.+|penny\.de\/angebote\/[^/#?]+\/[^/#?]+\/?(?:[?#].*)?$/,
   norma: /\/(produkt|artikel)\/.+/,
-  globus: /\/(produkt|artikel)\/.+/,
+  globus: /\/(produkt|artikel)\/.+/,  // Muster ungetestet für produkte.globus.de-Struktur
   famila: /\/(produkt|artikel)\/.+/,
   marktkauf: /\/(produkt|artikel)\/.+/,
   nahkauf: /\/(produkt|artikel)\/.+/,
@@ -112,16 +120,22 @@ const PRODUCT_LINK_PATTERNS = {
 const CATEGORY_LINK_PATTERNS = {
   aldi: /aldi-nord\.de\/(sortiment|kategorie|c\/).+/,
   aldi_s: /aldi-sued\.de\/(sortiment|kategorie|c\/).+/,
-  kaufland: /kaufland\.de\/(kategorie|c\/|angebote).+/,
+  // Kaufland nutzt teils die Subdomain "filiale.kaufland.de" statt "www." –
+  // das Muster unten matcht "kaufland.de/" als Teilstring, funktioniert also
+  // unabhängig von der Subdomain. "sortiment" ergänzt (echte URL vom Nutzer).
+  kaufland: /kaufland\.de\/(sortiment|kategorie|c\/|angebote).+/,
   rewe: /rewe\.de\/(angebote|kategorie|c\/).+/,
   dm: /dm\.de\/(angebote|kategorie|c\/).+/,
-  rossmann: /rossmann\.de\/(angebote|kategorie|c\/).+/,
-  edeka: /edeka\.de\/(angebote|kategorie|c\/).+/,
+  // Rossmann hat ein Sprachpräfix im Pfad (z.B. "/de/angebote/m/...") –
+  // Muster daher nicht direkt an "rossmann.de/" gebunden, sondern sucht die
+  // Schlüsselwörter irgendwo im weiteren Pfad.
+  rossmann: /rossmann\.de\/.*(angebote|kategorie|sortiment)/,
+  edeka: /edeka24\.de\/(nach-marke|kategorie|reduzierte-artikel|c\/).+/,
   netto: /netto-online\.de\/(angebote|kategorie|c\/).+/,
   lidl: /lidl\.de\/(angebote|c\/).+/,
-  penny: /penny\.de\/(angebote|kategorie|c\/).+/,
+  penny: /shop\.penny\.de\/.+|penny\.de\/(angebote|kategorie|c\/).+/,
   norma: /norma-online\.de\/(angebote|kategorie|c\/).+/,
-  globus: /globus\.de\/(angebote|kategorie|c\/).+/,
+  globus: /globus\.de\/sortiment\/.+|produkte\.globus\.de\/.+/,
   famila: /famila\.de\/(angebote|kategorie|c\/).+/,
   marktkauf: /marktkauf\.de\/(angebote|kategorie|c\/).+/,
   nahkauf: /nahkauf\.de\/(angebote|kategorie|c\/).+/,
@@ -155,6 +169,15 @@ async function visitPage(page, url) {
   return page.evaluate(() => Array.from(document.querySelectorAll("a[href]")).map(a => a.href));
 }
 
+// Entfernt den Anker-/Sprungmarken-Teil einer URL (alles ab "#") – der
+// verändert den Seiteninhalt nicht, führt aber ohne Normalisierung dazu,
+// dass dieselbe Produktseite mehrfach besucht/gescraped wird (z.B.
+// ".../p/123" und ".../p/123#GRP_WARNHINWEISE" wurden bisher als zwei
+// verschiedene Produkte gezählt – reine Verschwendung von Zeit/Budget).
+function normalizeUrl(url) {
+  return url.split("#")[0];
+}
+
 async function crawlFromStartPage(page, storeKey, startUrl, stats) {
   const productUrls = new Set();
   const visitedPages = new Set();
@@ -175,7 +198,8 @@ async function crawlFromStartPage(page, storeKey, startUrl, stats) {
       break;
     }
 
-    const { url, depth } = frontier.shift();
+    const { url: rawUrl, depth } = frontier.shift();
+    const url = normalizeUrl(rawUrl);
     if (visitedPages.has(url)) continue;
     visitedPages.add(url);
     stats.pagesVisited++;
@@ -191,7 +215,7 @@ async function crawlFromStartPage(page, storeKey, startUrl, stats) {
     }
     await sleep(DELAY_MS);
 
-    const uniqueLinks = [...new Set(links)];
+    const uniqueLinks = [...new Set(links.map(normalizeUrl))];
     let foundProducts = 0, foundCategories = 0;
     for (const href of uniqueLinks) {
       const kind = classify(storeKey, href);
