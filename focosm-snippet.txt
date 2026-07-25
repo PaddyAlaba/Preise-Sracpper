@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T09:37:40.787Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T10:19:42.669Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -2172,3 +2172,894 @@
 
                                 
         Tropical Blush 01 Paradise Peach",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"RIVAL loves me
+    
+
+                                
+        Tropical Blush 02 Flamingo Pink – RIVAL loves me
+    
+
+                                
+        Tropical Blush 02 Flamingo Pink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Polenta – enerBiO
+    
+
+                                
+        Polenta",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Beauty Boost Serum – ISANA
+    
+
+                                
+        Beauty Boost Serum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Estrid
+    
+
+                                
+        Estrid Starter Kit Ribbon – Estrid
+    
+
+                                
+        Estrid Starter Kit Ribbon",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kühlbeutel – IDEENWELT
+    
+
+                                
+        Kühlbeutel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Babydream
+    
+
+                                
+        Premium Windeln Größe 6 XL, 30 Stück, 14-20 kg – Babydream
+    
+
+                                
+        Premium Windeln Größe 6 XL, 30 Stück, 14-20 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.29,newP:5.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"sunozon Kids
+    
+
+                                
+        Anti Sand* Sonnenlotion LSF 50 – sunozon Kids
+    
+
+                                
+        Anti Sand* Sonnenlotion LSF 50",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Shirin Beauty
+    
+
+                                
+        Körpermilch Glazed Strawberry Butter Cream – Shirin Beauty
+    
+
+                                
+        Körpermilch Glazed Strawberry Butter Cream",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Bali Gents
+    
+
+                                
+        Sea Salt Spray – Bali Gents
+    
+
+                                
+        Sea Salt Spray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Pedicure Ballerina – Doonails
+    
+
+                                
+        Press Ons Pedicure Ballerina",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Pedicure Love Paris – Doonails
+    
+
+                                
+        Press Ons Pedicure Love Paris",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Pedicure Sunset Coral – Doonails
+    
+
+                                
+        Press Ons Pedicure Sunset Coral",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Pedicure Valentine Crush – Doonails
+    
+
+                                
+        Press Ons Pedicure Valentine Crush",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Badekristalle Meer für Dich – ISANA
+    
+
+                                
+        Badekristalle Meer für Dich",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.59,newP:0.59,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Cremeseife Lemon & Lime – ISANA
+    
+
+                                
+        Cremeseife Lemon & Lime",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.65,newP:0.65,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"YEAUTY
+    
+
+                                
+        Emily in Paris Ceramide Croissant Augenmaske – YEAUTY
+    
+
+                                
+        Emily in Paris Ceramide Croissant Augenmaske",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        2er Set Badezimmerbox klein grün – IDEENWELT
+    
+
+                                
+        2er Set Badezimmerbox klein grün",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        2er Set Badezimmerbox klein weiß – IDEENWELT
+    
+
+                                
+        2er Set Badezimmerbox klein weiß",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        2er Set Badezimmerbox klein grün – IDEENWELT
+    
+
+                                
+        2er Set Badezimmerbox klein grün",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Eisschälchen-Set pastell – IDEENWELT
+    
+
+                                
+        Eisschälchen-Set pastell",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.5,newP:2.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Fußreinigungsmatte grün – IDEENWELT
+    
+
+                                
+        Fußreinigungsmatte grün",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Fußreinigungsmatte blau – IDEENWELT
+    
+
+                                
+        Fußreinigungsmatte blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Fußreinigungsmatte grün – IDEENWELT
+    
+
+                                
+        Fußreinigungsmatte grün",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Deotücher Sensitiv – ISANA
+    
+
+                                
+        Deotücher Sensitiv",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Holy Hydra Toner Spray – ISANA
+    
+
+                                
+        Holy Hydra Toner Spray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Shirin Beauty
+    
+
+                                
+        Körperpeeling Glazed Strawberry Butter Cream – Shirin Beauty
+    
+
+                                
+        Körperpeeling Glazed Strawberry Butter Cream",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.95,newP:7.95,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Meeressound-Box – IDEENWELT
+    
+
+                                
+        Meeressound-Box",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        3er Set Reise Vakuumbeutel hellgrün – IDEENWELT
+    
+
+                                
+        3er Set Reise Vakuumbeutel hellgrün",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.5,newP:2.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kinder-Grill – IDEENWELT
+    
+
+                                
+        Kinder-Grill",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Babydream
+    
+
+                                
+        Premium Windeln Größe 4+ Maxi+, 36 Stück, 9-15 kg – Babydream
+    
+
+                                
+        Premium Windeln Größe 4+ Maxi+, 36 Stück, 9-15 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.29,newP:5.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Lipbalm Juicy Strawberry – ISANA
+    
+
+                                
+        Lipbalm Juicy Strawberry",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Alnatura
+    
+
+                                
+        Bio Pistaziendrink ohne Zucker – Alnatura
+    
+
+                                
+        Bio Pistaziendrink ohne Zucker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Babydream
+    
+
+                                
+        Premium Windeln Größe 4 Maxi, 40 Stück, 8-14 kg – Babydream
+    
+
+                                
+        Premium Windeln Größe 4 Maxi, 40 Stück, 8-14 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.29,newP:5.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        WC-Sitz Bambus – IDEENWELT
+    
+
+                                
+        WC-Sitz Bambus",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        WC-Sitz Bambus – IDEENWELT
+    
+
+                                
+        WC-Sitz Bambus",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        WC-Sitz weiß – IDEENWELT
+    
+
+                                
+        WC-Sitz weiß",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA KiDS
+    
+
+                                
+        3in1 Dusche, Shampoo & Pflegespülung Fußball Star – ISANA KiDS
+    
+
+                                
+        3in1 Dusche, Shampoo & Pflegespülung Fußball Star",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Kräutertee Rosmarin & Thymian – enerBiO
+    
+
+                                
+        Kräutertee Rosmarin & Thymian",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Babydream
+    
+
+                                
+        Wolkenweiche Pflegetücher – Babydream
+    
+
+                                
+        Wolkenweiche Pflegetücher",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Heißluftfritteuse 4,5 L – IDEENWELT
+    
+
+                                
+        Heißluftfritteuse 4,5 L",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Schaumbad Tropical Sunset – ISANA
+    
+
+                                
+        Schaumbad Tropical Sunset",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Solar-Gartenstecker cappuccino – IDEENWELT
+    
+
+                                
+        Solar-Gartenstecker cappuccino",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Solar-Gartenstecker schwarz – IDEENWELT
+    
+
+                                
+        Solar-Gartenstecker schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        BABY DRY Windeln Gr.4 Maxi (9-14kg) BigEco Overfill 78 ST – Pampers
+    
+
+                                
+        BABY DRY Windeln Gr.4 Maxi (9-14kg) BigEco Overfill 78 ST",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:20.99,newP:20.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        Baby Dry Windeln Gr.5 Junior (11-16kg) XXL Pack 120 Stück – Pampers
+    
+
+                                
+        Baby Dry Windeln Gr.5 Junior (11-16kg) XXL Pack 120 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:35.99,newP:35.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Isana Rasiere Perfect Smooth Hot Pink – ISANA
+    
+
+                                
+        Isana Rasiere Perfect Smooth Hot Pink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.79,newP:5.79,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Musselin-Bademantel Gr. L/XL – IDEENWELT
+    
+
+                                
+        Musselin-Bademantel Gr. L/XL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Musselin-Bademantel Gr. S/M – IDEENWELT
+    
+
+                                
+        Musselin-Bademantel Gr. S/M",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Mani- und Pediküre-Set – IDEENWELT
+    
+
+                                
+        Mani- und Pediküre-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Badteppich Bath – IDEENWELT
+    
+
+                                
+        Badteppich Bath",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Badteppich blau – IDEENWELT
+    
+
+                                
+        Badteppich blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Badteppich Bath – IDEENWELT
+    
+
+                                
+        Badteppich Bath",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Trockenshampoo Sensitiv – ISANA
+    
+
+                                
+        Trockenshampoo Sensitiv",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Sand- und Wasserspielzeug-Koffer – IDEENWELT
+    
+
+                                
+        Sand- und Wasserspielzeug-Koffer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        BABY DRY Windeln Pants Gr.4 Maxi (9-15kg) BigEco Overfill - 68 ST – Pampers
+    
+
+                                
+        BABY DRY Windeln Pants Gr.4 Maxi (9-15kg) BigEco Overfill - 68 ST",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:20.99,newP:20.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Herbal Essences
+    
+
+                                
+        Haarshampoo Fiji Schwerelose Feuchtigkeit – Herbal Essences
+    
+
+                                
+        Haarshampoo Fiji Schwerelose Feuchtigkeit",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wassermalbuch Tiere – IDEENWELT
+    
+
+                                
+        Wassermalbuch Tiere",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wassermalbuch Tiere – IDEENWELT
+    
+
+                                
+        Wassermalbuch Tiere",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wassermalbuch Mein allererstes Wassermalbuch – IDEENWELT
+    
+
+                                
+        Wassermalbuch Mein allererstes Wassermalbuch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wassermalbuch Meerjungfrauen – IDEENWELT
+    
+
+                                
+        Wassermalbuch Meerjungfrauen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"WellMix
+    
+
+                                
+        Iced Matcha Latte  Strawberry Flavour – WellMix
+    
+
+                                
+        Iced Matcha Latte  Strawberry Flavour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.99,newP:13.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"domol
+    
+
+                                
+        Wäscheparfüm Perlen Sensual Blossom – domol
+    
+
+                                
+        Wäscheparfüm Perlen Sensual Blossom",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.29,newP:3.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"domol
+    
+
+                                
+        Wäscheparfüm Perlen Fresh Moments – domol
+    
+
+                                
+        Wäscheparfüm Perlen Fresh Moments",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.29,newP:3.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Multipower
+    
+
+                                
+        Syrup Boost Orange-Spritz – Multipower
+    
+
+                                
+        Syrup Boost Orange-Spritz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Diana zur Löwen
+    
+
+                                
+        Perfume Mist Golden Bloom – Diana zur Löwen
+    
+
+                                
+        Perfume Mist Golden Bloom",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Bali Curls
+    
+
+                                
+        ACV Clarifying Shampoo – Bali Curls
+    
+
+                                
+        ACV Clarifying Shampoo",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Old Spice
+    
+
+                                
+        Duschgel 3-in-1 Cold Spice – Old Spice
+    
+
+                                
+        Duschgel 3-in-1 Cold Spice",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Diana zur Löwen
+    
+
+                                
+        Perfume Mist Juicy Spell – Diana zur Löwen
+    
+
+                                
+        Perfume Mist Juicy Spell",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"GENUSS PLUS KIDS
+    
+
+                                
+        Bio Smoothie Drops Himbeere & Heidelbeere mit Joghurt – GENUSS PLUS KIDS
+    
+
+                                
+        Bio Smoothie Drops Himbeere & Heidelbeere mit Joghurt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"nerds
+    
+
+                                
+        10% Azelaic Acid Cream-Serum – nerds
+    
+
+                                
+        10% Azelaic Acid Cream-Serum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.89,newP:13.89,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Old Spice
+    
+
+                                
+        Deodorant Stick Cold Spice – Old Spice
+    
+
+                                
+        Deodorant Stick Cold Spice",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.69,newP:4.69,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"NIVEA SUN
+    
+
+                                
+        Intensive Pflege After Sun – NIVEA SUN
+    
+
+                                
+        Intensive Pflege After Sun",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wasserspielzeug Tulpe – IDEENWELT
+    
+
+                                
+        Wasserspielzeug Tulpe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wasserspielzeug Schnecke – IDEENWELT
+    
+
+                                
+        Wasserspielzeug Schnecke",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wasserspielzeug Tulpe – IDEENWELT
+    
+
+                                
+        Wasserspielzeug Tulpe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Shirin Beauty
+    
+
+                                
+        Körperöl Glazed Strawberry Butter Cream – Shirin Beauty
+    
+
+                                
+        Körperöl Glazed Strawberry Butter Cream",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        WC-Rollenhalter – IDEENWELT
+    
+
+                                
+        WC-Rollenhalter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Always
+    
+
+                                
+        Daily Slipeinlagen Fresh Normal ohne Duft Gigapack 76 – Always
+    
+
+                                
+        Daily Slipeinlagen Fresh Normal ohne Duft Gigapack 76",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.59,newP:4.59,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Alnatura
+    
+
+                                
+        Bio Zimt-Zucker Reiswaffeln – Alnatura
+    
+
+                                
+        Bio Zimt-Zucker Reiswaffeln",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Jacobs
+    
+
+                                
+        Kaffeekonzentrat Sweet Caramel – Jacobs
+    
+
+                                
+        Kaffeekonzentrat Sweet Caramel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kosmetikeimer 3 L hellgrau – IDEENWELT
+    
+
+                                
+        Kosmetikeimer 3 L hellgrau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kosmetikeimer 3 L hellgrau – IDEENWELT
+    
+
+                                
+        Kosmetikeimer 3 L hellgrau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kosmetikeimer 3 L schwarz – IDEENWELT
+    
+
+                                
+        Kosmetikeimer 3 L schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Digitale Kofferwaage – IDEENWELT
+    
+
+                                
+        Digitale Kofferwaage",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"GENUSS PLUS
+    
+
+                                
+        Water Cubes Lime-Mint – GENUSS PLUS
+    
+
+                                
+        Water Cubes Lime-Mint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Shirin Beauty
+    
+
+                                
+        Körperbutter Glazed Strawberry Butter Cream – Shirin Beauty
+    
+
+                                
+        Körperbutter Glazed Strawberry Butter Cream",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Estrid
+    
+
+                                
+        Estrid Starter Kit Space – Estrid
+    
+
+                                
+        Estrid Starter Kit Space",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        BABY DRY Windeln Gr. 5 Junior (11-16kg) BigEco Overfill - 68 ST – Pampers
+    
+
+                                
+        BABY DRY Windeln Gr. 5 Junior (11-16kg) BigEco Overfill - 68 ST",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:20.99,newP:20.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Babydream
+    
+
+                                
+        Premium Windeln Größe 7 XXL, 28 Stück, ab 16 kg – Babydream
+    
+
+                                
+        Premium Windeln Größe 7 XXL, 28 Stück, ab 16 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.39,newP:5.39,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Glas-Frischhalte-Dosen 2er-Set – IDEENWELT
+    
+
+                                
+        Glas-Frischhalte-Dosen 2er-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"WellMix
+    
+
+                                
+        High Protein Tortilla Chips Sweet & Onion Flavour – WellMix
+    
+
+                                
+        High Protein Tortilla Chips Sweet & Onion Flavour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"e.l.f. Cosmetics
+    
+
+                                
+        Soft Glam Cream Bronzer Stick Medium – e.l.f. Cosmetics
+    
+
+                                
+        Soft Glam Cream Bronzer Stick Medium",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pritt
+    
+
+                                
+        Klebestift – Pritt
+    
+
+                                
+        Klebestift",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"STABILO
+    
+
+                                
+        10er Set Pen 68 Filzstifte – STABILO
+    
+
+                                
+        10er Set Pen 68 Filzstifte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.49,newP:10.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pelikan
+    
+
+                                
+        Wachsmaler 665/8 D – Pelikan
+    
+
+                                
+        Wachsmaler 665/8 D",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.79,newP:5.79,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pelikan
+    
+
+                                
+        Wachsmalstifte 665/10 mit Schiebehülse, 10 Stück – Pelikan
+    
+
+                                
+        Wachsmalstifte 665/10 mit Schiebehülse, 10 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pelikan
+    
+
+                                
+        Füllhalter Twist eco – Pelikan
+    
+
+                                
+        Füllhalter Twist eco",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pelikan
+    
+
+                                
+        Deckfarbkasten K12 mit 12 Farben und 1 Tube Deckweiß – Pelikan
+    
+
+                                
+        Deckfarbkasten K12 mit 12 Farben und 1 Tube Deckweiß",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Noris
+    
+
+                                
+        Buntstift Noris colour – Noris
+    
+
+                                
+        Buntstift Noris colour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
