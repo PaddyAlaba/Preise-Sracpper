@@ -88,3 +88,38 @@ jobs:
             echo "Push fehlgeschlagen, Versuch $i/3 – erneuter Anlauf nach kurzer Pause…"
             sleep 5
           done
+
+      # ─────────────────────────────────────────────────────────────────
+      # Dieses Repository bleibt PRIVAT (Code/Selektoren nicht öffentlich).
+      # Nur die Ergebnis-Datei wird zusätzlich in ein zweites, ÖFFENTLICHES
+      # Mini-Repository veröffentlicht, damit FoCoSm sie ohne Anmeldung per
+      # fetch() laden kann (raw.githubusercontent.com funktioniert nur bei
+      # öffentlichen Repos). Der Zugriffs-Token bleibt dabei server-seitig
+      # in GitHub Actions – er taucht nie im Browser/Code der App auf.
+      #
+      # EINMALIGE EINRICHTUNG (siehe README.md, Abschnitt "Private bleiben"):
+      #   1. Neues, LEERES, ÖFFENTLICHES Repository anlegen (z.B. "focosm-preise-daten")
+      #   2. Fine-grained Personal Access Token erstellen, NUR mit Zugriff auf
+      #      dieses eine neue Repository, Berechtigung "Contents: Read and write"
+      #   3. Diesen Token hier im PRIVATEN Repo als Secret hinterlegen:
+      #      Settings → Secrets and variables → Actions → New repository secret
+      #      Name: PUBLIC_REPO_TOKEN
+      #   4. Unten "DEIN-NUTZERNAME/focosm-preise-daten" durch deinen echten
+      #      Repository-Pfad ersetzen
+      # ─────────────────────────────────────────────────────────────────
+      - name: Ergebnis-Datei ins öffentliche Mini-Repo veröffentlichen
+        if: ${{ secrets.PUBLIC_REPO_TOKEN != '' }}
+        continue-on-error: true  # bricht den restlichen Lauf nicht ab, falls die Einrichtung noch fehlt/fehlerhaft ist
+        env:
+          PUBLIC_REPO_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN }}
+        run: |
+          # ⚠️ Repository-Pfad unten anpassen!
+          PUBLIC_REPO="PaddyAlaba/focosm-preise-daten"
+          git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/${PUBLIC_REPO}.git" public-mirror
+          cp markt-produkte.json public-mirror/markt-produkte.json
+          cd public-mirror
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add markt-produkte.json
+          git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
+          git push
