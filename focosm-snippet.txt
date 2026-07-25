@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T06:29:52.399Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T09:37:40.787Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -32,6 +32,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Bio-Kaffee, Fairtrade – Bio-Kaffee, Fairtrade",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3,newP:3,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Unser Bester – Unser Bester",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14,newP:14,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Gold - entkoffeiniert – Gold - entkoffeiniert",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5,newP:5,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Mahlkaffee Mild – Mahlkaffee Mild",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5,newP:5,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Mahlkaffee Gold – Mahlkaffee Gold",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5,newP:5,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Sonnenmilch LSF 50 – Sonnenmilch LSF 50",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:50,newP:50,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Sonnenmilch LSF 30 – Sonnenmilch LSF 30",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:30,newP:30,disc:0,unit:""},
@@ -1305,3 +1306,869 @@
   {store:"Müller",storeId:"mueller",name:"Prym Sicherheitsnadeln Messing 19/23/27 mm goldfarbig – Prym Sicherheitsnadeln Messing 19/23/27 mm goldfarbig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.3,newP:4.3,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Prym Sicherheitsnadeln ST 27/38/50 mm schwarz – Prym Sicherheitsnadeln ST 27/38/50 mm schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.3,newP:4.3,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Prym Super-Elastic 7 mm weiß – Prym Super-Elastic 7 mm weiß",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.2,newP:8.2,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 5 Junior Plus 12-17kg Monatsbox – Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 5 Junior Plus 12-17kg Monatsbox",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:60.99,newP:60.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 6 Extra Large (13+ kg) Monatsbox 144 Stück – Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 6 Extra Large (13+ kg) Monatsbox 144 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.95,newP:59.95,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Nuss-Nougat-Creme – enerBiO
+    
+
+                                
+        Nuss-Nougat-Creme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.19,newP:3.19,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"DKNY
+    
+
+                                
+        Be Delicious, Body Mist 250 ml – DKNY
+    
+
+                                
+        Be Delicious, Body Mist 250 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Hugo Boss
+    
+
+                                
+        Extreme, EdP 75 ml – Hugo Boss
+    
+
+                                
+        Extreme, EdP 75 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"paco rabanne
+    
+
+                                
+        1 Million Eau de Toilette, würzig-holzig, Herrenduft, 50 ml – paco rabanne
+    
+
+                                
+        1 Million Eau de Toilette, würzig-holzig, Herrenduft, 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:55.99,newP:55.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Etienne Aigner
+    
+
+                                
+        Clear Day, EdT 50 ml – Etienne Aigner
+    
+
+                                
+        Clear Day, EdT 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Tiffany & Co.
+    
+
+                                
+        Tiffany, EdP 30 ml – Tiffany & Co.
+    
+
+                                
+        Tiffany, EdP 30 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Nippli
+    
+
+                                
+        Plus Size Nippelcover Nude mit Kleber – Nippli
+    
+
+                                
+        Plus Size Nippelcover Nude mit Kleber",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Calvin Klein
+    
+
+                                
+        ck be, EdT 50 ml – Calvin Klein
+    
+
+                                
+        ck be, EdT 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Calvin Klein
+    
+
+                                
+        ck be, EdT 100 ml – Calvin Klein
+    
+
+                                
+        ck be, EdT 100 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:43.49,newP:43.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Calvin Klein
+    
+
+                                
+        Be, EdT 200 ml – Calvin Klein
+    
+
+                                
+        Be, EdT 200 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:64.99,newP:64.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Etienne Aigner
+    
+
+                                
+        X Limited, EdT 250 ml – Etienne Aigner
+    
+
+                                
+        X Limited, EdT 250 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.99,newP:22.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Etienne Aigner
+    
+
+                                
+        X-Limited, EdT 125 ml – Etienne Aigner
+    
+
+                                
+        X-Limited, EdT 125 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.99,newP:34.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Hugo Boss
+    
+
+                                
+        Hugo Reversed, EdT 75 ml – Hugo Boss
+    
+
+                                
+        Hugo Reversed, EdT 75 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:32.99,newP:32.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Etienne Aigner
+    
+
+                                
+        Starlight, EdP 30 ml – Etienne Aigner
+    
+
+                                
+        Starlight, EdP 30 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Guy Laroche
+    
+
+                                
+        fidji, EdT 50 ml – Guy Laroche
+    
+
+                                
+        fidji, EdT 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Burberry
+    
+
+                                
+        Brit for him, EdT 50 ml – Burberry
+    
+
+                                
+        Brit for him, EdT 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Hugo Boss
+    
+
+                                
+        Bottled Night, EdT 100 ml – Hugo Boss
+    
+
+                                
+        Bottled Night, EdT 100 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Burberry
+    
+
+                                
+        Brit Sheer for her, EdT 50 ml – Burberry
+    
+
+                                
+        Brit Sheer for her, EdT 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baldessarini
+    
+
+                                
+        Black, EdT 50 ml – Baldessarini
+    
+
+                                
+        Black, EdT 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.99,newP:22.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Reynolds & Reynolds
+    
+
+                                
+        Ocean Infusion, EdP 100 ml – Reynolds & Reynolds
+    
+
+                                
+        Ocean Infusion, EdP 100 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:25.99,newP:25.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Reynolds & Reynolds
+    
+
+                                
+        Midnight Oak, EdP 100 ml – Reynolds & Reynolds
+    
+
+                                
+        Midnight Oak, EdP 100 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:25.99,newP:25.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Etienne Aigner
+    
+
+                                
+        Blue For Men, EdT 125 ml – Etienne Aigner
+    
+
+                                
+        Blue For Men, EdT 125 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"BVLGARI
+    
+
+                                
+        Splendida Tubereuse Mystique, EdP 50 ml – BVLGARI
+    
+
+                                
+        Splendida Tubereuse Mystique, EdP 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:64.99,newP:64.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Reynolds & Reynolds
+    
+
+                                
+        Botanical Bliss, EdP 100 ml – Reynolds & Reynolds
+    
+
+                                
+        Botanical Bliss, EdP 100 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:25.99,newP:25.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Munchkin
+    
+
+                                
+        Trinkbecher mit Trinkhalm, Aprikose 296 ml – Munchkin
+    
+
+                                
+        Trinkbecher mit Trinkhalm, Aprikose 296 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.59,newP:4.59,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"facelle diskret
+    
+
+                                
+        Vorteilspack Pants super Gr. M – facelle diskret
+    
+
+                                
+        Vorteilspack Pants super Gr. M",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:42.99,newP:42.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Cat's Best
+    
+
+                                
+        Katzenstreu Original 40 Liter Vorteilsset – Cat's Best
+    
+
+                                
+        Katzenstreu Original 40 Liter Vorteilsset",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:25.99,newP:25.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Tier – Tier",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.62,newP:1.62,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Cat's Best
+    
+
+                                
+        Katzenstreu Original 20 Liter – Cat's Best
+    
+
+                                
+        Katzenstreu Original 20 Liter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Cat's Best
+    
+
+                                
+        Katzenstreu Original 30 Liter – Cat's Best
+    
+
+                                
+        Katzenstreu Original 30 Liter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:21.99,newP:21.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"facelle diskret
+    
+
+                                
+        Vorteilspack Einlagen extra plus – facelle diskret
+    
+
+                                
+        Vorteilspack Einlagen extra plus",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Medium Round Classic French – Doonails
+    
+
+                                
+        Soft Gel Press Ons Medium Round Classic French",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press On Popcorn Short Round Soft Gel – Doonails
+    
+
+                                
+        Press On Popcorn Short Round Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press On Red Cat Eye Extra Short Soft Gel – Doonails
+    
+
+                                
+        Press On Red Cat Eye Extra Short Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Barbie Girl Extra Short – Doonails
+    
+
+                                
+        Press Ons Barbie Girl Extra Short",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Unstoppables Fresh Sensations – Lenor
+    
+
+                                
+        Wäscheparfüm Unstoppables Fresh Sensations",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.79,newP:4.79,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Pfingstrose Hibiskusblüte – Lenor
+    
+
+                                
+        Wäscheparfüm Pfingstrose Hibiskusblüte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.79,newP:4.79,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Unstoppables Duft von Ariel – Lenor
+    
+
+                                
+        Wäscheparfüm Unstoppables Duft von Ariel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"TENA
+    
+
+                                
+        discreet Maxi Night Einlagen Monatspaket – TENA
+    
+
+                                
+        discreet Maxi Night Einlagen Monatspaket",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Medium Almond Babyboomer – Doonails
+    
+
+                                
+        Soft Gel Press Ons Medium Almond Babyboomer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Classic French Extra Short Square – Doonails
+    
+
+                                
+        Press Ons Classic French Extra Short Square",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Square Blue Dots – Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Square Blue Dots",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press ons Champagne Cat Eye Extra Short Soft Gel – Doonails
+    
+
+                                
+        Press ons Champagne Cat Eye Extra Short Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Marvis
+    
+
+                                
+        Smokers Whitening Zahnpasta Mint – Marvis
+    
+
+                                
+        Smokers Whitening Zahnpasta Mint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.89,newP:10.89,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Cat's Best
+    
+
+                                
+        Katzenstreu Original 10 Liter – Cat's Best
+    
+
+                                
+        Katzenstreu Original 10 Liter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"babywelt
+    
+
+                                
+        Schmusetuch Esel Emil – babywelt
+    
+
+                                
+        Schmusetuch Esel Emil",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Klebesticker – Doonails
+    
+
+                                
+        Klebesticker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Extra Short Pillow Talk – Doonails
+    
+
+                                
+        Soft Gel Press Ons Extra Short Pillow Talk",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Rose Cateye Medium Almond – Doonails
+    
+
+                                
+        Press Ons Rose Cateye Medium Almond",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"KoRo
+    
+
+                                
+        Crispy Protein Bar Chocolate Caramel Style – KoRo
+    
+
+                                
+        Crispy Protein Bar Chocolate Caramel Style",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Square Bubblegum – Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Square Bubblegum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Babyboomer Short Round Soft Gel Press Ons – Doonails
+    
+
+                                
+        Babyboomer Short Round Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Love Paris Short Round Soft Gel Press Ons – Doonails
+    
+
+                                
+        Love Paris Short Round Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press ons Brownie Short Round Soft Gel – Doonails
+    
+
+                                
+        Press ons Brownie Short Round Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Bali Curls
+    
+
+                                
+        Rosemary Thickening Shampoo – Bali Curls
+    
+
+                                
+        Rosemary Thickening Shampoo",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Almond Glazed Chocolate – Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Almond Glazed Chocolate",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Almond Lavender Mist – Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Almond Lavender Mist",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press ons Pillowtalk Short Almond Soft Gel – Doonails
+    
+
+                                
+        Press ons Pillowtalk Short Almond Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Moss Green Short Square Soft Gel Press Ons – Doonails
+    
+
+                                
+        Moss Green Short Square Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lucky Lou
+    
+
+                                
+        Lifestage Adult Tasty-Mix-Box Multipack – Lucky Lou
+    
+
+                                
+        Lifestage Adult Tasty-Mix-Box Multipack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Nagelkleber – Doonails
+    
+
+                                
+        Nagelkleber",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Weißer Riese
+    
+
+                                
+        Universalwaschmittel Pulver Großpackung 90WL – Weißer Riese
+    
+
+                                
+        Universalwaschmittel Pulver Großpackung 90WL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Weißer Riese
+    
+
+                                
+        Colorwaschmittel Pulver Großpackung 90WL – Weißer Riese
+    
+
+                                
+        Colorwaschmittel Pulver Großpackung 90WL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Nescafé
+    
+
+                                
+        Espresso Concentrate Style Vanilla Flavour – Nescafé
+    
+
+                                
+        Espresso Concentrate Style Vanilla Flavour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Swiffer
+    
+
+                                
+        Staubmagnet Nachfüllpackung mit Duft – Swiffer
+    
+
+                                
+        Staubmagnet Nachfüllpackung mit Duft",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"domol
+    
+
+                                
+        Duftkissen Soft Cotton – domol
+    
+
+                                
+        Duftkissen Soft Cotton",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Nescafé
+    
+
+                                
+        Espresso Concentrate Style Black – Nescafé
+    
+
+                                
+        Espresso Concentrate Style Black",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Estrid
+    
+
+                                
+        Reise Duo Set Pearl – Estrid
+    
+
+                                
+        Reise Duo Set Pearl",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        After Sun Duschgel Ocean alchemy – ISANA
+    
+
+                                
+        After Sun Duschgel Ocean alchemy",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Oral-B
+    
+
+                                
+        iO Series 3N Elektrische Zahnbürste Ice Blue – Oral-B
+    
+
+                                
+        iO Series 3N Elektrische Zahnbürste Ice Blue",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:69.99,newP:69.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Oral-B
+    
+
+                                
+        iO Series 3n Elektrische Zahnbürste Matt Black – Oral-B
+    
+
+                                
+        iO Series 3n Elektrische Zahnbürste Matt Black",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:69.99,newP:69.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Estrid
+    
+
+                                
+        4 Rasierklingen mit 5-facher Klinge – Estrid
+    
+
+                                
+        4 Rasierklingen mit 5-facher Klinge",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        HOCl Spray – ISANA
+    
+
+                                
+        HOCl Spray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Gemüse Chips – enerBiO
+    
+
+                                
+        Gemüse Chips",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Raw Chocolate Kakaonibs & Meersalz – enerBiO
+    
+
+                                
+        Raw Chocolate Kakaonibs & Meersalz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.29,newP:3.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Maybelline New York
+    
+
+                                
+        Sky High Tubes Mascara black – Maybelline New York
+    
+
+                                
+        Sky High Tubes Mascara black",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.99,newP:13.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Pillenorganizer – IDEENWELT
+    
+
+                                
+        Pillenorganizer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Eincremehilfe – IDEENWELT
+    
+
+                                
+        Eincremehilfe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Finish
+    
+
+                                
+        Ultimate Plus Natron Caps Sparpack – Finish
+    
+
+                                
+        Ultimate Plus Natron Caps Sparpack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"WellMix
+    
+
+                                
+        High Protein Tortilla Chips Sweet Paprika Flavour – WellMix
+    
+
+                                
+        High Protein Tortilla Chips Sweet Paprika Flavour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kühlbox ca. 12 L – IDEENWELT
+    
+
+                                
+        Kühlbox ca. 12 L",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"domol
+    
+
+                                
+        Spülmaschinen-Deo Citrus Mix – domol
+    
+
+                                
+        Spülmaschinen-Deo Citrus Mix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.89,newP:0.89,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Bio 5-Korn Flocken – enerBiO
+    
+
+                                
+        Bio 5-Korn Flocken",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Heitmann
+    
+
+                                
+        pure Küchenreiniger Natron – Heitmann
+    
+
+                                
+        pure Küchenreiniger Natron",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Make Up Organizer – IDEENWELT
+    
+
+                                
+        Make Up Organizer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kühlpads 3er-Set Zitrus – IDEENWELT
+    
+
+                                
+        Kühlpads 3er-Set Zitrus",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kühlpads 3er-Set Exotik – IDEENWELT
+    
+
+                                
+        Kühlpads 3er-Set Exotik",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"PHILIPS OneBlade
+    
+
+                                
+        OneBlade Intimate Women QP1924/24 – PHILIPS OneBlade
+    
+
+                                
+        OneBlade Intimate Women QP1924/24",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:32.99,newP:32.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Flexible Schneidebretter 3er-Set – IDEENWELT
+    
+
+                                
+        Flexible Schneidebretter 3er-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Flexible Schneidebretter 2er-Set – IDEENWELT
+    
+
+                                
+        Flexible Schneidebretter 2er-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Multipower
+    
+
+                                
+        Syrup Boost Himbeere – Multipower
+    
+
+                                
+        Syrup Boost Himbeere",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Akku-Lounge-Leuchten 4er-Set – IDEENWELT
+    
+
+                                
+        Akku-Lounge-Leuchten 4er-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Bio Sesamöl geröstet – enerBiO
+    
+
+                                
+        Bio Sesamöl geröstet",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Babydream
+    
+
+                                
+        Premium Windeln Größe 5+ Junior Plus, 32 Stück, 11-17 kg – Babydream
+    
+
+                                
+        Premium Windeln Größe 5+ Junior Plus, 32 Stück, 11-17 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.29,newP:5.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"RIVAL loves me
+    
+
+                                
+        Tropical Blush 01 Paradise Peach – RIVAL loves me
+    
+
+                                
+        Tropical Blush 01 Paradise Peach",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
