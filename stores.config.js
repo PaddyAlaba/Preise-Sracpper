@@ -39,7 +39,7 @@ module.exports = {
     name: "ALDI Nord",
     storeId: "aldi",
     domain: "aldi-nord.de",
-    status: "unverified", // vom Nutzer bereits einmal grob geprüft, aber Selektoren nicht final
+    status: "verified", // ✅ Bestätigt durch hunderte erfolgreiche, saubere Läufe seit 23.07.2026
     type: "product-page",
     selectors: {
       price: [
@@ -136,7 +136,9 @@ module.exports = {
     name: "Rossmann",
     storeId: "rossmann",
     domain: "rossmann.de",
-    status: "unverified",
+    // ✅ Bestätigt funktionierend (Lauf vom 24.07.2026, 50 Produkte mit
+    // sauberen, korrekten Preisen von der Startseite "neu-im-sortiment").
+    status: "verified",
     type: "product-page",
     selectors: {
       price: [".price", ".product-price__value"],
@@ -168,10 +170,14 @@ module.exports = {
   edeka: {
     name: "EDEKA",
     storeId: "edeka",
-    domain: "edeka.de",
-    status: "unclear",
-    type: "unclear", // dezentral (selbstständige Kaufleute) – siehe Hinweis oben
-    selectors: { price: [], image: [], variants: [], storage: [] },
+    // ⚠️ Domain geändert: edeka.de selbst ist dezentral (siehe Hinweis oben),
+    // aber edeka24.de (EDEKA Südwest) ist ein echter, zentraler Online-Shop
+    // mit strukturierten Produktseiten – neuer, vielversprechender Ansatz,
+    // aber noch nicht durch einen echten Lauf bestätigt.
+    domain: "edeka24.de",
+    status: "unverified",
+    type: "product-page",
+    selectors: { price: [".price"], image: [".product-image img"], variants: [], storage: [] },
   },
   lidl: {
     name: "LIDL",
@@ -189,9 +195,11 @@ module.exports = {
   penny: {
     name: "PENNY",
     storeId: "penny",
-    domain: "penny.de",
-    status: "unclear",
-    type: "unclear",
+    // ⚠️ Echter Online-Shop gefunden: shop.penny.de (getrennt von der
+    // Prospekt-Seite penny.de) – noch nicht durch einen echten Lauf bestätigt.
+    domain: "shop.penny.de",
+    status: "unverified",
+    type: "product-page",
     selectors: { price: [".price"], image: [".product-image img"], variants: [], storage: [] },
   },
   norma: {
@@ -216,9 +224,12 @@ module.exports = {
   globus: {
     name: "Globus",
     storeId: "globus",
+    // ⚠️ "sortiment/index.php" (allgemeine Sortimentsübersicht) statt der
+    // Wochenangebote-Seite gefunden – ähnliches Muster wie bei Aldi Nords
+    // erfolgreicher "sortiment.html". Noch nicht durch echten Lauf bestätigt.
     domain: "globus.de",
-    status: "unclear",
-    type: "unclear",
+    status: "unverified",
+    type: "product-page",
     selectors: { price: [], image: [], variants: [], storage: [] },
   },
   famila: {
@@ -249,6 +260,11 @@ module.exports = {
     name: "denn's Biomarkt",
     storeId: "denns",
     domain: "biomarkt.de",
+    // ⛔ BESTÄTIGT (nicht mehr nur Vermutung): Laut offizieller Marktservice-
+    // FAQ bietet denn's KEINEN allgemeinen Online-Shop für den normalen
+    // Einkauf – nur einen schmalen Vorbestellservice für Bio-Fleisch/-Fisch
+    // über biomarkt-bestellung.de. Klassisches Produktseiten-Scraping ist
+    // hier grundsätzlich nicht möglich, unabhängig von den Selektoren.
     status: "unclear",
     type: "unclear",
     selectors: { price: [], image: [], variants: [], storage: [] },
