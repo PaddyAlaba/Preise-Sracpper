@@ -67,20 +67,19 @@ const mergedProducts = [...PRODUCTS_TO_SCRAPE_MANUAL, ...discovered].filter(p =>
 
 // Feste Obergrenze: verhindert, dass ein einzelner Lauf zu viele Produkte
 // abarbeitet und dadurch das Zeitlimit des GitHub-Actions-Jobs sprengt.
-// Erneut erhöht: Der Rossmann-Lauf vom 24.07.2026 zeigte 50 Produkte in
-// 4:39 Min. (≈5,6s/Produkt im Schnitt) – deutlich schneller als das
-// vorsichtig kalkulierte Worst-Case-Zeitlimit. Bei jetzt 1.239+ bekannten
-// Produkten über viele Märkte lohnt sich mehr Durchsatz PRO LAUF, statt
-// die Lauf-HÄUFIGKEIT zu erhöhen (das würde die Server öfter am Tag
-// belasten – reine Rücksicht-Frage, nicht Geschwindigkeits-Frage).
-// Sicherheitsrechnung für den ungünstigsten Fall (alle Seiten scheitern
-// am vollen Zeitlimit): 100 × (20s Zeitlimit + 3s DELAY_MS) ≈ 38 Min. –
-// passt in das entsprechend angepasste 40-Minuten-Zeitlimit (scrape.yml).
-// DELAY_MS (Wartezeit ZWISCHEN Anfragen) bleibt bewusst unverändert – das
-// ist eine Frage der Rücksicht gegenüber dem Server, keine Frage der
-// Geschwindigkeit unseres Skripts. Die Auswahl, WELCHE Produkte pro Lauf
-// drankommen (neue zuerst), passiert in main().
-const MAX_PRODUCTS_PER_RUN = 100;
+// Erneut deutlich erhöht: Mehrere echte Läufe (u.a. Rossmann: 100 Produkte
+// in ca. 10 Minuten, ≈6s/Produkt im Schnitt) zeigen durchgehend, dass die
+// Praxis viel schneller ist als der vorsichtig kalkulierte Worst-Case.
+// Bei jetzt kontinuierlich wachsender Entdeckungsliste (neue Märkte wie
+// EDEKA/PENNY/Globus tragen laufend neue URLs bei) reichte 100/Lauf nicht
+// mehr aus, um den Rückstand spürbar zu verkleinern.
+// Sicherheitsrechnung für den ungünstigsten Fall (alle Seiten scheitern am
+// vollen Zeitlimit): 300 × (20s Zeitlimit + 3s DELAY_MS) ≈ 115 Min. – das
+// wäre zwar sehr lang, ist aber in keinem bisherigen Lauf auch nur annähernd
+// eingetreten. Das Zeitlimit unten (scrape.yml) ist bewusst nicht auf den
+// absoluten Worst-Case, sondern auf einen realistischen "schlechten Tag"
+// (ca. 3× langsamer als normal) kalkuliert.
+const MAX_PRODUCTS_PER_RUN = 300;
 
 const DELAY_MS = 3000; // Wartezeit zwischen Abrufen – schont die Server
 
@@ -131,7 +130,7 @@ function buildExtractorScript() {
       // Letzter Fallback: irgendein Element, das wie "2,49 €" aussieht
       const all = Array.from(document.querySelectorAll("body *"));
       const cand = all.find(el =>
-        el.children.length === 0 && /^\d+[.,]\d{2}\s?€$/.test(el.textContent.trim())
+        el.children.length === 0 && /^\d+[.,]\d{2}\s?€$/.test((el.textContent || "").trim())
       );
       price = text(cand);
     }
@@ -191,7 +190,7 @@ function buildExtractorScript() {
     let storageEl = firstMatch(selectors.storage);
     let storageText = text(storageEl);
     if (!storageText) {
-      const bodyText = document.body.textContent;
+      const bodyText = document.body?.textContent || "";
       const m = bodyText.match(/(gekühlt(?:es)?\s*Produkt|Kühlung erforderlich|bei\s*\+?\d+\s?°?C\s*(bis|-)\s*\+?\d+\s?°?C\s*lagern)/i);
       storageText = m ? m[0] : null;
     }
