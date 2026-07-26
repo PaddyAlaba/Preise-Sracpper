@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-26T02:45:48.175Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-26T06:38:55.393Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -20,7 +20,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Antipasti Creme – Antipasti Creme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Orangen-Nektar – Orangen-Nektar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kaffeekapseln Espresso – Kaffeekapseln Espresso",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Kaffeekapseln Lungo – Kaffeekapseln Lungo",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Caffè Crema & Aroma – Caffè Crema & Aroma",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Espresso Cremoso – Espresso Cremoso",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kaffeepads Classic – Kaffeepads Classic",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.79,newP:4.79,disc:0,unit:""},
@@ -71,7 +70,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Bio-Shot – Bio-Shot",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Stieleis – Stieleis",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Milk & Crisp – Milk & Crisp",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Caffè Crema Intenso – Caffè Crema Intenso",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Vitaminwasser – Vitaminwasser",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.69,newP:0.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fischfrikadelle / Backfisch – Fischfrikadelle, 140 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fischfrikadelle / Backfisch – Backfisch, 160 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
@@ -126,6 +124,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Vollwaschmittel flüssig – Vollwaschmittel flüssig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.15,newP:3.15,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Weinsauerkraut – Weinsauerkraut",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.79,newP:0.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Edel-Bitter-Schokolade – Edel-Bitter-Schokolade",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.19,newP:2.19,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Premium-Schokolade Edel-Vollmilch – Premium-Schokolade Edel-Vollmilch",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:2.19,newP:2.19,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Mineralwasser Naturell Still 1,5l – Mineralwasser Naturell Still 1,5l",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.29,newP:0.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kalifornische Pistazien Geröstet & Gesalzen – Kalifornische Pistazien Geröstet & Gesalzen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Mineralwasser Classic mit Kohlensäure 1,5l – Mineralwasser Classic mit Kohlensäure 1,5l",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.29,newP:0.29,disc:0,unit:""},
@@ -289,6 +288,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Vegane Spicker – Vegane Spicker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Tauschzylinder (A) Quick Connect – Tauschzylinder (A) Quick Connect",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.95,newP:6.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Caps / Tabs – Caps / Tabs",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.45,newP:9.45,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Feinwaschmittel – Feinwaschmittel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.75,newP:6.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Lust auf Kuchen – Brownie, 465 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Lust auf Kuchen – Cheesecake, 515 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Lust auf Kuchen – Cheesecake, 550 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
@@ -327,6 +327,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Energy Drink – Energy Drink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Energy Drink – Energy Drink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fruchtgummi – Fruchtgummi",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.09,newP:1.09,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Bonbons – Bonbons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Schmelzkäsezubereitung – Schmelzkäsezubereitung",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.69,newP:2.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Ristorante Pizza Pepperoni-Salame – Ristorante Pizza Pepperoni-Salame",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Brunch – Brunch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
@@ -368,6 +369,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Golden Longs – Golden Longs",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Pesto – Peperoni, 190 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Pesto – Parmigiano Reggiano, 190 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Dicke Sauerländer Bockwurst – Dicke Sauerländer Bockwurst",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:4.69,newP:4.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Junior – Salami, 50 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Junior – Würstchen, 100 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Junior – Lyoner, 115 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
@@ -403,9 +405,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Basissauce – Schweinebraten, 78 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Basissauce – Helle Soße, 84 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Celebrations – Celebrations",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Nutella – Nutella",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"nimm2 Lachgummi Veggie – nimm2 Lachgummi Veggie",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Knabbermix – Knabbermix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fisherman’s Friend Mint – Fisherman’s Friend Mint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fisherman’s Friend Cherry – Fisherman’s Friend Cherry",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Salatkrönung – Kräuter, 40 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
@@ -556,7 +556,7 @@
   {store:"LIDL",storeId:"lidl",name:"Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite – Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Baby Strickjacke, mit Knopfleiste – Baby Strickjacke, mit Knopfleiste",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Mr Finton´s Vodka 40% Vol – Mr Finton´s Vodka 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Buffalo Trace Kentucky Straight Bourbon Whiskey 40% Vol – Buffalo Trace Kentucky Straight Bourbon Whiskey 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Buffalo Trace Kentucky Straight Bourbon Whiskey 40% Vol – Buffalo Trace Kentucky Straight Bourbon Whiskey 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.49,newP:22.49,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Holzsandkasten, mit Dach und Eisdiele – Holzsandkasten, mit Dach und Eisdiele",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Tipi mit Rutsche, aus Echtholz – Tipi mit Rutsche, aus Echtholz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:129,newP:129,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Trampolin »Houston«, mit Leiter – Trampolin »Houston«, mit Leiter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:121.25,newP:121.25,disc:0,unit:""},
@@ -1201,7 +1201,7 @@
   {store:"LIDL",storeId:"lidl",name:"SUP Allround, Doppelkammer, Einsteiger, 150 kg – SUP Allround, Doppelkammer, Einsteiger, 150 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:199,newP:199,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Schlauchboot, mit Sicherheitskonstruktion – Schlauchboot, mit Sicherheitskonstruktion",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Camping-Luftbett, für 1 Person – Camping-Luftbett, für 1 Person",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Aluminium Paddel, verstellbar – Aluminium Paddel, verstellbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Aluminium Paddel, verstellbar – Aluminium Paddel, verstellbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:26.95,newP:26.95,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Dutch Oven Set – Dutch Oven Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:69.99,newP:69.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"3-Brenner Gasgrill »Convective 310 B«, mit Deckelthermometer – 3-Brenner Gasgrill »Convective 310 B«, mit Deckelthermometer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:221.51,newP:221.51,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Holzkohle-Rundgrill – Holzkohle-Rundgrill",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
@@ -1753,7 +1753,7 @@
 
                                 
         Soft Gel Press Ons Extra Short Pillow Talk",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4,newP:4,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -4137,6 +4137,15 @@
     
 
                                 
+        Premium Protection Windeln Gr. 1 New Born (2-5 kg) Monatsbox 180 Stück – Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 1 New Born (2-5 kg) Monatsbox 180 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39.55,newP:39.55,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
         Premium Protection Windeln Gr. 3 Midi (6-10 kg) Monatsbox 204 Stück – Pampers
     
 
@@ -4330,3 +4339,4 @@
   {store:"LIDL",storeId:"lidl",name:"El Cortez XO Extra Ordinario halbtrocken, Rotwein – El Cortez XO Extra Ordinario halbtrocken, Rotwein",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Pinot Grigio delle Venezie DOC 3-l-Bag-in-Box trocken, Weißwein 2025 – Pinot Grigio delle Venezie DOC 3-l-Bag-in-Box trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rum XO 20th Anniversary mit 2 Gläsern, 40% Vol – Rum XO 20th Anniversary mit 2 Gläsern, 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49,newP:49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Wasserhängematte – Wasserhängematte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
