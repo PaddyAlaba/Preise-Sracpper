@@ -40,6 +40,7 @@
 const { chromium } = require("playwright");
 const fs = require("fs");
 const STORES = require("./stores.config.js");
+const { acceptCookieConsent } = require("./cookie-consent.js");
 
 // ── Startseite(n) eintragen – z.B. eine oberste Übersichtsseite ──
 const START_PAGES = [
@@ -162,12 +163,26 @@ async function visitPage(page, url) {
   // Seite zu verbrennen (siehe Hinweis zu möglichem Bot-Schutz in der README).
   await page.goto(url, { waitUntil: "domcontentloaded", timeout: 15000 });
   await page.waitForTimeout(2000); // Zeit für clientseitiges Nachladen der Inhalte
+
+  // Cookie-Consent-Banner automatisch akzeptieren, falls vorhanden – siehe
+  // cookie-consent.js für die Begründung (viele Seiten rendern Inhalte erst
+  // NACH Zustimmung, genau das beobachtete Muster bei Kaufland/REWE/Globus).
+  await acceptCookieConsent(page);
+
   // Ein paar Mal scrollen, falls Inhalte per "Infinite Scroll" nachladen
   for (let i = 0; i < 3; i++) {
     await page.mouse.wheel(0, 2000);
     await page.waitForTimeout(500);
   }
-  return page.evaluate(() => Array.from(document.querySelectorAll("a[href]")).map(a => a.href));
+  const links = await page.evaluate(() => Array.from(document.querySelectorAll("a[href]")).map(a => a.href));
+  // Diagnose-Hilfe: Falls eine Seite NULL Links liefert, könnte das auf einen
+  // nicht erkannten Consent-Banner oder eine Bot-Sperre hindeuten – kurzer
+  // Hinweis in der Konsole, damit man das beim nächsten Mal gezielt nachschärfen kann.
+  if (links.length === 0) {
+    const bodyTextLength = await page.evaluate(() => document.body?.innerText?.length || 0);
+    console.log(`    ⚠️  0 Links UND nur ${bodyTextLength} Zeichen sichtbarer Text – evtl. Consent-Banner/Bot-Sperre nicht erkannt.`);
+  }
+  return links;
 }
 
 // Entfernt den Anker-/Sprungmarken-Teil einer URL (alles ab "#") – der
@@ -182,117 +197,4 @@ function normalizeUrl(url) {
 // Strengerer Vergleichs-Schlüssel NUR zur Duplikat-Erkennung (nicht für die
 // tatsächlich gespeicherte/besuchte URL!): entfernt zusätzlich alle
 // Abfrageparameter (?...). Grund: Manche Märkte (z.B. LIDL, Rossmann)
-// hängen Tracking-Parameter wie "?fromRecommendation=true&scenario=..."
-// an ansonsten identische Produkt-URLs an – ohne diese Zusatzprüfung
-// wurde dasselbe Produkt mehrfach als "neu" erkannt und mehrfach
-// gespeichert (führte zu doppelten Einträgen mit identischem Preis in
-// FoCoSm, siehe Rückmeldung vom 25.07.2026). Die eigentlich gespeicherte
-// URL bleibt unverändert vollständig, damit sie weiterhin funktioniert.
-function dedupKey(url) {
-  return normalizeUrl(url).split("?")[0];
-}
-
-async function crawlFromStartPage(page, storeKey, startUrl, stats) {
-  const productUrls = new Set();
-  const seenProductKeys = new Set(); // für die strengere Duplikat-Prüfung (siehe dedupKey)
-  const visitedPages = new Set();
-  let frontier = [{ url: startUrl, depth: 0 }];
-  let pagesForThisStore = 0;
-
-  while (frontier.length > 0) {
-    if (stats.pagesVisited >= MAX_PAGES_TOTAL) {
-      console.log(`  ⛔ Globale Sicherheitsgrenze erreicht (${MAX_PAGES_TOTAL} Seiten insgesamt, alle Märkte zusammen) – breche Suche ab.`);
-      break;
-    }
-    if (pagesForThisStore >= MAX_PAGES_PER_STORE) {
-      console.log(`  ⛔ Budget für diesen Markt erreicht (${MAX_PAGES_PER_STORE} Seiten) – weiter zum nächsten Markt, damit alle Märkte drankommen.`);
-      break;
-    }
-    if (productUrls.size >= MAX_PRODUCTS_TOTAL) {
-      console.log(`  ⛔ Sicherheitsgrenze erreicht (${MAX_PRODUCTS_TOTAL} Produkte) – breche Suche ab.`);
-      break;
-    }
-
-    const { url: rawUrl, depth } = frontier.shift();
-    const url = normalizeUrl(rawUrl);
-    if (visitedPages.has(url)) continue;
-    visitedPages.add(url);
-    stats.pagesVisited++;
-    pagesForThisStore++;
-
-    console.log(`  ${"  ".repeat(depth)}→ (Ebene ${depth}) ${url}`);
-    let links;
-    try {
-      links = await visitPage(page, url);
-    } catch (err) {
-      console.log(`  ${"  ".repeat(depth)}✗ Fehler: ${err.message}`);
-      continue;
-    }
-    await sleep(DELAY_MS);
-
-    const uniqueLinks = [...new Set(links.map(normalizeUrl))];
-    let foundProducts = 0, foundCategories = 0;
-    for (const href of uniqueLinks) {
-      const kind = classify(storeKey, href);
-      if (kind === "product" && !seenProductKeys.has(dedupKey(href))) {
-        seenProductKeys.add(dedupKey(href));
-        productUrls.add(href);
-        foundProducts++;
-      } else if (kind === "category" && depth < MAX_DEPTH && !visitedPages.has(href)) {
-        frontier.push({ url: href, depth: depth + 1 });
-        foundCategories++;
-      }
-    }
-    console.log(`  ${"  ".repeat(depth)}  ✓ ${foundProducts} Produkt-Link(s), ${foundCategories} weitere Kategorie-Link(s) gefunden`);
-  }
-
-  return [...productUrls];
-}
-
-async function main() {
-  const browser = await chromium.launch({ headless: true });
-  const context = await browser.newContext({
-    userAgent:
-      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-    locale: "de-DE",
-  });
-  const page = await context.newPage();
-
-  const stats = { pagesVisited: 0 };
-  let allFound = [];
-
-  for (const { store, url } of START_PAGES) {
-    const storeInfo = STORES[store];
-    console.log(`\n📂 [${storeInfo?.name || store}] Starte Suche ab: ${url}`);
-    if (!PRODUCT_LINK_PATTERNS[store]) {
-      console.log(`  ⚠️  Kein Produkt-Muster für "${store}" hinterlegt – überspringe.`);
-      continue;
-    }
-    if (!CATEGORY_LINK_PATTERNS[store]) {
-      console.log(`  ℹ️  Kein Kategorie-Muster für "${store}" hinterlegt – es wird NUR die Startseite selbst durchsucht (keine Unterkategorien).`);
-    }
-    const found = await crawlFromStartPage(page, store, url, stats);
-    console.log(`  ✅ Insgesamt ${found.length} Produkt-URL(s) für "${storeInfo?.name || store}" gefunden.`);
-    allFound = allFound.concat(found.map(u => ({ store, url: u })));
-  }
-
-  await browser.close();
-
-  const seen = new Set();
-  const deduped = allFound.filter(p => {
-    const key = p.store + "|" + p.url;
-    if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
-  });
-
-  fs.writeFileSync("product-urls.json", JSON.stringify(deduped, null, 2), "utf-8");
-  console.log(`\n✅ Fertig. ${deduped.length} eindeutige Produkt-URLs gefunden (${stats.pagesVisited} Seiten besucht) → product-urls.json`);
-  console.log("   Als Nächstes: node scrape-markets.js (liest product-urls.json automatisch mit ein)");
-}
-
-main().catch(err => {
-  console.error("Unerwarteter Fehler:", err);
-  process.exit(1);
-});
+// hängen Tracking-Parameter wie "?fromRecommendation=true&sc
