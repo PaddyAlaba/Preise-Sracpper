@@ -195,11 +195,12 @@ module.exports = {
   penny: {
     name: "PENNY",
     storeId: "penny",
-    // ⚠️ Echter Online-Shop gefunden: shop.penny.de (getrennt von der
-    // Prospekt-Seite penny.de) – noch nicht durch einen echten Lauf bestätigt.
+    // ⛔ BESTÄTIGT (25.07.2026): shop.penny.de verbietet automatisierten
+    // Zugriff ausdrücklich über robots.txt. Wird deshalb nicht mehr
+    // angesteuert – aus Startseiten-Liste entfernt (siehe discover-products.js).
     domain: "shop.penny.de",
-    status: "unverified",
-    type: "product-page",
+    status: "defunct",
+    type: "unclear",
     selectors: { price: [".price"], image: [".product-image img"], variants: [], storage: [] },
   },
   norma: {
