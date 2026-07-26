@@ -34,6 +34,7 @@
 const { chromium } = require("playwright");
 const fs = require("fs");
 const STORES = require("./stores.config.js");
+const { acceptCookieConsent } = require("./cookie-consent.js");
 
 // ── Hier die Produkt-URLs eintragen: jeweils mit dem passenden Markt-
 //    Schlüssel aus stores.config.js (z.B. "aldi", "edeka", "rewe", ...) ──
@@ -245,6 +246,7 @@ async function scrapeProduct(page, storeKey, url) {
   // Gesamt-Zeitbudget des Workflows schnell sprengen (siehe README).
   await page.goto(url, { waitUntil: "domcontentloaded", timeout: 20000 });
   await page.waitForTimeout(2000); // spät nachladende Widgets abwarten
+  await acceptCookieConsent(page);
 
   const extractFn = buildExtractorScript();
   const data = await page.evaluate(
