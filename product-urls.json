@@ -689,6 +689,10 @@
   },
   {
     "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/party-spass-39060000001.html"
+  },
+  {
+    "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/party-spass-3906.html"
   },
   {
@@ -1465,19 +1469,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-windeln-gr-4-maxi-plus-10-15kg-monatsbox/p/8006530107129"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-windeln-gr-1-new-born-2-5-kg-monatsbox-180-stueck/p/8006540705513"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-windeln-gr-5-junior-plus-12-17kg-monatsbox/p/8006530107105"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-windeln-gr-3-midi-6-10-kg-monatsbox-204-stueck/p/8006540705575"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-windeln-gr-6-extra-large-13-kg-monatsbox-144-stueck/p/8006540705674"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-more-protein-wafer-bar-milk-chocolate-hazelnut/p/4255719314504"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-windeln-gr-5-junior-11-16-kg-monatsbox-152-stueck/p/8006540705643"
   },
   {
     "store": "rossmann",
@@ -1541,6 +1541,14 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-atmungsaktive-sitzauflage-universal/p/4305615747507"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-lattafa-yara-edp-100-ml/p/6291108730515"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-etienne-aigner-debut-edp-100-ml/p/4013670509199"
   },
   {
@@ -1585,11 +1593,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-calvin-klein-ck-be-edt-100-ml/p/0088300604401"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-calvin-klein-be-edt-200-ml/p/0088300104437"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-calvin-klein-be-edt-200-ml/p/0088300104437"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-calvin-klein-ck-be-edt-100-ml/p/0088300604401"
   },
   {
     "store": "rossmann",
@@ -1657,14 +1665,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-roma-rosa-edt-25-ml/p/8011530001865"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-roma-rosa-edt-50-ml/p/8011530001872"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/gesundheit-facelle-diskret-vorteilspack-pants-super-gr-m/p/2001234027366"
   },
   {
@@ -1673,15 +1673,11 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-10-liter/p/4002973000168"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-12-liter/p/4002973191163"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-20-liter/p/4002973189351"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-30-liter/p/4002973191811"
   },
   {
     "store": "rossmann",
@@ -1693,15 +1689,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-on-popcorn-short-round-soft-gel/p/4262401171772"
+    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-short-square-santorini/p/4255912903178"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-on-red-cat-eye-extra-short-soft-gel/p/4262401173332"
+    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-white-cat-eye-short-round-soft-gel/p/4262401172939"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-barbie-girl-extra-short/p/4262401174810"
+    "url": "https://www.rossmann.de/de/make-up-doonails-moss-green-short-square-soft-gel-press-ons/p/4260734932794"
   },
   {
     "store": "rossmann",
@@ -1713,11 +1709,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-lenor-waescheparfuem-pfingstrose-hibiskusbluete/p/8700216680301"
+    "url": "https://www.rossmann.de/de/haushalt-lenor-waescheparfuem-light-jasminbluete/p/8700216680318"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-lenor-waescheparfuem-unstoppables-duft-von-ariel/p/8700216700764"
+    "url": "https://www.rossmann.de/de/haushalt-lenor-waescheparfuem-goldene-orchidee/p/8700216633727"
   },
   {
     "store": "rossmann",
@@ -1725,15 +1721,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-classic-french-extra-short-square/p/4260734937249"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-short-square-blue-dots/p/4255912902843"
+    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-short-almond-glazed-chocolate/p/4262401171482"
   },
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-champagne-cat-eye-extra-short-soft-gel/p/4262401171789"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-classic-french-soft-gel/p/4262401171529"
   },
   {
     "store": "rossmann",
@@ -1745,7 +1741,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-10-liter/p/4002973000168"
+    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-20-liter/p/4002973189351"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-30-liter/p/4002973191811"
   },
   {
     "store": "rossmann",
@@ -1757,11 +1757,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-medium-almond-love-paris/p/4262401170652"
+    "url": "https://www.rossmann.de/de/make-up-doonails-into-you-medium-round-soft-gel-press-ons/p/4262401170799"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-rose-cateye-medium-almond/p/4262401170676"
+    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-brownie-short-round-soft-gel/p/4262401173325"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-mon-cheri-medium-round/p/4262401170782"
   },
   {
     "store": "rossmann",
@@ -1773,15 +1777,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-babyboomer-short-round-soft-gel-press-ons/p/4260734933050"
+    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-latte-short-square/p/4262401171390"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-love-paris-short-round-soft-gel-press-ons/p/4262401171475"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-brownie-short-round-soft-gel/p/4262401173325"
+    "url": "https://www.rossmann.de/de/make-up-doonails-press-on-red-cat-eye-extra-short-soft-gel/p/4262401173332"
   },
   {
     "store": "rossmann",
@@ -1789,19 +1789,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-short-almond-glazed-chocolate/p/4262401171482"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-short-almond-lavender-mist/p/4262401171505"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pillowtalk-short-almond-soft-gel/p/4262401174728"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-moss-green-short-square-soft-gel-press-ons/p/4260734932794"
+    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-medium-almond-love-paris/p/4262401170652"
   },
   {
     "store": "rossmann",
@@ -1834,10 +1822,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-nescafe-espresso-concentrate-style-caramel-flavour/p/9556001329073"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-atmungsaktive-sitzauflage-universal/p/4305615747507"
   },
   {
     "store": "rossmann",
@@ -1961,15 +1945,15 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pedicure-show-white/p/4255912903277"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pedicure-mon-cheri/p/4255912903239"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pedicure-love-paris/p/4255912903253"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pedicure-sunset-coral/p/4255912903314"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pedicure-valentine-crush/p/4255912903291"
   },
   {
     "store": "rossmann",
@@ -2033,11 +2017,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-fussreinigungsmatte-blau/p/4068134178756"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-fussreinigungsmatte-gruen/p/4068134178763"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-fussreinigungsmatte-gruen/p/4068134178763"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-fussreinigungsmatte-blau/p/4068134178756"
   },
   {
     "store": "rossmann",
@@ -2153,11 +2137,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-badteppich-blau/p/4068134179494"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-badteppich-bath/p/4068134179500"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-badteppich-bath/p/4068134179500"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-badteppich-blau/p/4068134179494"
   },
   {
     "store": "rossmann",
@@ -2217,15 +2201,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-wassermalbuch-tiere/p/9783741549915"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-wassermalbuch-mein-allererstes-wassermalbuch/p/9783741549922"
   },
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-wassermalbuch-meerjungfrauen/p/9783741549939"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-wassermalbuch-tiere/p/9783741549915"
   },
   {
     "store": "rossmann",
@@ -2266,6 +2250,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-isana-pflegedusche-oil-und-care/p/4068134191502"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-more-creatine-gummies-gruener-apfel/p/4255719315679"
   },
   {
     "store": "rossmann",
@@ -2417,6 +2405,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-kneipp-mixed-box-heart-satchets-badekristalle/p/4008233181530"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-backmischung-saatenbrot-kurkuma-und-hanf/p/4068134004802"
   },
   {
@@ -2497,15 +2489,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-neonail-uv-nagellack---heaven/p/5907052819329"
+    "url": "https://www.rossmann.de/de/make-up-neonail-uv-nagellack---classy-queen/p/5907052818469"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-neonail-uv-nagellack---lady-green/p/5907052819398"
+    "url": "https://www.rossmann.de/de/make-up-neonail-uv-nagellack---wine-red/p/5907052816793"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-neonail-uv-gel-polish-bold-orchide/p/5904553697623"
+    "url": "https://www.rossmann.de/de/make-up-neonail-uv-nagellack---blushing-diva/p/5907052821926"
   },
   {
     "store": "rossmann",
@@ -2513,11 +2505,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-nagellack-studio-nails-uv-gel-12-orange-spritz/p/4059729518828"
+    "url": "https://www.rossmann.de/de/make-up-essence-uv-gel-nail-polish-219/p/4059729597847"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-nagellack-studio-nails-uv-gel-13-evergreen/p/4059729518835"
+    "url": "https://www.rossmann.de/de/make-up-essence-studio-nails-uv-gel-nail-polish-104-need-a-hug/p/4059729510204"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-essence-uv-gel-nail-polish-10-baby-comeblack/p/4059729467355"
   },
   {
     "store": "rossmann",
@@ -2541,15 +2537,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-uv-gel-strips-gold-cat-eye/p/4262401171215"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-uv-gel-strips-lavender-mist/p/4262401170980"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-doonails-uv-gel-strips-classic-french/p/4262401171185"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-doonails-uv-gel-strips-love-paris/p/4262401171017"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-doonails-uv-gel-strips-bubblegum/p/4262401170966"
   },
   {
     "store": "rossmann",
@@ -2557,11 +2553,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-party-pack-frozen/p/0050051122091"
+    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-party-pack-coca-cola/p/0050051119619"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-party-pack-coca-cola/p/0050051119619"
+    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-party-pack-frozen/p/0050051122091"
   },
   {
     "store": "rossmann",
@@ -2570,6 +2566,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-loreal-paris-infaillible-skin-ink-foundcealer-40-light-warm/p/3600524190170"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-loreal-paris-infaillible-skin-ink-foundcealer-140-light-warm/p/3600524190224"
   },
   {
     "store": "rossmann",
@@ -2605,6 +2605,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-loreal-paris-infaillible-skin-ink-foundcealer-20-light-neutral/p/3600524190163"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-loreal-paris-infaillible-skin-ink-foundcealer-300-medium-warm/p/3600524190293"
   },
   {
@@ -2637,11 +2641,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-coca-cola/p/0050051119114"
+    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-coca-cola-vanille/p/0050051119442"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-fanta-orange/p/0050051119497"
+    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-coca-cola/p/0050051119114"
   },
   {
     "store": "rossmann",
@@ -2649,7 +2653,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-coca-cola-vanille/p/0050051119442"
+    "url": "https://www.rossmann.de/de/make-up-lip-smacker-lippenbalsam-fanta-orange/p/0050051119497"
   },
   {
     "store": "rossmann",
@@ -2669,7 +2673,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-lovely-laura-edt-25-ml/p/8058045423065"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-roma-rosa-edt-25-ml/p/8011530001865"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-roma-rosa-edt-50-ml/p/8011530001872"
   },
   {
     "store": "rossmann",
@@ -2769,10 +2777,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-maxi-cosi-babyschale-tinca-i-size-essential-grey/p/8712930170969"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-maxi-cosi-babyschale-tinca-i-size-essential-blue/p/8712930162827"
   },
   {
@@ -2790,6 +2794,10 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-alu-premium-set-toronto-5-teilig-ausziehtisch-4-klappsessel/p800012120"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/livarno-alu-liegestuhl-houston-anthrazit/p100400384"
   },
   {
     "store": "lidl",
@@ -2865,7 +2873,15 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/ca-dei-frati-i-frati-lugana-doc-trocken-weisswein-2025/p100250025"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/monalie-cotes-de-provence-rose-aop-trocken-rosewein-2025/p100314480"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/vino-rosado-tempranillo-3-l-bag-in-box-trocken-rosewein-2025/p100336259"
   },
   {
     "store": "lidl",
@@ -2873,15 +2889,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/ca-del-lago-winemaker-s-choice-lugana-dop-trocken-weisswein-2024/p100393262"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/ca-dei-frati-i-frati-lugana-doc-trocken-weisswein-2025/p100250025"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grauburgunder-rheinhessen-qba-trocken-weisswein-2025/p100384304"
+    "url": "https://www.lidl.de/p/vino-blanco-airen-espana-trocken-3-l-bag-in-box-weisswein-2025/p100316850"
   },
   {
     "store": "lidl",
@@ -2897,11 +2905,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/massari-sambuca-40-vol/p100184607"
+    "url": "https://www.lidl.de/p/the-botanist-islay-dry-gin-46-vol/p100192179"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/the-botanist-islay-dry-gin-46-vol/p100192179"
+    "url": "https://www.lidl.de/p/highland-park-single-malt-scotch-whisky-12-jahre-mit-geschenkbox-40-vol/p100290785"
   },
   {
     "store": "lidl",
@@ -2981,11 +2989,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-20-v-akku-druckreiniger-pdra-20-li-d4/p100399910"
+    "url": "https://www.lidl.de/p/parkside-langstiel-heckenschere-pehsl-800-a1/p100399918"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-langstiel-heckenschere-pehsl-800-a1/p100399918"
+    "url": "https://www.lidl.de/p/parkside-20-v-akku-druckreiniger-pdra-20-li-d4/p100399910"
   },
   {
     "store": "lidl",
@@ -3006,14 +3014,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/crivit-fahrradwerkzeugkoffer-set/p100400327"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-kinder-fahrradhelm/p100400376?shopLookId=900000418"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-damen-herren-schnorchel-set-fuer-erwachsene-2tlg/p100405278?shopLookId=900000354"
   },
   {
     "store": "lidl",
@@ -3041,11 +3041,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-gartenmoebel-schutzhuelle/p100401247?shopLookId=900000292"
+    "url": "https://www.lidl.de/p/livarno-alu-gartentisch-houston-toronto-grau-120-180-x-89-x-75-cm/p100400686?shopLookId=900000293"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-sonnenschirm-schutzhuelle-polsterauflagen-aufbewahrungstasche/p100401261?shopLookId=900000292"
+    "url": "https://www.lidl.de/p/livarno-alu-klappsessel-toronto-2-stueck/p100400804?shopLookId=900000293"
   },
   {
     "store": "lidl",
@@ -3105,6 +3105,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-handgepaeck-rucksack/p100400314?shopLookId=900000271"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-spiel-kuechenzubehoer/p100394107"
   },
   {
@@ -3117,11 +3121,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-kleinkinder-sweatpullover/p100399766?shopLookId=900000233"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-baby-strickjacke-mit-knopfleiste/p100399042?shopLookId=900000234"
+    "url": "https://www.lidl.de/p/lupilu-holzspielbogen/p100408155?shopLookId=900000471"
   },
   {
     "store": "lidl",
@@ -3201,6 +3201,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/grauburgunder-rheinhessen-qba-trocken-weisswein-2025/p100384304"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/silvaner-kabinett-bocksbeutel-franken-qba-trocken-weisswein-2024/p100364696"
   },
   {
@@ -3217,19 +3221,23 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/plan-de-dieu-cotes-du-rhone-villages-aop-trocken-rotwein-2024/p100335334"
+    "url": "https://www.lidl.de/p/mezquiriz-tempranillo-reserva-do-trocken-rotwein-2018/p100161490"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/monte-plogar-gran-reserva-carinena-do-trocken-rotwein-2019/p100354556"
+    "url": "https://www.lidl.de/p/ibero-de-paniza-carinena-dop-trocken-rotwein-2019/p100352763"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/vino-blanco-airen-espana-trocken-3-l-bag-in-box-weisswein-2025/p100316850"
+    "url": "https://www.lidl.de/p/el-cortez-xo-extra-ordinario-halbtrocken-rotwein/p100366148"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/vino-blanco-airen-3-l-bag-in-box-halbtrocken-weisswein-2024/p100396913"
+    "url": "https://www.lidl.de/p/ca-del-lago-winemaker-s-choice-lugana-dop-trocken-weisswein-2024/p100393262"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/giulio-pasotti-pinot-grigio-delle-venezie-doc-3-l-bag-in-box-trocken-weisswein-2025/p100389306"
   },
   {
     "store": "lidl",
@@ -3237,18 +3245,18 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/botucal-mantuano-rum-mit-geschenkbox-und-glas-40-vol/p100356630"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/don-papa-alon-rum-basis-40-vol/p100399450"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/ron-rumbero-kubanischer-rum-7-jahre-38-vol/p100248034"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/baragua-ron-dominicano-viejo-38-vol/p100285617"
+    "url": "https://www.lidl.de/p/botucal-mantuano-rum-mit-geschenkbox-und-glas-40-vol/p100356630"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/planteray-rum-xo-20th-anniversary-mit-2-glaesern-40-vol/p100330712"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/don-papa-alon-rum-basis-40-vol/p100399450"
   }
 ]

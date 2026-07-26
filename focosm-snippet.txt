@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-25T21:21:03.381Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-26T02:45:48.175Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -126,7 +126,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Vollwaschmittel flüssig – Vollwaschmittel flüssig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.15,newP:3.15,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Weinsauerkraut – Weinsauerkraut",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.79,newP:0.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Edel-Bitter-Schokolade – Edel-Bitter-Schokolade",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.19,newP:2.19,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Premium-Schokolade Edel-Vollmilch – Premium-Schokolade Edel-Vollmilch",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:2.19,newP:2.19,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Mineralwasser Naturell Still 1,5l – Mineralwasser Naturell Still 1,5l",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.29,newP:0.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kalifornische Pistazien Geröstet & Gesalzen – Kalifornische Pistazien Geröstet & Gesalzen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Mineralwasser Classic mit Kohlensäure 1,5l – Mineralwasser Classic mit Kohlensäure 1,5l",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.29,newP:0.29,disc:0,unit:""},
@@ -290,7 +289,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Vegane Spicker – Vegane Spicker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Tauschzylinder (A) Quick Connect – Tauschzylinder (A) Quick Connect",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.95,newP:6.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Caps / Tabs – Caps / Tabs",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.45,newP:9.45,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Feinwaschmittel – Feinwaschmittel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.75,newP:6.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Lust auf Kuchen – Brownie, 465 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Lust auf Kuchen – Cheesecake, 515 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Lust auf Kuchen – Cheesecake, 550 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
@@ -329,7 +327,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Energy Drink – Energy Drink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Energy Drink – Energy Drink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fruchtgummi – Fruchtgummi",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.09,newP:1.09,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Bonbons – Bonbons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Schmelzkäsezubereitung – Schmelzkäsezubereitung",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.69,newP:2.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Ristorante Pizza Pepperoni-Salame – Ristorante Pizza Pepperoni-Salame",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Brunch – Brunch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
@@ -371,7 +368,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Golden Longs – Golden Longs",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Pesto – Peperoni, 190 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Pesto – Parmigiano Reggiano, 190 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Dicke Sauerländer Bockwurst – Dicke Sauerländer Bockwurst",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:4.69,newP:4.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Junior – Salami, 50 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Junior – Würstchen, 100 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Junior – Lyoner, 115 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
@@ -4027,14 +4023,14 @@
                                 
         Babyschale 'Tinca i-Size', Essential Grey",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:86.99,newP:86.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.44,newP:15.44,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025 – Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rosa dei Frati trocken, Roséwein 2025 – Rosa dei Frati trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.9,newP:12.9,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Winemaker´s Choice Lugana DOP trocken, Weißwein 2024 – Winemaker´s Choice Lugana DOP trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"I FRATI Lugana DOC trocken, Weißwein 2025 – I FRATI Lugana DOC trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.95,newP:13.95,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Grauburgunder Rheinhessen QbA trocken, Weißwein 2025 – Grauburgunder Rheinhessen QbA trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.59,newP:2.59,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Organic Vodka 40% Vol – Organic Vodka 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Tennessee Whiskey Gentleman Jack 40% Vol – Tennessee Whiskey Gentleman Jack 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Organic Vodka 40% Vol – Organic Vodka 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.9,newP:34.9,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Tennessee Whiskey Gentleman Jack 40% Vol – Tennessee Whiskey Gentleman Jack 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.9,newP:24.9,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Slow Distilled Irish Gin 40% Vol – Slow Distilled Irish Gin 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Vodka Original 1,5 l 37,5% Vol – Vodka Original 1,5 l 37,5% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Sambuca 40% Vol – Sambuca 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
@@ -4060,7 +4056,7 @@
   {store:"LIDL",storeId:"lidl",name:"Silvaner Kabinett Bocksbeutel Franken QbA trocken, Weißwein 2024 – Silvaner Kabinett Bocksbeutel Franken QbA trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Doppio Selone Primitivo Puglia IGT halbtrocken, Rotwein 2024 – Doppio Selone Primitivo Puglia IGT halbtrocken, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Primitivo Salento IGP trocken, Rotwein 2023 – Primitivo Salento IGP trocken, Rotwein 2023",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.89,newP:4.89,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Nemea Agiorgitiko POP lieblich, Rotwein 2024 – Nemea Agiorgitiko POP lieblich, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.89,newP:4.89,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Nemea Agiorgitiko POP lieblich, Rotwein 2024 – Nemea Agiorgitiko POP lieblich, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Plan De Dieu Côtes du Rhône Villages AOP trocken, Rotwein 2024 – Plan De Dieu Côtes du Rhône Villages AOP trocken, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Monte Plogar Gran Reserva Cariñena DO trocken, Rotwein 2019 – Monte Plogar Gran Reserva Cariñena DO trocken, Rotwein 2019",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Vino Blanco Airén España trocken 3-l-Bag-in-Box, Weißwein 2025 – Vino Blanco Airén España trocken 3-l-Bag-in-Box, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
@@ -4125,7 +4121,7 @@
 
                                 
         Zero Sirup Cola Lemon Flavour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Islay Dry Gin 46% Vol – Islay Dry Gin 46% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Islay Dry Gin 46% Vol – Islay Dry Gin 46% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.9,newP:29.9,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"More
     
 
@@ -4135,3 +4131,202 @@
 
                                 
         Protein Wafer Bar Milk Chocolate Hazelnut",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.89,newP:2.89,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Party-Spaß – Spaß Veggie, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Party-Spaß – Spaß, 425 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 3 Midi (6-10 kg) Monatsbox 204 Stück – Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 3 Midi (6-10 kg) Monatsbox 204 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:55.45,newP:55.45,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 5 Junior (11-16 kg) Monatsbox 152 Stück – Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 5 Junior (11-16 kg) Monatsbox 152 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:58.95,newP:58.95,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lattafa
+    
+
+                                
+        Yara, EdP 100 ml – Lattafa
+    
+
+                                
+        Yara, EdP 100 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Square Santorini – Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Square Santorini",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press ons White Cat Eye Short Round Soft Gel – Doonails
+    
+
+                                
+        Press ons White Cat Eye Short Round Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Light Jasminblüte – Lenor
+    
+
+                                
+        Wäscheparfüm Light Jasminblüte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.79,newP:4.79,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Goldene Orchidee – Lenor
+    
+
+                                
+        Wäscheparfüm Goldene Orchidee",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press ons Classic French Soft Gel – Doonails
+    
+
+                                
+        Press ons Classic French Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Into You Medium Round Soft Gel Press Ons – Doonails
+    
+
+                                
+        Into You Medium Round Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Mon Chéri Medium Round – Doonails
+    
+
+                                
+        Press Ons Mon Chéri Medium Round",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Latte Short Square – Doonails
+    
+
+                                
+        Press Ons Latte Short Square",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Pedicure Show White – Doonails
+    
+
+                                
+        Press Ons Pedicure Show White",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Pedicure Mon Cheri – Doonails
+    
+
+                                
+        Press Ons Pedicure Mon Cheri",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"More
+    
+
+                                
+        Creatine+ Gummies Grüner Apfel – More
+    
+
+                                
+        Creatine+ Gummies Grüner Apfel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Kneipp
+    
+
+                                
+        Mixed Box Heart Satchets Badekristalle – Kneipp
+    
+
+                                
+        Mixed Box Heart Satchets Badekristalle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
+    
+
+                                
+        UV Nagellack - Wine Red – NEONAIL
+    
+
+                                
+        UV Nagellack - Wine Red",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
+    
+
+                                
+        UV Nagellack - Blushing Diva – NEONAIL
+    
+
+                                
+        UV Nagellack - Blushing Diva",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"essence
+    
+
+                                
+        UV Gel Nail polish 219 – essence
+    
+
+                                
+        UV Gel Nail polish 219",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3,newP:3,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"essence
+    
+
+                                
+        studio nails UV GEL NAIL polish 104 need a hug? – essence
+    
+
+                                
+        studio nails UV GEL NAIL polish 104 need a hug?",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
+    
+
+                                
+        Infaillible Skin Ink Foundcealer 20 Light Neutral – L’Oréal Paris
+    
+
+                                
+        Infaillible Skin Ink Foundcealer 20 Light Neutral",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Liegestuhl »Houston«, anthrazit – Alu-Liegestuhl »Houston«, anthrazit",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:79.99,newP:79.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Vino Rosado Tempranillo 3-l-Bag-in-Box trocken, Roséwein 2025 – Vino Rosado Tempranillo 3-l-Bag-in-Box trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Single Malt Scotch Whisky 12 Jahre mit Geschenkbox 40% Vol – Single Malt Scotch Whisky 12 Jahre mit Geschenkbox 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:35.9,newP:35.9,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Gartentisch »Houston / Toronto« grau, 120-180 x 89 x 75 cm – Alu-Gartentisch »Houston / Toronto« grau, 120-180 x 89 x 75 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:159,newP:159,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Klappsessel »Toronto«, 2 Stück – Alu-Klappsessel »Toronto«, 2 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:119,newP:119,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Handgepäck-Rucksack – Handgepäck-Rucksack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Holzspielbogen – Holzspielbogen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Tempranillo Reserva DO trocken, Rotwein 2018 – Tempranillo Reserva DO trocken, Rotwein 2018",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Ibero de Paniza Cariñena DOP trocken, Rotwein 2019 – Ibero de Paniza Cariñena DOP trocken, Rotwein 2019",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"El Cortez XO Extra Ordinario halbtrocken, Rotwein – El Cortez XO Extra Ordinario halbtrocken, Rotwein",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Pinot Grigio delle Venezie DOC 3-l-Bag-in-Box trocken, Weißwein 2025 – Pinot Grigio delle Venezie DOC 3-l-Bag-in-Box trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Rum XO 20th Anniversary mit 2 Gläsern, 40% Vol – Rum XO 20th Anniversary mit 2 Gläsern, 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49,newP:49,disc:0,unit:""},
