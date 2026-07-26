@@ -157,6 +157,32 @@ function buildExtractorScript() {
     //      zuverlässig der Verkaufspreis (Rabatt-%, alter Preis und
     //      Gewichtsangaben kommen in den beobachteten Fällen immer danach).
     //      Mit echten Log-Daten vom 25.07.2026 getestet (6 Fälle, alle korrekt).
+    //
+    // ECHTER PROSPEKT-RABATT: Zusätzlich zum bereinigten aktuellen Preis wird
+    // versucht, den ALTEN Preis + Rabatt-% direkt aus derselben Rohtext-
+    // Struktur zu extrahieren – viele Produktseiten zeigen "-25% 7.99 5.99"-
+    // artige Muster bereits auf der Seite selbst, das ist die eigentliche
+    // Prospekt-/Angebots-Information (nicht nur der bereinigte Endpreis).
+    // Wird NUR gesetzt, wenn ein eindeutiges Rabatt-Muster gefunden wurde –
+    // ein normaler Standardpreis ohne Rabatt bekommt kein oldPrice/discountPercent.
+    let oldPrice = null, discountPercent = null;
+    if (price && price.length > 12) {
+      const lidlDiscountMatch = price.match(/vorher:\s*(\d+[.,]\d{2})-(\d+)%(\d+[.,]\d{2})\*/);
+      const aldiDiscountMatch = price.match(/-(\d+)\s?%(\d+[.,]\d{2})(\d+[.,]\d{2})/);
+      const muellerDiscountMatch = price.match(/(\d[\d.]*,\d{2})\s?€UVP(\d[\d.]*,\d{2})\s?€/);
+      if (lidlDiscountMatch) {
+        oldPrice = lidlDiscountMatch[1].replace(".", ",") + " €";
+        discountPercent = parseInt(lidlDiscountMatch[2], 10);
+      } else if (aldiDiscountMatch) {
+        discountPercent = parseInt(aldiDiscountMatch[1], 10);
+        oldPrice = aldiDiscountMatch[3].replace(".", ",") + " €";
+      } else if (muellerDiscountMatch) {
+        oldPrice = muellerDiscountMatch[2] + " €"; // schon deutsches Format
+        const newNum = parseFloat(muellerDiscountMatch[1].replace(",", "."));
+        const oldNum = parseFloat(muellerDiscountMatch[2].replace(",", "."));
+        if (oldNum > 0) discountPercent = Math.round((1 - newNum / oldNum) * 100);
+      }
+    }
     if (price && price.length > 12) {
       const starMatch = price.match(/(\d+[.,]\d{2})\*/);
       const packMatch = price.match(/(\d+[.,]\d{2})\s*(?=Packung|Stück|St\.|Beutel|Flasche|Dose|Glas|Becher)/);
@@ -197,7 +223,7 @@ function buildExtractorScript() {
 
     return {
       title: document.querySelector("h1")?.textContent?.trim() || null,
-      price, image, variants, storage: storageText,
+      price, oldPrice, discountPercent, image, variants, storage: storageText,
     };
   };
 }
@@ -306,6 +332,38 @@ async function main() {
 
   await browser.close();
 
+  // ── ECHTE ANGEBOTS-ERKENNUNG (Preissenkung ggü. dem letzten Lauf) ──
+  // Der Scraper erfasst grundsätzlich AKTUELLE STANDARDPREISE, keine
+  // zeitlich begrenzten Rabatte. Damit FoCoSm trotzdem einen echten
+  // "Angebote"-Reiter mit echten Preissenkungen zeigen kann (statt der
+  // bisherigen Demo-Daten), wird hier verglichen: Ist der neue Preis
+  // niedriger als der zuletzt gespeicherte? Falls ja, wird der alte Preis
+  // als "previousPrice" mitgespeichert – FoCoSm zeigt das dann als
+  // echtes Angebot (mit echtem Rabatt-%) an. Steigt der Preis wieder oder
+  // bleibt gleich, verschwindet die Kennzeichnung automatisch wieder.
+  function parsePriceNum(str) {
+    if (!str) return null;
+    const m = String(str).replace(",", ".").match(/[\d.]+/);
+    return m ? parseFloat(m[0]) : null;
+  }
+  for (const r of newResults) {
+    if (r.error || !r.price) continue;
+    const prev = existingByUrl.get(r.url);
+    const newNum = parsePriceNum(r.price);
+    const prevNum = prev && !prev.error ? parsePriceNum(prev.price) : null;
+    if (newNum != null && prevNum != null && newNum < prevNum) {
+      // Echte Preissenkung erkannt – als Angebot markieren
+      r.previousPrice = prev.price;
+      r.offerDetectedAt = new Date().toISOString();
+    } else if (newNum != null && prevNum != null && newNum === prevNum && prev?.previousPrice) {
+      // Preis unverändert seit der Senkung – Angebot bleibt aktiv
+      r.previousPrice = prev.previousPrice;
+      r.offerDetectedAt = prev.offerDetectedAt;
+    }
+    // Falls der Preis wieder gestiegen ist: previousPrice bewusst NICHT
+    // übernehmen – das Angebot ist dann vorbei, kein "history reason"
+  }
+
   // Neue Ergebnisse mit den bisherigen zusammenführen (nach URL) – alte
   // Einträge, die in diesem Lauf nicht erneut besucht wurden, bleiben erhalten.
   for (const r of newResults) existingByUrl.set(r.url, r);
@@ -313,7 +371,9 @@ async function main() {
 
   fs.writeFileSync("markt-produkte.json", JSON.stringify(results, null, 2), "utf-8");
   const ok = results.filter(r => !r.error && r.price).length;
+  const offersCount = results.filter(r => r.previousPrice).length;
   console.log(`\n✅ Fertig. ${ok}/${results.length} Produkte insgesamt mit Preis im Katalog (${newResults.length} in diesem Lauf aktualisiert) → markt-produkte.json`);
+  console.log(`🏷️  ${offersCount} echte(s) Angebot(e) erkannt (Preis niedriger als beim letzten Lauf).`);
   if (ok < results.length) {
     console.log(`ℹ️  Bei den übrigen ${results.length - ok} fehlen Daten – Selektoren in stores.config.js prüfen (siehe README.md).`);
   }
