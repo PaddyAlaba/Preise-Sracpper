@@ -44,7 +44,7 @@ const STORES = require("./stores.config.js");
 // ── Startseite(n) eintragen – z.B. eine oberste Übersichtsseite ──
 const START_PAGES = [
   { store: "aldi",      url: "https://www.aldi-nord.de/sortiment.html" },          // ✅ bestätigt funktionierend
-  { store: "aldi_s",    url: "https://www.aldi-sued.de/sortiment.html" },          // Vermutung nach demselben Muster wie Aldi Nord
+  { store: "aldi_s",    url: "https://www.aldi-sued.de/produkte/dauerhaft-guenstig/k/1588161425467260" }, // ✅ verifiziert erreichbar (25.07.2026); alte URL "/sortiment.html" lieferte 404
   { store: "kaufland",  url: "https://filiale.kaufland.de/sortiment.html?intcid=Home+Marketplace_None_None_Assortment%3ANavi-Marktplatz" },
   { store: "rewe",      url: "https://www.rewe.de/angebote/" },
   { store: "dm",        url: "https://www.dm.de/angebote/" },
@@ -52,7 +52,8 @@ const START_PAGES = [
   { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" }, // echter Online-Shop (EDEKA Südwest), nicht die dezentrale Hauptseite
   { store: "netto",     url: "https://www.netto-online.de/angebote/" },
   { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
-  { store: "penny",     url: "https://shop.penny.de/" }, // echter Online-Shop, getrennt von der Prospekt-Seite penny.de
+  // "penny" bewusst entfernt: shop.penny.de verbietet automatisierten Zugriff
+  // ausdrücklich über robots.txt (bestätigt 25.07.2026) – das respektieren wir.
   { store: "norma",     url: "https://www.norma-online.de/de/angebote/" },
   { store: "globus",    url: "https://www.globus.de/sortiment/index.php" }, // allgemeine Sortiments-Übersicht statt Wochenangebote
   { store: "famila",    url: "https://www.famila.de/angebote/" },
@@ -89,7 +90,7 @@ function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 // decken oft mehrere Plattformen gleichzeitig ab.
 const PRODUCT_LINK_PATTERNS = {
   aldi: /\/produkt\/.+\.html$/,                    // ✅ bestätigt funktionierend
-  aldi_s: /\/produkt\/.+\.html$/,                  // Vermutung: dieselbe Struktur wie Aldi Nord
+  aldi_s: /\/produkt\/[\w-]+-\d{6,}$/,               // ✅ verifiziert (25.07.2026): z.B. "/produkt/name-000000000000486241"
   kaufland: /\/produkt\/.+/,
   dm: /\/p\d+\.html$/,
   rossmann: /\/p\/.+/,
@@ -119,7 +120,7 @@ const PRODUCT_LINK_PATTERNS = {
 // Schließt Produkt-URLs aus, damit nichts doppelt eingeordnet wird.
 const CATEGORY_LINK_PATTERNS = {
   aldi: /aldi-nord\.de\/(sortiment|kategorie|c\/).+/,
-  aldi_s: /aldi-sued\.de\/(sortiment|kategorie|c\/).+/,
+  aldi_s: /aldi-sued\.de\/produkte\/[\w-]+\/k\/\d+/,  // ✅ verifiziert (25.07.2026): z.B. "/produkte/kaese/k/1588..."
   // Kaufland nutzt teils die Subdomain "filiale.kaufland.de" statt "www." –
   // das Muster unten matcht "kaufland.de/" als Teilstring, funktioniert also
   // unabhängig von der Subdomain. "sortiment" ergänzt (echte URL vom Nutzer).
