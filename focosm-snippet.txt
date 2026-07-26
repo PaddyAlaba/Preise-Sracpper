@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-26T10:32:18.681Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-26T12:08:46.157Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -233,7 +233,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Deospray – Deospray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Duschgel – Duschgel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kinder Country – Kinder Country",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.29,newP:3.29,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Raffaello – Raffaello",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.39,newP:4.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Giotto – Giotto",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.65,newP:3.65,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Duplo – Duplo",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.29,newP:3.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Finesse – Finesse",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.59,newP:2.59,disc:0,unit:""},
@@ -272,7 +271,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Energydrink Pink Edtion Sugarfree – Energydrink Pink Edtion Sugarfree",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.75,newP:1.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Tomato-Ketchup – Tomato-Ketchup",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Haferdrink – Haferdrink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.79,newP:1.79,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Fruchtgummi – Fruchtgummi",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Haferdrink – Haferdrink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.55,newP:2.55,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Cremissimo Vanille – Cremissimo Vanille",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Power-Gel Rohrfrei – Power-Gel Rohrfrei",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
@@ -384,14 +382,12 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Mint – Mint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.39,newP:1.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kinder Schokobons – Kinder Schokobons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Haarspray / Haarlack – Haarspray / Haarlack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.45,newP:3.45,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Grand Dessert – Grand Dessert",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Backmischung – Classic Muffins, 380 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Backmischung – Classic Brownies, 462 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Backmischung – Zitronenkuchen, 525 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Backmischung – Käsekuchen, 580 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Handgeschirrspülmittel – Handgeschirrspülmittel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.75,newP:1.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Joghurt mit der Ecke – Joghurt mit der Ecke",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.89,newP:0.89,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Bad Reichenhaller Alpen JodSalz – Bad Reichenhaller Alpen JodSalz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.85,newP:0.85,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Bad Reichenhaller Alpen Salz – Bad Reichenhaller Alpen Salz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.75,newP:0.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fix – Gratin, 28 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fix – Würstchen Gulasch, 29 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
@@ -437,7 +433,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Schokoriegel – Bounty, 228 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.59,newP:3.59,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Schokoriegel – Snickers, 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.59,newP:3.59,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Schokoriegel – Twix, 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.59,newP:3.59,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Naturelle – Naturelle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.25,newP:1.25,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kinder Choco Fresh – Kinder Choco Fresh",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Energy Drink Classic – Energy Drink Classic",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kaugummis – Kaugummis",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.95,newP:2.95,disc:0,unit:""},
@@ -4135,6 +4130,8 @@
 
                                 
         Protein Wafer Bar Milk Chocolate Hazelnut",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.89,newP:2.89,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Party-Spaß – Spaß Veggie, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Party-Spaß – Spaß, 425 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Pampers
     
 
