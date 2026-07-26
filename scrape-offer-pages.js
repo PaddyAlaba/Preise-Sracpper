@@ -1,0 +1,241 @@
+/**
+ * scrape-offer-pages.js
+ * ─────────────────────────────────────────────────────────────────────
+ * NEUER, EIGENSTÄNDIGER Ansatz für echte Prospekt-/Angebots-Daten:
+ * Liest Name, Preis, alten Preis und Rabatt DIREKT von den Prospekt-
+ * Übersichtsseiten aus (der Kachel-Ansicht, wie man sie beim Öffnen von
+ * "Angebote" auf der Markt-Website sieht) – OHNE jede einzelne Produktseite
+ * einzeln zu besuchen. Das ist schneller und trifft die eigentliche
+ * Prospekt-Information direkter als der bisherige Ansatz (scrape-markets.js
+ * + discover-products.js), der für JEDES Produkt eine eigene Seite aufruft.
+ *
+ * ⚠️ WICHTIG – wie immer bei neuen Selektoren: Ich (Claude) konnte die
+ * tatsächliche HTML-Struktur dieser Übersichtsseiten nicht einsehen. Die
+ * Kachel-Erkennung unten ist eine GENERISCHE HEURISTIK (sucht nach
+ * Elementen mit Preis-Text, die zu einem Container mit Bild + Titel + Link
+ * gehören) – kein fester CSS-Selektor pro Markt. Nach dem ersten echten
+ * Lauf unbedingt die Konsolen-Ausgabe prüfen: Werden sinnvolle Namen/Preise
+ * gefunden, oder nur Datenmüll? Bei Bedarf in extractOfferTiles() nachschärfen
+ * (siehe README.md, Abschnitt "Nach dem ersten Lauf prüfen").
+ *
+ * Dieses Skript ERSETZT NICHT discover-products.js/scrape-markets.js – die
+ * laufen weiterhin für den "Standardpreise"-Katalog (alle Produkte, egal ob
+ * gerade im Angebot). Dieses Skript hier befüllt NUR den "Angebote"-Reiter
+ * mit echten Prospekt-Rabatten.
+ *
+ * AUSFÜHRUNG:
+ *   node scrape-offer-pages.js
+ *
+ * Ergebnis: prospekt-angebote.json
+ * ─────────────────────────────────────────────────────────────────────
+ */
+
+const { chromium } = require("playwright");
+const fs = require("fs");
+const STORES = require("./stores.config.js");
+
+// Nur Märkte, deren konfigurierte Angebots-URL tatsächlich eine echte
+// Prospekt-/Rabatt-Übersichtsseite ist (nicht der allgemeine Produktkatalog).
+// Übernommen aus den bereits in discover-products.js recherchierten
+// Startseiten – hier noch einmal explizit als "das ist eine Angebotsseite"
+// gekennzeichnet.
+const OFFER_PAGES = [
+  { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
+  { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/angebote" },
+  { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" },
+  { store: "mueller",   url: "https://www.mueller.de/angebote/" },
+  { store: "rewe",      url: "https://www.rewe.de/angebote/" },
+  { store: "dm",        url: "https://www.dm.de/angebote/" },
+  { store: "netto",     url: "https://www.netto-online.de/angebote/" },
+  { store: "norma",     url: "https://www.norma-online.de/de/angebote/" },
+  { store: "famila",    url: "https://www.famila.de/angebote/" },
+  { store: "marktkauf", url: "https://www.marktkauf.de/angebote/" },
+  { store: "nahkauf",   url: "https://www.nahkauf.de/angebote/" },
+];
+
+const DELAY_MS = 3000;
+const MAX_SCROLLS_PER_PAGE = 8; // viele Angebotsseiten laden per "unendlichem Scrollen" nach
+const PAGE_TIMEOUT_MS = 20000;
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+/**
+ * Läuft im Browser-Kontext (page.evaluate). Sucht nach wiederkehrenden
+ * "Kacheln" auf der Seite: ein Element mit Preis-Text, das zu einem
+ * gemeinsamen Container mit Bild + Titel + Link gehört.
+ */
+function buildTileExtractor() {
+  return function extractOfferTiles() {
+    const priceRegex = /(\d+[.,]\d{2})\s?€/;
+    const discountRegex = /-\s?(\d{1,2})\s?%/;
+
+    const all = Array.from(document.querySelectorAll("body *"));
+    // Elemente, die NUR einen Preis enthalten (keine Kind-Elemente mit eigenem Text)
+    const priceEls = all.filter(el =>
+      el.children.length === 0 && priceRegex.test((el.textContent || "").trim())
+    );
+
+    const tiles = [];
+    const seenUrls = new Set();
+
+    for (const priceEl of priceEls) {
+      // Im DOM nach oben gehen, bis ein Container mit Bild + Link + Titel gefunden wird
+      let container = priceEl.parentElement;
+      let found = null;
+      for (let depth = 0; depth < 7 && container; depth++) {
+        const link = container.querySelector("a[href]");
+        const img = container.querySelector("img");
+        const heading = container.querySelector("h1,h2,h3,h4,[class*='title'],[class*='name'],[class*='headline']");
+        if (link && img && (heading || container.getAttribute("aria-label"))) {
+          found = { container, link, img, heading };
+          break;
+        }
+        container = container.parentElement;
+      }
+      if (!found) continue;
+
+      const url = found.link.href;
+      if (!url || seenUrls.has(url)) continue;
+
+      // Alle Preis-ähnlichen Texte innerhalb dieser Kachel sammeln
+      const priceTexts = Array.from(found.container.querySelectorAll("*"))
+        .filter(e => e.children.length === 0 && priceRegex.test((e.textContent || "").trim()))
+        .map(e => ({
+          text: e.textContent.trim(),
+          strikethrough: window.getComputedStyle(e).textDecorationLine.includes("line-through"),
+        }));
+      if (!priceTexts.length) continue;
+
+      // Rabatt-Kennzeichnung ("-25%") irgendwo in der Kachel suchen
+      const discountEl = Array.from(found.container.querySelectorAll("*"))
+        .find(e => e.children.length === 0 && discountRegex.test((e.textContent || "").trim()));
+      const discountMatch = discountEl ? discountEl.textContent.match(discountRegex) : null;
+
+      const name = (found.heading?.textContent || found.container.getAttribute("aria-label") || "").trim();
+      if (!name) continue;
+
+      seenUrls.add(url);
+      tiles.push({
+        name,
+        url,
+        image: found.img.currentSrc || found.img.src || null,
+        priceTexts,
+        discountPercent: discountMatch ? parseInt(discountMatch[1], 10) : null,
+      });
+    }
+    return tiles;
+  };
+}
+
+/**
+ * Wandelt die rohen priceTexts einer Kachel in {price, oldPrice} um.
+ * Durchgestrichene Preise gelten als "alter Preis", der Rest als aktueller
+ * Preis (kleinster nicht-durchgestrichener Wert, falls mehrere gefunden werden
+ * – z.B. Grundpreis pro kg neben dem eigentlichen Verkaufspreis).
+ */
+function resolveTilePrices(tile) {
+  const parseNum = (t) => parseFloat(t.replace(",", ".").match(/[\d.]+/)?.[0]);
+  const struck = tile.priceTexts.filter(p => p.strikethrough);
+  const normal = tile.priceTexts.filter(p => !p.strikethrough);
+  if (!normal.length) return null;
+  // Aktueller Preis: kleinster normaler Preis (Grundpreise pro kg/L sind meist höher als der Stückpreis, außer bei sehr kleinen Mengen –
+  // in der Praxis meist der zuerst gefundene, daher als Fallback den ersten nehmen, wenn "kleinster" unplausibel wirkt)
+  const normalNums = normal.map(p => ({ num: parseNum(p.text), text: p.text })).filter(p => !isNaN(p.num));
+  if (!normalNums.length) return null;
+  const price = normalNums.sort((a,b) => a.num - b.num)[0];
+  const oldPrice = struck.length ? struck[0] : null;
+  return {
+    price: price.text.includes("€") ? price.text : price.text + " €",
+    oldPrice: oldPrice ? (oldPrice.text.includes("€") ? oldPrice.text : oldPrice.text + " €") : null,
+  };
+}
+
+async function scrapeOfferPage(page, storeKey, url, stats) {
+  const store = STORES[storeKey];
+  if (!store) { console.log(`  ⚠️  Unbekannter Markt-Schlüssel "${storeKey}" – überspringe.`); return []; }
+
+  console.log(`\n📂 [${store.name}] Prospekt-Übersicht: ${url}`);
+  try {
+    await page.goto(url, { waitUntil: "domcontentloaded", timeout: PAGE_TIMEOUT_MS });
+  } catch (err) {
+    console.log(`  ✗ Fehler beim Laden: ${err.message}`);
+    return [];
+  }
+  await page.waitForTimeout(2000);
+
+  // Viele Angebotsseiten laden per Scrollen nach ("infinite scroll") – mehrfach
+  // nach unten scrollen, damit möglichst viele Kacheln im DOM landen.
+  for (let i = 0; i < MAX_SCROLLS_PER_PAGE; i++) {
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    await page.waitForTimeout(700);
+  }
+
+  const extractFn = buildTileExtractor();
+  let rawTiles = [];
+  try {
+    rawTiles = await page.evaluate(
+      ({ fnStr }) => {
+        // eslint-disable-next-line no-new-func
+        const fn = new Function("return " + fnStr)();
+        return fn();
+      },
+      { fnStr: extractFn.toString() }
+    );
+  } catch (err) {
+    console.log(`  ✗ Fehler beim Auslesen der Kacheln: ${err.message}`);
+    return [];
+  }
+
+  console.log(`  ℹ️  ${rawTiles.length} Kachel(n) mit Preis-Text gefunden.`);
+
+  const results = [];
+  for (const tile of rawTiles) {
+    const resolved = resolveTilePrices(tile);
+    if (!resolved) {
+      console.log(`  ⚠️  "${tile.name}": kein eindeutiger Preis erkannt – übersprungen.`);
+      continue;
+    }
+    results.push({
+      store: store.name,
+      storeId: store.storeId,
+      title: tile.name,
+      url: tile.url,
+      image: tile.image,
+      price: resolved.price,
+      oldPrice: resolved.oldPrice,
+      discountPercent: tile.discountPercent,
+      scrapedAt: new Date().toISOString(),
+    });
+    console.log(`  ✓ "${tile.name}": ${resolved.price}${resolved.oldPrice ? ` (vorher ${resolved.oldPrice})` : ""}${tile.discountPercent ? ` -${tile.discountPercent}%` : ""}`);
+  }
+  return results;
+}
+
+async function main() {
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({
+    userAgent:
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    locale: "de-DE",
+  });
+  const page = await context.newPage();
+
+  const allResults = [];
+  const stats = { pagesVisited: 0 };
+  for (const { store, url } of OFFER_PAGES) {
+    const results = await scrapeOfferPage(page, store, url, stats);
+    allResults.push(...results);
+    await sleep(DELAY_MS);
+  }
+
+  await browser.close();
+
+  fs.writeFileSync("prospekt-angebote.json", JSON.stringify(allResults, null, 2), "utf-8");
+  console.log(`\n✅ Fertig. ${allResults.length} echte Prospekt-Angebot(e) gefunden → prospekt-angebote.json`);
+}
+
+main().catch(err => {
+  console.error("Unerwarteter Fehler:", err);
+  process.exit(1);
+});
