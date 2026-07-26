@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-26T13:44:06.243Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-26T16:10:26.188Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -40,6 +40,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Hot Dogs – Hot Dogs",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Wiener Würstchen – Wiener Würstchen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Delikatess Schinkenwürstchen – Delikatess Schinkenwürstchen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Katenschinken gewürfelt – Katenschinken gewürfelt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Gourmet-Rohschinken gewürfelt – Gourmet-Rohschinken gewürfelt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Schnitzel – Cordon Bleu Art, 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Schnitzel – Schnitzel, 300 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
@@ -114,7 +115,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Magnesium- / Calcium-Brausetabletten – Magnesium- / Calcium-Brausetabletten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.5,newP:0.5,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Reiniger – Reiniger",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.45,newP:1.45,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Cremissimo – Cremissimo",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Kartoffelchips – Kartoffelchips",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Asiatisches Nudelgericht – Asiatisches Nudelgericht",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Knuspermüsli Klassik – Knuspermüsli Klassik",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Natives Olivenöl Extra – Natives Olivenöl Extra",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.95,newP:6.95,disc:0,unit:""},
@@ -199,7 +199,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Würfelzucker – Würfelzucker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.39,newP:1.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Puderzucker – Puderzucker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.49,newP:0.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Raffinade Zucker – Raffinade Zucker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Zahncreme – Zahncreme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.75,newP:1.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Creme und Soft – Creme und Soft",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.85,newP:3.85,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Milchreis – Milchreis",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fanta / Sprite / Mezzo Mix – Fanta / Sprite / Mezzo Mix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
@@ -3242,7 +3241,7 @@
     
 
                                 
-        Kugelschreiber Mine Eco 725",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+        Kugelschreiber Mine Eco 725",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.5,newP:1.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Schneider
     
 
@@ -3502,11 +3501,12 @@
     
 
                                 
-        Faked Lashes Set 01 Everyday Picks – Catrice
+        Faked Lashes Set 01 Everyday Picks – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.49,newP:7.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Catrice
     
 
                                 
-        Faked Lashes Set 01 Everyday Picks",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.49,newP:7.49,disc:0,unit:""},
+        Faked Lashes Set 01 Everyday Picks – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.49,newP:7.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -3534,7 +3534,7 @@
 
                                 
         UV Gel Strips Lavender Mist",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.8,newP:99.8,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4,newP:4,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lip Smacker
     
 
@@ -3621,11 +3621,6 @@
 
                                 
         DIY Wimpernband Volume 3, 10 mm – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"GirlGotLashes
-    
-
-                                
-        DIY Wimpernband Volume 3, 10 mm – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"NYX Professional MakeUp
     
 
@@ -3686,11 +3681,12 @@
     
 
                                 
-        DIY Wimpernband Volume 3, 8 mm – GirlGotLashes
+        DIY Wimpernband Volume 3, 8 mm – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"GirlGotLashes
     
 
                                 
-        DIY Wimpernband Volume 3, 8 mm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
+        DIY Wimpernband Volume 3, 8 mm – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
     
 
@@ -4027,7 +4023,7 @@
                                 
         Babyschale 'Tinca i-Size', Essential Grey",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:86.99,newP:86.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:119.8,newP:119.8,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025 – Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rosa dei Frati trocken, Roséwein 2025 – Rosa dei Frati trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.9,newP:12.9,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Winemaker´s Choice Lugana DOP trocken, Weißwein 2024 – Winemaker´s Choice Lugana DOP trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
@@ -4281,7 +4277,7 @@
 
                                 
         Mixed Box Heart Satchets Badekristalle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.8,newP:99.8,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:499,newP:499,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
     
 
@@ -4318,10 +4314,10 @@
 
                                 
         studio nails UV GEL NAIL polish 104 need a hug?",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.8,newP:99.8,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.8,newP:99.8,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.8,newP:99.8,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.8,newP:99.8,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.5,newP:5.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.5,newP:5.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.5,newP:5.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.5,newP:5.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
     
 
@@ -4383,3 +4379,12 @@
   {store:"LIDL",storeId:"lidl",name:"Breisgauer Spätburgunder QbA halbtrocken, Literflasche, Rotwein 2024 – Breisgauer Spätburgunder QbA halbtrocken, Literflasche, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rheinhessen Wine Lovers Traumpaar Weissburgunder/Grauburgunder trocken, Weißwein 2024 – Rheinhessen Wine Lovers Traumpaar Weissburgunder/Grauburgunder trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Silvaner Rheinhessen QbA trocken, Weißwein 2024 – Silvaner Rheinhessen QbA trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"RIVAL loves me
+    
+
+                                
+        Cherry Baking Powder – RIVAL loves me
+    
+
+                                
+        Cherry Baking Powder",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
