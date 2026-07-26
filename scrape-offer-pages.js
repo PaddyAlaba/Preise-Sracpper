@@ -51,6 +51,10 @@ const OFFER_PAGES = [
   { store: "famila",    url: "https://www.famila.de/angebote/" },
   { store: "marktkauf", url: "https://www.marktkauf.de/angebote/" },
   { store: "nahkauf",   url: "https://www.nahkauf.de/angebote/" },
+  { store: "kaufland",  url: "https://filiale.kaufland.de/angebote/uebersicht.html" }, // ✅ verifiziert (25.07.2026): echte Angebotsseite
+  { store: "aldi_s",    url: "https://www.aldi-sued.de/" }, // ✅ verifiziert (25.07.2026): Startseite zeigt bereits Produkte mit "Spare X%"-Kennzeichnung + durchgestrichenem alten Preis direkt im Text
+  // "penny" bewusst NICHT enthalten: shop.penny.de verbietet automatisierten
+  // Zugriff über robots.txt (bestätigt 25.07.2026) – wird respektiert.
 ];
 
 const DELAY_MS = 3000;
