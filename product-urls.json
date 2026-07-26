@@ -1445,6 +1445,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-toilettenhocker/p/4068134178954"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-lunchbag-mit-kuehlfunktion-zitronenmotiv/p/4068134179098"
   },
   {
@@ -1538,10 +1542,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-reise-duo-set-pearl/p/7350113022141"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-after-sun-duschgel-ocean-alchemy/p/4068134186812"
   },
   {
     "store": "rossmann",
@@ -1789,15 +1789,15 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-medium-almond-love-paris/p/4262401170652"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-weisser-riese-universalwaschmittel-pulver-grosspackung-90wl/p/4015200036250"
   },
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-weisser-riese-colorwaschmittel-pulver-grosspackung-90wl/p/4015200036069"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-medium-almond-love-paris/p/4262401170652"
   },
   {
     "store": "rossmann",
@@ -1829,11 +1829,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-gemuese-chips/p/4068134172907"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-after-sun-duschgel-ocean-alchemy/p/4068134186812"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-high-protein-ball-himbeere/p/4068134227027"
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-gemuese-chips/p/4068134172907"
   },
   {
     "store": "rossmann",
@@ -1841,15 +1841,19 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-high-protein-ball-himbeere/p/4068134227027"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-domol-spuelmaschinen-deo-citrus-mix/p/4068134162694"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-raw-chocolate-kakaonibs-und-meersalz/p/4068134174970"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-4-rasierklingen-mit-5-facher-klinge/p/7350113022172"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-4-rasierklingen-mit-5-facher-klinge/p/7350113022172"
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-raw-chocolate-kakaonibs-und-meersalz/p/4068134174970"
   },
   {
     "store": "rossmann",
@@ -1877,15 +1881,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-wellmix-high-protein-tortilla-chips-sweet-paprika-flavour/p/4068134204455"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-maybelline-new-york-sky-high-tubes-mascara-black/p/3600531721534"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-heitmann-pure-kuechenreiniger-natron/p/4062196384148"
+    "url": "https://www.rossmann.de/de/lebensmittel-wellmix-high-protein-tortilla-chips-sweet-paprika-flavour/p/4068134204455"
   },
   {
     "store": "rossmann",
@@ -1893,11 +1893,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-bio-5-korn-flocken/p/4068134162977"
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-make-up-organizer/p/4068134178596"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-make-up-organizer/p/4068134178596"
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-bio-5-korn-flocken/p/4068134162977"
   },
   {
     "store": "rossmann",
@@ -1925,10 +1925,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/gesundheit-ideenwelt-kuehlbeutel/p/4068134180346"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pedicure-ballerina/p/4255912903215"
   },
   {
@@ -1942,6 +1938,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pedicure-love-paris/p/4255912903253"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-ideenwelt-kuehlbeutel/p/4068134180346"
   },
   {
     "store": "rossmann",
@@ -2145,14 +2145,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-musselin-bademantel-gr-lxl/p/4068134179555"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-musselin-bademantel-gr-sm/p/4068134179548"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-nerds-10-azelaic-acid-cream-serum/p/5999862080204"
   },
   {
@@ -2209,11 +2201,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-pflegedusche-oil-und-care/p/4068134191502"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-baby-dry-windeln-gr4-maxi-9-14kg-bigeco-overfill-78-st/p/8006530381536"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-baby-dry-windeln-gr4-maxi-9-14kg-bigeco-overfill-78-st/p/8006530381536"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-pflegedusche-oil-und-care/p/4068134191502"
   },
   {
     "store": "rossmann",
@@ -2222,6 +2214,14 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-multipower-syrup-boost-orange-spritz/p/4006643012031"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-baby-dry-windeln-pants-gr4-maxi-9-15kg-bigeco-overfill---68-st/p/8006530385237"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-akku-hornhautentferner/p/4068134178435"
   },
   {
     "store": "rossmann",
@@ -2241,19 +2241,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-akku-hornhautentferner/p/4068134178435"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-baby-dry-windeln-pants-gr4-maxi-9-15kg-bigeco-overfill---68-st/p/8006530385237"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-genuss-plus-kids-bio-smoothie-drops-himbeere-und-heidelbeere-mit-joghurt/p/4068134191724"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-wellmix-high-protein-tortilla-chips-sweet-und-onion-flavour/p/4068134204462"
   },
   {
     "store": "rossmann",
@@ -2265,7 +2253,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-7-xxl-28-stueck-ab-16-kg/p/4068134192479"
+    "url": "https://www.rossmann.de/de/lebensmittel-wellmix-high-protein-tortilla-chips-sweet-und-onion-flavour/p/4068134204462"
   },
   {
     "store": "rossmann",
@@ -2273,15 +2261,19 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-7-xxl-28-stueck-ab-16-kg/p/4068134192479"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-sun-intensive-pflege-after-sun/p/4006000232997"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-bebe-pflegende-reinigungstuecher-vorteilspack/p/3574661876658"
+    "url": "https://www.rossmann.de/de/gesundheit-more-creatine-gummies-gruener-apfel/p/4255719315679"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/gesundheit-more-creatine-gummies-gruener-apfel/p/4255719315679"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-bebe-pflegende-reinigungstuecher-vorteilspack/p/3574661876658"
   },
   {
     "store": "rossmann",
@@ -2306,6 +2298,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-glas-frischhalte-dosen-2er-set/p/4068134177957"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-estrid-starter-kit-space/p/7350113022387"
   },
   {
     "store": "rossmann",
