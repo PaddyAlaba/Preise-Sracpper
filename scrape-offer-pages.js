@@ -33,6 +33,7 @@
 const { chromium } = require("playwright");
 const fs = require("fs");
 const STORES = require("./stores.config.js");
+const { acceptCookieConsent } = require("./cookie-consent.js");
 
 // Nur Märkte, deren konfigurierte Angebots-URL tatsächlich eine echte
 // Prospekt-/Rabatt-Übersichtsseite ist (nicht der allgemeine Produktkatalog).
@@ -166,6 +167,7 @@ async function scrapeOfferPage(page, storeKey, url, stats) {
     return [];
   }
   await page.waitForTimeout(2000);
+  await acceptCookieConsent(page);
 
   // Viele Angebotsseiten laden per Scrollen nach ("infinite scroll") – mehrfach
   // nach unten scrollen, damit möglichst viele Kacheln im DOM landen.
