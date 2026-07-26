@@ -1605,14 +1605,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-etienne-aigner-x-limited-edt-250-ml/p/4013670215090"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-etienne-aigner-x-limited-edt-125-ml/p/4013670166521"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-burberry-brit-for-him-edt-50-ml/p/3614226905161"
   },
   {
@@ -1661,19 +1653,15 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-roma-rosa-edt-25-ml/p/8011530001865"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-roma-rosa-edt-50-ml/p/8011530001872"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/gesundheit-facelle-diskret-vorteilspack-pants-super-gr-m/p/2001234027366"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-40-liter-vorteilsset/p/2001234020640"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-10-liter/p/4002973000168"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-12-liter/p/4002973191163"
   },
   {
     "store": "rossmann",
@@ -1746,6 +1734,14 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-30-liter/p/4002973191811"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-10-liter/p/4002973000168"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/tier-cats-best-katzenstreu-original-40-liter-vorteilsset/p/2001234020640"
   },
   {
     "store": "rossmann",
@@ -1874,6 +1870,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-wellmix-high-protein-tortilla-chips-sweet-paprika-flavour/p/4068134204455"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-heitmann-pure-kuechenreiniger-natron/p/4062196384148"
   },
   {
     "store": "rossmann",
@@ -2058,6 +2058,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-alnatura-bio-pistaziendrink-ohne-zucker/p/4104420267039"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-alnatura-bio-zimt-zucker-reiswaffeln/p/4104420265561"
   },
   {
     "store": "rossmann",
@@ -2290,14 +2294,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-always-daily-slipeinlagen-fresh-normal-ohne-duft-gigapack-76/p/8006540846445"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-pringles-original-chips/p/5053990167807"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-rival-loves-me-cherry-baking-powder/p/4068134186348"
   },
   {
     "store": "rossmann",
@@ -2665,11 +2661,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-roma-rosa-edt-25-ml/p/8011530001865"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-roma-rosa-edt-50-ml/p/8011530001872"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-laura-biagiotti-lovely-laura-edt-25-ml/p/8058045423065"
   },
   {
     "store": "rossmann",
@@ -2782,10 +2774,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-alu-premium-set-toronto-5-teilig-ausziehtisch-4-klappsessel/p800012120"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-alu-liegestuhl-houston-anthrazit/p100400384"
   },
   {
     "store": "lidl",
@@ -3049,15 +3037,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-men-strickpullover/p100400533"
+    "url": "https://www.lidl.de/p/esmara-men-herren-sneaker/p100400568?shopLookId=900000274"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-men-herren-sneaker/p100400568"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-men-herren-jeans/p100400589"
+    "url": "https://www.lidl.de/p/esmara-men-herren-jeans/p100400589?shopLookId=900000274"
   },
   {
     "store": "lidl",
