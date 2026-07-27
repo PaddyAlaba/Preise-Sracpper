@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-27T02:53:58.452Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-27T05:16:10.782Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -333,7 +333,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Schmelzkäsezubereitung – Schmelzkäsezubereitung",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.69,newP:2.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Ristorante Pizza Pepperoni-Salame – Ristorante Pizza Pepperoni-Salame",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Brunch – Brunch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Vegane Falafel- / Gemüsebällchen – Vegane Falafel- / Gemüsebällchen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.79,newP:1.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Scheibenkäse – Original, 140 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.69,newP:2.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kaugummi – Kaugummi",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.95,newP:2.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Tortillas – Tortillas",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
@@ -369,8 +368,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Hoch-Tief-Zahnbürste – Hoch-Tief-Zahnbürste",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.95,newP:1.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Alkoholfrei weiß – Alkoholfrei weiß",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Golden Longs – Golden Longs",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Pesto – Peperoni, 190 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Pesto – Parmigiano Reggiano, 190 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Dicke Sauerländer Bockwurst – Dicke Sauerländer Bockwurst",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:4.69,newP:4.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Junior – Salami, 50 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Junior – Würstchen, 100 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
@@ -483,7 +480,7 @@
   {store:"LIDL",storeId:"lidl",name:"Grillzubehör mit Holzgriff – Grillzubehör mit Holzgriff",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Anzündkamin – Anzündkamin",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Grillwagen – Grillwagen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Folienrollen für Vakuumierer – Folienrollen für Vakuumierer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Folienrollen für Vakuumierer – Folienrollen für Vakuumierer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Hand-Dampfreiniger »SDR 1050 D2« – Hand-Dampfreiniger »SDR 1050 D2«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Akku-Handstaubsauger – Akku-Handstaubsauger",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Fleckenentfernungsgerät – Fleckenentfernungsgerät",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
@@ -506,7 +503,7 @@
   {store:"LIDL",storeId:"lidl",name:"Elektro-Heckenschere »PEHS 450 A2« – Elektro-Heckenschere »PEHS 450 A2«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:37.99,newP:37.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Elektro-Heckenschere »PEHS 450 A2« – Elektro-Heckenschere »PEHS 450 A2«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:37.99,newP:37.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Elektro-Rasenmäher »PERM 1800 A1« – Elektro-Rasenmäher »PERM 1800 A1«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.99,newP:99.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"20 V Akku-Rasenmäher »PARM 20 A1«, ohne Akku und Ladegerät – 20 V Akku-Rasenmäher »PARM 20 A1«, ohne Akku und Ladegerät",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"20 V Akku-Rasenmäher »PARM 20 A1«, ohne Akku und Ladegerät – 20 V Akku-Rasenmäher »PARM 20 A1«, ohne Akku und Ladegerät",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:79.99,newP:79.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"20 V Akku-Rasentrimmer »PRTA 20-Li D3«, ohne Akku und Ladegerät – 20 V Akku-Rasentrimmer »PRTA 20-Li D3«, ohne Akku und Ladegerät",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Klappmesser / Doppelklingenmesser / Sicherheits-Cutter – Klappmesser / Doppelklingenmesser / Sicherheits-Cutter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"20 V / 4 Ah Akku »PAP 204 A1« – 20 V / 4 Ah Akku »PAP 204 A1«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
@@ -531,7 +528,7 @@
   {store:"LIDL",storeId:"lidl",name:"Gartentisch »Sevilla«, 140 x 80 cm – Gartentisch »Sevilla«, 140 x 80 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:129,newP:129,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Gartenbox – Gartenbox",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:149,newP:149,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Klappsessel »Sevilla« – Klappsessel »Sevilla«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Tischleuchte – Tischleuchte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Tischleuchte – Tischleuchte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Jersey-Spannbettlaken, 140-160 x 200 cm – Jersey-Spannbettlaken, 140-160 x 200 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Gartenmöbel-Schutzhülle – Gartenmöbel-Schutzhülle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Sonnenschirm-Schutzhülle / Polsterauflagen-Aufbewahrungstasche – Sonnenschirm-Schutzhülle / Polsterauflagen-Aufbewahrungstasche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
@@ -951,7 +948,7 @@
     
 
                                 
-        Atmungsaktive Sitzauflage Universal",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+        Atmungsaktive Sitzauflage Universal",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Babydream
     
 
@@ -978,7 +975,7 @@
     
 
                                 
-        Début, EdP 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:61.99,newP:61.99,disc:0,unit:""},
+        Début, EdP 50 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Etienne Aigner
     
 
