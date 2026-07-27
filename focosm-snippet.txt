@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-27T09:37:46.842Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-27T11:59:57.651Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -67,6 +67,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Sour Bites – Sour Bites",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Gefriergetrocknete Früchte – Gefriergetrocknete Früchte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Elektrolyte – Elektrolyte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.95,newP:3.95,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Skyr – High-Protein-Skyr",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.79,newP:0.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Bio-Shot – Bio-Shot",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Stieleis – Stieleis",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Milk & Crisp – Milk & Crisp",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -2193,7 +2194,11 @@
     
 
                                 
-        Polenta – Rohkost, 125 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
+        Polenta – enerBiO
+    
+
+                                
+        Polenta",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"ISANA
     
 
@@ -3237,7 +3242,7 @@
     
 
                                 
-        Kugelschreiber Mine Eco 725",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8,newP:8,disc:0,unit:""},
+        Kugelschreiber Mine Eco 725",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Schneider
     
 
@@ -3246,7 +3251,7 @@
     
 
                                 
-        Kugelschreiber Reco neon",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8,newP:8,disc:0,unit:""},
+        Kugelschreiber Reco neon",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"enerBiO
     
 
@@ -3529,7 +3534,7 @@
 
                                 
         UV Gel Strips Lavender Mist",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lip Smacker
     
 
@@ -3561,11 +3566,12 @@
     
 
                                 
-        Top Coat – Doonails
+        Top Coat – Optimierer, 260 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
                                 
-        Top Coat",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+        Top Coat – Optimierer, 260 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
     
 
@@ -3708,6 +3714,11 @@
 
                                 
         Holiday 2025 Epic Ink Lollipop Liner - Milk Chocolate – Frosting, 5 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"NYX Professional MakeUp
+    
+
+                                
+        Holiday 2025 Epic Ink Lollipop Liner - Milk Chocolate – Frosting, 5 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lip Smacker
     
 
@@ -3753,24 +3764,8 @@
 
                                 
         Lippenbalsam Coca Cola Vanille",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"benecos
-    
-
-                                
-        Natural Refill Contouring Powder ash contour – benecos
-    
-
-                                
-        Natural Refill Contouring Powder ash contour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.19,newP:3.19,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"benecos
-    
-
-                                
-        Natural Refill Blush rose please – benecos
-    
-
-                                
-        Natural Refill Blush rose please",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.19,newP:3.19,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Laura Biagiotti
     
 
@@ -3861,7 +3856,7 @@
 
                                 
         Auto-Kindersitz 'DUALFIX 2 R', cosmos black",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:238,newP:238,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.44,newP:15.44,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:23.69,newP:23.69,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Munchkin
     
 
@@ -4015,8 +4010,8 @@
 
                                 
         Babyschale 'Tinca i-Size', Essential Grey",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:86.99,newP:86.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.44,newP:15.44,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.44,newP:15.44,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:23.69,newP:23.69,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:23.69,newP:23.69,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025 – Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rosa dei Frati trocken, Roséwein 2025 – Rosa dei Frati trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.9,newP:12.9,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Winemaker´s Choice Lugana DOP trocken, Weißwein 2024 – Winemaker´s Choice Lugana DOP trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
@@ -4031,7 +4026,7 @@
   {store:"LIDL",storeId:"lidl",name:"Etagere mit Akazienholz – Etagere mit Akazienholz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Premium-Edelstahl-Schüssel-Set, 3 Stk. – Premium-Edelstahl-Schüssel-Set, 3 Stk.",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Serviertablett aus Akazie – Serviertablett aus Akazie",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Edelstahl-Besteck-Set, 30-teilig – Edelstahl-Besteck-Set, 30-teilig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.99,newP:22.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"silvercrest%20edelstahl%20besteck%20set%2030%20teilig – silvercrest%20edelstahl%20besteck%20set%2030%20teilig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.99,newP:22.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"20 V Akku »PAP 202 A1« / 20 V Akku-Ladegerät »PLG 20 C1« – 20 V Akku »PAP 202 A1« / 20 V Akku-Ladegerät »PLG 20 C1«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"20 V / 4 Ah Akku »PAP 204 A1« – 20 V / 4 Ah Akku »PAP 204 A1«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"20 V Akku–Druckreiniger »PDRA 20–Li D4« – 20 V Akku–Druckreiniger »PDRA 20–Li D4«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:44.99,newP:44.99,disc:0,unit:""},
@@ -4270,7 +4265,7 @@
 
                                 
         Mixed Box Heart Satchets Badekristalle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
     
 
@@ -4307,10 +4302,10 @@
 
                                 
         studio nails UV GEL NAIL polish 104 need a hug?",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
     
 
