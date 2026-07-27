@@ -74,11 +74,23 @@ function buildTileExtractor() {
     const priceRegex = /(\d+[.,]\d{2})\s?€/;
     const discountRegex = /-\s?(\d{1,2})\s?%/;
 
+    // Preis-tragende Elemente finden: entweder ein reines Textelement (kein
+    // Kind) mit Preis-Muster, ODER ein kleiner Container mit bis zu 5
+    // Kind-Elementen, dessen GESAMTER Text zusammen ein Preis-Muster ergibt
+    // (viele moderne Shops teilen "2,99 €" auf mehrere <span> auf, z.B. für
+    // größere/kleinere Nachkommastellen-Darstellung – ein reiner
+    // "keine Kind-Elemente"-Check würde solche Preise verpassen).
+    function isPriceCarrier(el) {
+      if (el.children.length === 0) return priceRegex.test((el.textContent || "").trim());
+      if (el.children.length <= 5) {
+        const allChildrenAreLeaves = Array.from(el.children).every(c => c.children.length === 0);
+        return allChildrenAreLeaves && priceRegex.test((el.textContent || "").trim());
+      }
+      return false;
+    }
+
     const all = Array.from(document.querySelectorAll("body *"));
-    // Elemente, die NUR einen Preis enthalten (keine Kind-Elemente mit eigenem Text)
-    const priceEls = all.filter(el =>
-      el.children.length === 0 && priceRegex.test((el.textContent || "").trim())
-    );
+    const priceEls = all.filter(isPriceCarrier);
 
     const tiles = [];
     const seenUrls = new Set();
@@ -87,7 +99,7 @@ function buildTileExtractor() {
       // Im DOM nach oben gehen, bis ein Container mit Bild + Link + Titel gefunden wird
       let container = priceEl.parentElement;
       let found = null;
-      for (let depth = 0; depth < 7 && container; depth++) {
+      for (let depth = 0; depth < 8 && container; depth++) {
         const link = container.querySelector("a[href]");
         const img = container.querySelector("img");
         const heading = container.querySelector("h1,h2,h3,h4,[class*='title'],[class*='name'],[class*='headline']");
@@ -111,9 +123,10 @@ function buildTileExtractor() {
       const containerTextLength = (found.container.textContent || "").length;
       if (containerTextLength > 3000) continue;
 
-      // Alle Preis-ähnlichen Texte innerhalb dieser Kachel sammeln
+      // Alle Preis-ähnlichen Texte innerhalb dieser Kachel sammeln (inkl.
+      // aufgeteilter Preise, siehe isPriceCarrier oben)
       const priceTexts = Array.from(found.container.querySelectorAll("*"))
-        .filter(e => e.children.length === 0 && priceRegex.test((e.textContent || "").trim()))
+        .filter(isPriceCarrier)
         .map(e => ({
           text: e.textContent.trim(),
           strikethrough: window.getComputedStyle(e).textDecorationLine.includes("line-through"),
@@ -154,14 +167,22 @@ function buildTileExtractor() {
 function resolveTilePrices(tile) {
   const parseNum = (t) => parseFloat(t.replace(",", ".").match(/[\d.]+/)?.[0]);
   const struck = tile.priceTexts.filter(p => p.strikethrough);
-  const normal = tile.priceTexts.filter(p => !p.strikethrough);
+  let normal = tile.priceTexts.filter(p => !p.strikethrough);
+  // Rückfall: Falls ALLE gefundenen Preise als "durchgestrichen" erkannt wurden
+  // (z.B. weil ein CSS-Rahmen um die ganze Preis-Box fälschlich als
+  // line-through erkannt wurde), lieber den kleinsten Preis trotzdem als
+  // aktuellen Preis verwenden, statt die ganze Kachel wegzuwerfen.
+  if (!normal.length && struck.length) normal = struck;
   if (!normal.length) return null;
   // Aktueller Preis: kleinster normaler Preis (Grundpreise pro kg/L sind meist höher als der Stückpreis, außer bei sehr kleinen Mengen –
   // in der Praxis meist der zuerst gefundene, daher als Fallback den ersten nehmen, wenn "kleinster" unplausibel wirkt)
   const normalNums = normal.map(p => ({ num: parseNum(p.text), text: p.text })).filter(p => !isNaN(p.num));
   if (!normalNums.length) return null;
   const price = normalNums.sort((a,b) => a.num - b.num)[0];
-  const oldPrice = struck.length ? struck[0] : null;
+  // "Alter Preis" nur zählen, wenn er NICHT dieselbe Preis-Liste ist, aus der
+  // wir gerade den aktuellen Preis genommen haben (verhindert, dass sich ein
+  // Preis selbst als "alten Preis" markiert im Rückfall-Fall oben).
+  const oldPrice = (struck.length && normal !== struck) ? struck[0] : null;
   return {
     price: price.text.includes("€") ? price.text : price.text + " €",
     oldPrice: oldPrice ? (oldPrice.text.includes("€") ? oldPrice.text : oldPrice.text + " €") : null,
@@ -179,8 +200,12 @@ async function scrapeOfferPage(page, storeKey, url, stats) {
     console.log(`  ✗ Fehler beim Laden: ${err.message}`);
     return [];
   }
-  await page.waitForTimeout(2000);
+  await page.waitForTimeout(2500);
   await acceptCookieConsent(page);
+  // Nach der Cookie-Zustimmung braucht die Seite oft noch etwas Zeit, um den
+  // eigentlichen Inhalt (der vorher evtl. durch das Consent-Overlay verdeckt
+  // oder noch nicht geladen war) nachzuladen.
+  await page.waitForTimeout(2000);
 
   // Viele Angebotsseiten laden per Scrollen nach ("infinite scroll") – mehrfach
   // nach unten scrollen, damit möglichst viele Kacheln im DOM landen.
@@ -188,6 +213,16 @@ async function scrapeOfferPage(page, storeKey, url, stats) {
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     await page.waitForTimeout(700);
   }
+
+  // Diagnose: Steckt überhaupt Preis-Text ("X,XX €") irgendwo im gerenderten
+  // Text der Seite? Das unterscheidet "Seite hat nie geladen/JS-Inhalt fehlt"
+  // von "Inhalt ist da, aber die Kachel-Heuristik erkennt die Struktur nicht".
+  const diagInfo = await page.evaluate(() => {
+    const bodyText = document.body.innerText || "";
+    const priceMatches = bodyText.match(/\d+[.,]\d{2}\s?€/g) || [];
+    return { totalChars: bodyText.length, priceMentions: priceMatches.length, sample: priceMatches.slice(0, 3) };
+  });
+  console.log(`  🔍 Diagnose: ${diagInfo.totalChars} Zeichen sichtbarer Text, ${diagInfo.priceMentions} Preis-Erwähnung(en) im Text${diagInfo.sample.length ? ` (Beispiel: ${diagInfo.sample.join(", ")})` : ""}.`);
 
   const extractFn = buildTileExtractor();
   let rawTiles = [];
@@ -206,6 +241,11 @@ async function scrapeOfferPage(page, storeKey, url, stats) {
   }
 
   console.log(`  ℹ️  ${rawTiles.length} Kachel(n) mit Preis-Text gefunden.`);
+  if (rawTiles.length === 0 && diagInfo.priceMentions > 0) {
+    console.log(`  ⚠️  WICHTIG: Preis-Text ist auf der Seite vorhanden, aber die Kachel-Erkennung findet keinen passenden Container (Bild+Link+Titel). Die Heuristik in extractOfferTiles() muss für diesen Markt nachgeschärft werden.`);
+  } else if (rawTiles.length === 0 && diagInfo.priceMentions === 0) {
+    console.log(`  ⚠️  WICHTIG: Auch im rohen Seitentext ist KEIN Preis zu finden – die Seite hat vermutlich nicht rechtzeitig geladen (JavaScript-Inhalt/Cookie-Banner) oder die URL zeigt nicht auf die erwartete Seite.`);
+  }
 
   const results = [];
   for (const tile of rawTiles) {
