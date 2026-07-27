@@ -103,8 +103,15 @@ function buildTileExtractor() {
         const link = container.querySelector("a[href]");
         const img = container.querySelector("img");
         const heading = container.querySelector("h1,h2,h3,h4,[class*='title'],[class*='name'],[class*='headline']");
-        if (link && img && (heading || container.getAttribute("aria-label"))) {
-          found = { container, link, img, heading };
+        // Gelockert: Bild-Alt-Text ist eine sehr verbreitete Namensquelle
+        // (Barrierefreiheit) und wird oft anstelle einer eigenen Überschrift
+        // verwendet – ohne diesen Rückfall wurden bei manchen Märkten (z.B.
+        // EDEKA, trotz nachweislich vorhandener Preise) 0 Container gefunden,
+        // weil dort keine <h1-4>/"title"-Klasse existiert.
+        const nameSource = heading?.textContent || img?.alt || container.getAttribute("aria-label")
+          || link?.getAttribute("aria-label") || link?.title || "";
+        if (link && img && nameSource.trim()) {
+          found = { container, link, img, nameSource };
           break;
         }
         container = container.parentElement;
@@ -120,8 +127,11 @@ function buildTileExtractor() {
       // Datenblock der Seite selbst (beobachtet bei ALDI Süd: ein ganzer
       // interner Zustands-Datensatz der Webseite wurde fälschlich als
       // "Kachel" erkannt, weil irgendwo darin eine Zahl wie ein Preis aussah).
+      // Deutlich höher angesetzt als der ursprüngliche Wert (war zu niedrig
+      // und hat dadurch fälschlich auch echte Produkt-Kacheln ausgeschlossen,
+      // z.B. bei EDEKA komplett auf 0 Treffer eingebrochen).
       const containerTextLength = (found.container.textContent || "").length;
-      if (containerTextLength > 3000) continue;
+      if (containerTextLength > 20000) continue;
 
       // Alle Preis-ähnlichen Texte innerhalb dieser Kachel sammeln (inkl.
       // aufgeteilter Preise, siehe isPriceCarrier oben)
@@ -138,7 +148,7 @@ function buildTileExtractor() {
         .find(e => e.children.length === 0 && discountRegex.test((e.textContent || "").trim()));
       const discountMatch = discountEl ? discountEl.textContent.match(discountRegex) : null;
 
-      const name = (found.heading?.textContent || found.container.getAttribute("aria-label") || "").trim();
+      const name = found.nameSource.trim();
       if (!name || name.length > 200) continue;
       // Bekannte Werbe-/Versandhinweis-Banner ausschließen (keine echten
       // Produkte, z.B. "5,95 € Versand sparen" bei LIDL beobachtet)
