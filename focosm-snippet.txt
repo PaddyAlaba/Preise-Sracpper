@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-27T07:36:59.610Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-27T09:37:46.842Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -67,7 +67,6 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Sour Bites – Sour Bites",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Gefriergetrocknete Früchte – Gefriergetrocknete Früchte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Elektrolyte – Elektrolyte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.95,newP:3.95,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Skyr – High-Protein-Skyr",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.79,newP:0.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Bio-Shot – Bio-Shot",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Stieleis – Stieleis",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Milk & Crisp – Milk & Crisp",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -79,7 +78,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Rohrreiniger-Gel – Rohrreiniger-Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.15,newP:1.15,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Allesreiniger – Allesreiniger",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.39,newP:1.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Frischhaltefolie – Frischhaltefolie",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
-  {store:"ALDI Nord",storeId:"aldi",name:"Scheuerschwämme – Scheuerschwämme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.75,newP:0.75,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Scheuerschwämme – Scheuerschwämme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.65,newP:0.65,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Duft-Müllbeutel – Duft-Müllbeutel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.79,newP:1.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Haushaltstücher – Haushaltstücher",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Haarspray / Haarlack – Haarspray / Haarlack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
@@ -1169,11 +1168,11 @@
   {store:"Müller",storeId:"mueller",name:"Red Dead Redemption 2 - Playstation 4 – Red Dead Redemption 2 - Playstation 4",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Kingdom Hearts III - PlayStation 4 – Kingdom Hearts III - PlayStation 4",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"EA Sports FC 26 - Nintendo Switch – EA Sports FC 26 - Nintendo Switch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39.99,newP:39.99,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Flohsamenschalen – BIO PRIMO Bio Flohsamenschalen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.94,newP:3.94,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Cafe Crema Ganze Bohne – BIO PRIMO Bio Cafe Crema Ganze Bohne",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.84,newP:10.84,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Mangostreifen getrocknet – BIO PRIMO Bio Mangostreifen getrocknet",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.46,newP:1.46,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Flohsamenschalen – BIO PRIMO Bio Flohsamenschalen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.25,newP:5.25,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Cafe Crema Ganze Bohne – BIO PRIMO Bio Cafe Crema Ganze Bohne",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.45,newP:14.45,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Mangostreifen getrocknet – BIO PRIMO Bio Mangostreifen getrocknet",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.95,newP:1.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"SPEICK Original Deo Stick – SPEICK Original Deo Stick",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.95,newP:4.95,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Mandelmus braun – BIO PRIMO Bio Mandelmus braun",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.31,newP:4.31,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Mandelmus braun – BIO PRIMO Bio Mandelmus braun",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.75,newP:5.75,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"DR. HAUSCHKA Rosen Tagescreme – DR. HAUSCHKA Rosen Tagescreme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.8,newP:24.8,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"beurer Insektenstichheiler BR10 – beurer Insektenstichheiler BR10",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"GRUNDIG Haartrockner Ionic HD7081 – GRUNDIG Haartrockner Ionic HD7081",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:27.99,newP:27.99,disc:0,unit:""},
@@ -1219,7 +1218,7 @@
   {store:"LIDL",storeId:"lidl",name:"20 V Akku-Rasenmäher »PARM 20 A1«, ohne Akku und Ladegerät – 20 V Akku-Rasenmäher »PARM 20 A1«, ohne Akku und Ladegerät",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"DAB+-Küchenradio – DAB+-Küchenradio",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Metallregal, ausziehbar – Metallregal, ausziehbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Küchenarmatur – Küchenarmatur",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Küchenarmatur – Küchenarmatur",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rioja Crianza DOCa trocken, Rotwein 2021 – Rioja Crianza DOCa trocken, Rotwein 2021",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Plan De Dieu Côtes du Rhône Villages AOP trocken, Rotwein 2024 – Plan De Dieu Côtes du Rhône Villages AOP trocken, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Vino Blanco Airén 3-l-Bag-in-Box halbtrocken, Weißwein 2024 – Vino Blanco Airén 3-l-Bag-in-Box halbtrocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
@@ -1292,7 +1291,7 @@
   {store:"Müller",storeId:"mueller",name:"LEGO Botanicals 11506 Schaukelnde Pflanzen, Modellbau für Kinder – LEGO Botanicals 11506 Schaukelnde Pflanzen, Modellbau für Kinder",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"LEGO Botanicals 11514 Kosmeen, Kunstblumen Modellbau für Kinder – LEGO Botanicals 11514 Kosmeen, Kunstblumen Modellbau für Kinder",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"BIO PRIMO Bio Kaffee Espresso Ganze Bohne – BIO PRIMO Bio Kaffee Espresso Ganze Bohne",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.84,newP:10.84,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"DR. HAUSCHKA Gesichtstonikum – DR. HAUSCHKA Gesichtstonikum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:21.6,newP:21.6,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"DR. HAUSCHKA Gesichtstonikum – DR. HAUSCHKA Gesichtstonikum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:27,newP:27,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Shark SmoothStyle Warmluftbürste mit Glättungskamm HT212EU – Shark SmoothStyle Warmluftbürste mit Glättungskamm HT212EU",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39.99,newP:39.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"GOURMETmaxx Eismaschine – GOURMETmaxx Eismaschine",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:119.99,newP:119.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Kikkerland Bonsai-Baum-Schmuckständer – Kikkerland Bonsai-Baum-Schmuckständer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
@@ -1413,7 +1412,7 @@
     
 
                                 
-        ck be, EdT 100 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:43.49,newP:43.49,disc:0,unit:""},
+        ck be, EdT 100 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:33.33,newP:33.33,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Calvin Klein
     
 
@@ -1757,7 +1756,7 @@
 
                                 
         Soft Gel Press Ons Extra Short Pillow Talk",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.5,newP:4.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.8,newP:99.8,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -1919,7 +1918,7 @@
     
 
                                 
-        Duftkissen Soft Cotton",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+        Duftkissen Soft Cotton",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Nescafé
     
 
