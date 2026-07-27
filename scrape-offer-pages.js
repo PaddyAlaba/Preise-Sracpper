@@ -102,6 +102,15 @@ function buildTileExtractor() {
       const url = found.link.href;
       if (!url || seenUrls.has(url)) continue;
 
+      // Sicherheitsprüfung: Falls der gefundene "Container" absurd viel Text
+      // enthält (mehrere tausend Zeichen), handelt es sich sehr wahrscheinlich
+      // nicht um eine echte Produkt-Kachel, sondern z.B. um einen technischen
+      // Datenblock der Seite selbst (beobachtet bei ALDI Süd: ein ganzer
+      // interner Zustands-Datensatz der Webseite wurde fälschlich als
+      // "Kachel" erkannt, weil irgendwo darin eine Zahl wie ein Preis aussah).
+      const containerTextLength = (found.container.textContent || "").length;
+      if (containerTextLength > 3000) continue;
+
       // Alle Preis-ähnlichen Texte innerhalb dieser Kachel sammeln
       const priceTexts = Array.from(found.container.querySelectorAll("*"))
         .filter(e => e.children.length === 0 && priceRegex.test((e.textContent || "").trim()))
@@ -117,7 +126,11 @@ function buildTileExtractor() {
       const discountMatch = discountEl ? discountEl.textContent.match(discountRegex) : null;
 
       const name = (found.heading?.textContent || found.container.getAttribute("aria-label") || "").trim();
-      if (!name) continue;
+      if (!name || name.length > 200) continue;
+      // Bekannte Werbe-/Versandhinweis-Banner ausschließen (keine echten
+      // Produkte, z.B. "5,95 € Versand sparen" bei LIDL beobachtet)
+      const nonProductPatterns = /versand\s*sparen|kostenloser?\s*versand|gratis\s*versand|newsletter|gutschein/i;
+      if (nonProductPatterns.test(name)) continue;
 
       seenUrls.add(url);
       tiles.push({
