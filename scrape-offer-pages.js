@@ -34,6 +34,7 @@ const { chromium } = require("playwright");
 const fs = require("fs");
 const STORES = require("./stores.config.js");
 const { acceptCookieConsent } = require("./cookie-consent.js");
+const { GLOBUS_LOCATIONS } = require("./globus-locations.js");
 
 // Nur Märkte, deren konfigurierte Angebots-URL tatsächlich eine echte
 // Prospekt-/Rabatt-Übersichtsseite ist (nicht der allgemeine Produktkatalog).
@@ -44,11 +45,30 @@ const OFFER_PAGES = [
   { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
   { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/angebote" },
   { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" },
-  { store: "mueller",   url: "https://www.mueller.de/angebote/" },
+  { store: "mueller",   url: "https://www.mueller.de/prospekte/" }, // ✅ verifiziert (27.07.2026): echte strukturierte Preise (UVP + aktueller Preis), NICHT /angebote/
   { store: "rewe",      url: "https://www.rewe.de/angebote/" },
-  { store: "dm",        url: "https://www.dm.de/angebote/" },
-  { store: "netto",     url: "https://www.netto-online.de/angebote/" },
-  { store: "norma",     url: "https://www.norma-online.de/de/angebote/" },
+  { store: "dm",        url: "https://www.dm.de/ausverkauf" }, // ✅ Recherche (28.07.2026): dm hat KEINE klassischen Wochenangebote (Dauerpreisgarantie), reguläre Rabatte laufen über "Ausverkauf"
+  { store: "netto",     url: "https://www.netto-online.de/angebote/c-N07" }, // ✅ Recherche (28.07.2026): präzisere, echte Angebots-Kategorieseite
+  // NORMA nutzt KEINE benannten Filial-Adressen (anders als GLOBUS), sondern
+  // eine Postleitzahl-/Koordinaten-Suche. Da eine Vollerfassung aller 1.450+
+  // Filialen unrealistisch wäre (siehe README), wird stattdessen eine
+  // regionale Stichprobe über mehrere PLZ abgedeckt. WICHTIG: Norma hat laut
+  // Recherche (28.07.2026) KEINE Filialen in Hamburg, Bremen und großen
+  // Teilen von Niedersachsen/Westfalen/Hessen – diese Regionen daher bewusst
+  // ausgelassen, Schwerpunkt liegt auf Bayern/Baden-Württemberg/Sachsen/
+  // Thüringen/Saarland, wo Norma tatsächlich vertreten ist.
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "90411" }, // Nürnberg (Stammsitz-Region)
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "80331" }, // München
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "70173" }, // Stuttgart
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "01067" }, // Dresden
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "04103" }, // Leipzig
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "99084" }, // Erfurt
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "93047" }, // Regensburg
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "97070" }, // Würzburg
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "09111" }, // Chemnitz
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "85049" }, // Ingolstadt
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "79098" }, // Freiburg
+  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "66111" }, // Saarbrücken
   { store: "famila",    url: "https://www.famila.de/angebote/" },
   { store: "marktkauf", url: "https://www.marktkauf.de/angebote/" },
   { store: "nahkauf",   url: "https://www.nahkauf.de/angebote/" },
@@ -56,6 +76,13 @@ const OFFER_PAGES = [
   { store: "aldi_s",    url: "https://www.aldi-sued.de/" }, // ✅ verifiziert (25.07.2026): Startseite zeigt bereits Produkte mit "Spare X%"-Kennzeichnung + durchgestrichenem alten Preis direkt im Text
   // "penny" bewusst NICHT enthalten: shop.penny.de verbietet automatisierten
   // Zugriff über robots.txt (bestätigt 25.07.2026) – wird respektiert.
+  // GLOBUS zeigt filial-spezifische Angebote (anders als die meisten anderen
+  // Märkte) – daher wird JEDE der 64 offiziellen Markthallen einzeln
+  // abgefragt, statt nur einer allgemeinen Seite. Liste siehe globus-locations.js.
+  ...GLOBUS_LOCATIONS.map(slug => ({
+    store: "globus",
+    url: `https://www.globus.de/${slug}/aktuelles-prospekt.php`,
+  })),
 ];
 
 const DELAY_MS = 3000;
@@ -102,15 +129,26 @@ function buildTileExtractor() {
       for (let depth = 0; depth < 8 && container; depth++) {
         const link = container.querySelector("a[href]");
         const img = container.querySelector("img");
-        const heading = container.querySelector("h1,h2,h3,h4,[class*='title'],[class*='name'],[class*='headline']");
-        // Gelockert: Bild-Alt-Text ist eine sehr verbreitete Namensquelle
-        // (Barrierefreiheit) und wird oft anstelle einer eigenen Überschrift
-        // verwendet – ohne diesen Rückfall wurden bei manchen Märkten (z.B.
-        // EDEKA, trotz nachweislich vorhandener Preise) 0 Container gefunden,
-        // weil dort keine <h1-4>/"title"-Klasse existiert.
-        const nameSource = heading?.textContent || img?.alt || container.getAttribute("aria-label")
-          || link?.getAttribute("aria-label") || link?.title || "";
-        if (link && img && nameSource.trim()) {
+        // WICHTIG: Alle passenden Überschrift-ähnlichen Elemente sammeln (nicht
+        // nur das erste!) und den LÄNGSTEN Text als Name verwenden. Grund:
+        // Manche Seiten (z.B. ALDI Süd) zeigen Marke UND vollständigen
+        // Produktnamen als zwei separate Elemente, die beide auf die
+        // Heading-Muster passen ("CORNY" als Marke, "Corny Big Erdbeer-Joghurt"
+        // als eigentlicher Produktname) – das erste gefundene Element war
+        // bisher oft nur die kurze Marke, nicht der vollständige, eindeutige
+        // Name. Der längste Kandidat ist fast immer der aussagekräftigste.
+        const headingEls = Array.from(container.querySelectorAll(
+          "h1,h2,h3,h4,[class*='title'],[class*='name'],[class*='headline']"
+        ));
+        const candidates = [
+          ...headingEls.map(el => (el.textContent || "").trim()),
+          (img?.alt || "").trim(),
+          (container.getAttribute("aria-label") || "").trim(),
+          (link?.getAttribute("aria-label") || "").trim(),
+          (link?.title || "").trim(),
+        ].filter(Boolean);
+        const nameSource = candidates.length ? candidates.sort((a, b) => b.length - a.length)[0] : "";
+        if (link && img && nameSource) {
           found = { container, link, img, nameSource };
           break;
         }
@@ -137,10 +175,19 @@ function buildTileExtractor() {
       // aufgeteilter Preise, siehe isPriceCarrier oben)
       const priceTexts = Array.from(found.container.querySelectorAll("*"))
         .filter(isPriceCarrier)
-        .map(e => ({
-          text: e.textContent.trim(),
-          strikethrough: window.getComputedStyle(e).textDecorationLine.includes("line-through"),
-        }));
+        .map(e => {
+          const t = e.textContent.trim();
+          return {
+            text: t,
+            // "Alter Preis" wird auf zwei Arten erkannt: entweder optisch
+            // durchgestrichen (CSS line-through), ODER explizit mit "UVP"
+            // (unverbindliche Preisempfehlung) gekennzeichnet – letzteres
+            // fanden wir bei Müller (mueller.de/prospekte/), wo UVP-Preise
+            // nicht immer durchgestrichen sind, aber eindeutig als
+            // Referenzpreis gekennzeichnet werden.
+            strikethrough: window.getComputedStyle(e).textDecorationLine.includes("line-through") || /^UVP/i.test(t),
+          };
+        });
       if (!priceTexts.length) continue;
 
       // Rabatt-Kennzeichnung ("-25%") irgendwo in der Kachel suchen
@@ -199,11 +246,11 @@ function resolveTilePrices(tile) {
   };
 }
 
-async function scrapeOfferPage(page, storeKey, url, stats) {
+async function scrapeOfferPage(page, storeKey, url, stats, plz = null) {
   const store = STORES[storeKey];
   if (!store) { console.log(`  ⚠️  Unbekannter Markt-Schlüssel "${storeKey}" – überspringe.`); return []; }
 
-  console.log(`\n📂 [${store.name}] Prospekt-Übersicht: ${url}`);
+  console.log(`\n📂 [${store.name}] Prospekt-Übersicht: ${url}${plz ? ` (PLZ ${plz})` : ""}`);
   try {
     await page.goto(url, { waitUntil: "domcontentloaded", timeout: PAGE_TIMEOUT_MS });
   } catch (err) {
@@ -216,6 +263,48 @@ async function scrapeOfferPage(page, storeKey, url, stats) {
   // eigentlichen Inhalt (der vorher evtl. durch das Consent-Overlay verdeckt
   // oder noch nicht geladen war) nachzuladen.
   await page.waitForTimeout(2000);
+
+  // NORMA-Sonderfall: Postleitzahl eingeben, um regionale Angebote/Preise
+  // freizuschalten (ohne das bleibt die Seite vermutlich leer – siehe
+  // Rückmeldung vom 28.07.2026 zu "viel Text, aber 0 Preise").
+  // ⚠️ UNGETESTET: Die genauen Feld-/Button-Bezeichnungen sind Vermutungen
+  // (mehrere Varianten werden der Reihe nach probiert), da die tatsächliche
+  // Formular-Struktur nicht einsehbar war. Nach dem ersten Lauf prüfen und
+  // ggf. nachschärfen (siehe README, Abschnitt "Norma-PLZ-Eingabe").
+  if (plz) {
+    try {
+      const plzSelectors = [
+        "input[name*='plz' i]",
+        "input[placeholder*='PLZ' i]",
+        "input[placeholder*='Postleitzahl' i]",
+        "input[aria-label*='PLZ' i]",
+        "input[type='search']",
+        "input[type='text']",
+      ];
+      let filled = false;
+      for (const sel of plzSelectors) {
+        const input = await page.$(sel);
+        if (input) {
+          await input.click({ timeout: 2000 }).catch(() => {});
+          await input.fill(plz, { timeout: 2000 }).catch(() => {});
+          filled = true;
+          break;
+        }
+      }
+      if (filled) {
+        // Nach der Eingabe meist Enter drücken ODER einen Such-/Bestätigen-Button klicken
+        await page.keyboard.press("Enter").catch(() => {});
+        const confirmButtons = ["Filiale wählen", "Suchen", "Bestätigen", "Übernehmen", "Auswählen"];
+        for (const label of confirmButtons) {
+          const btn = page.getByRole("button", { name: label, exact: false }).first();
+          if (await btn.count().catch(() => 0)) { await btn.click({ timeout: 2000 }).catch(() => {}); break; }
+        }
+        await page.waitForTimeout(3000); // Zeit für Nachladen der regionalen Angebote
+      } else {
+        console.log(`  ⚠️  Konnte kein PLZ-Eingabefeld finden – Ergebnis evtl. ohne Regionsbezug.`);
+      }
+    } catch { /* PLZ-Eingabe fehlgeschlagen – trotzdem mit dem Rest weitermachen */ }
+  }
 
   // Viele Angebotsseiten laden per Scrollen nach ("infinite scroll") – mehrfach
   // nach unten scrollen, damit möglichst viele Kacheln im DOM landen.
@@ -274,6 +363,11 @@ async function scrapeOfferPage(page, storeKey, url, stats) {
       oldPrice: resolved.oldPrice,
       discountPercent: tile.discountPercent,
       scrapedAt: new Date().toISOString(),
+      // Bei filial-spezifischen Märkten (aktuell nur GLOBUS): aus welcher
+      // Markthalle stammt dieser Treffer – wichtig zur Nachvollziehbarkeit,
+      // da 64 Markthallen einzeln abgefragt werden.
+      branch: url.match(/globus\.de\/([^/]+)\//)?.[1] || null,
+      plz: plz || null, // bei NORMA: für welche Postleitzahl/Region dieser Treffer gilt
     });
     console.log(`  ✓ "${tile.name}": ${resolved.price}${resolved.oldPrice ? ` (vorher ${resolved.oldPrice})` : ""}${tile.discountPercent ? ` -${tile.discountPercent}%` : ""}`);
   }
@@ -292,8 +386,8 @@ async function main() {
 
   const allResults = [];
   const stats = { pagesVisited: 0 };
-  for (const { store, url } of OFFER_PAGES) {
-    const results = await scrapeOfferPage(page, store, url, stats);
+  for (const { store, url, plz } of OFFER_PAGES) {
+    const results = await scrapeOfferPage(page, store, url, stats, plz);
     allResults.push(...results);
     await sleep(DELAY_MS);
   }
