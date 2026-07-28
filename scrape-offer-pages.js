@@ -199,7 +199,7 @@ function buildTileExtractor() {
       if (!name || name.length > 200) continue;
       // Bekannte Werbe-/Versandhinweis-Banner ausschließen (keine echten
       // Produkte, z.B. "5,95 € Versand sparen" bei LIDL beobachtet)
-      const nonProductPatterns = /versand\s*sparen|kostenloser?\s*versand|gratis\s*versand|newsletter|gutschein/i;
+      const nonProductPatterns = /versand(kosten)?\s*sparen|kostenloser?\s*versand|gratis\s*versand|newsletter|gutschein|selfie/i;
       if (nonProductPatterns.test(name)) continue;
 
       seenUrls.add(url);
@@ -282,24 +282,29 @@ async function scrapeOfferPage(page, storeKey, url, stats, plz = null) {
         "input[type='text']",
       ];
       let filled = false;
+      let matchedSelector = null;
       for (const sel of plzSelectors) {
         const input = await page.$(sel);
         if (input) {
           await input.click({ timeout: 2000 }).catch(() => {});
           await input.fill(plz, { timeout: 2000 }).catch(() => {});
           filled = true;
+          matchedSelector = sel;
           break;
         }
       }
+      console.log(`  🔍 PLZ-Diagnose: ${filled ? `Feld gefunden über Selektor "${matchedSelector}"` : "KEIN Feld gefunden"}, URL vorher: ${page.url()}`);
       if (filled) {
         // Nach der Eingabe meist Enter drücken ODER einen Such-/Bestätigen-Button klicken
         await page.keyboard.press("Enter").catch(() => {});
         const confirmButtons = ["Filiale wählen", "Suchen", "Bestätigen", "Übernehmen", "Auswählen"];
+        let clickedButton = null;
         for (const label of confirmButtons) {
           const btn = page.getByRole("button", { name: label, exact: false }).first();
-          if (await btn.count().catch(() => 0)) { await btn.click({ timeout: 2000 }).catch(() => {}); break; }
+          if (await btn.count().catch(() => 0)) { await btn.click({ timeout: 2000 }).catch(() => {}); clickedButton = label; break; }
         }
         await page.waitForTimeout(3000); // Zeit für Nachladen der regionalen Angebote
+        console.log(`  🔍 PLZ-Diagnose: Button "${clickedButton || "keiner gefunden"}" geklickt, URL nachher: ${page.url()}`);
       } else {
         console.log(`  ⚠️  Konnte kein PLZ-Eingabefeld finden – Ergebnis evtl. ohne Regionsbezug.`);
       }
