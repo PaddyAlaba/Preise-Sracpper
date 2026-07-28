@@ -189,6 +189,10 @@
   },
   {
     "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/skyr-drink-1042630.html"
+  },
+  {
+    "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/high-protein-fruchtjoghurt-1039023.html"
   },
   {
@@ -197,11 +201,11 @@
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/milk-und-crisp-1039484.html"
+    "url": "https://www.aldi-nord.de/produkt/waffeln-260.html"
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/waffeln-260.html"
+    "url": "https://www.aldi-nord.de/produkt/milk-und-crisp-1039484.html"
   },
   {
     "store": "aldi",
@@ -241,15 +245,11 @@
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/caffe-crema-intenso-1042504.html"
-  },
-  {
-    "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/vitaminwasser-4991.html"
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fischfrikadelle-backfisch-1041924.html"
+    "url": "https://www.aldi-nord.de/produkt/caffe-crema-intenso-1042504.html"
   },
   {
     "store": "aldi",
@@ -294,6 +294,10 @@
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/professional-conditioner-1031798.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fischfrikadelle-backfisch-1041924.html"
   },
   {
     "store": "aldi",
@@ -3273,10 +3277,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-perwoll-renew-colorwaschmittel-fluessig-27-wl/p/4015200033679"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-perwoll-renew-feinwaschmittel-wolle-fluessig-27-wl/p/4015200033662"
   },
   {
@@ -3557,22 +3557,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-spurrillen-uebungsblock-buchstaben/p/9783741550768"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-spurrillen-uebungsblock-zahlen/p/9783741550751"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-spurrillen-uebungsblock-buchstaben/p/9783741550768"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-spurrillenbuch-erste-woerter/p/9783741550744"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-magnetbauset/p/4068134182647"
   },
   {
@@ -3678,6 +3662,18 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-spurrillenbuch-erste-woerter/p/9783741550744"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-spurrillen-uebungsblock-zahlen/p/9783741550751"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-spurrillen-uebungsblock-buchstaben/p/9783741550768"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-spurrillenbuch-erste-woerter/p/9783741550744"
   },
   {
     "store": "rossmann",
@@ -3881,10 +3877,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-miniju-2-in-1-pizza--torte/p/4068134161031"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-jeanundlen-deospray-5in1-protect/p/4262500784835"
   },
   {
@@ -3969,6 +3961,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-jeanundlen-gentle-rose-care-deo-roll-on/p/4262500781308"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-sunozon-transparenter-sun-stick-lsf-50/p/4068134227126"
   },
   {
@@ -4026,6 +4022,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-syoss-oleo-intense-oel-coloration-4_50-kuehles-naturbraun/p/4015100890037"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-pluesch-toast/p/4068134182487"
   },
   {
     "store": "lidl",
@@ -4098,6 +4098,10 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-nestschaukel/p100399598"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/crivit-wasserhaengematte/p100405769"
   },
   {
     "store": "lidl",
@@ -4277,10 +4281,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-klapphocker-toronto/p100400859?shopLookId=900000293"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/crivit-elektro-kuehlbox-mit-zusaetzlicher-warmhaltefunktion/p100400799?shopLookId=900000322"
   },
   {
@@ -4301,11 +4301,19 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-damen-sneaker/p100398062?shopLookId=900000241"
+    "url": "https://www.lidl.de/p/esmara-damen-sneaker/p100398062"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-damen-bauchtasche/p100399900?shopLookId=900000241"
+    "url": "https://www.lidl.de/p/esmara-damen-jeansrock/p100398900"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-damen-bauchtasche/p100399900"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-damen-feinstrick-pullover/p100400365"
   },
   {
     "store": "lidl",
@@ -4525,6 +4533,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/die-ehefrau-was-hat-sie-zu-verbergen-PPN3179983/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/zwischen-ende-und-anfang-PPN3197310/"
   },
   {
@@ -4537,19 +4549,15 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/der-verbotene-liebesbrief-PPN3141964/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/dieser-sommer-gehoert-mir-PPN3180019/"
   },
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/blood-du-sollst-bereuen-PPN3197606/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/rem-PPN3179979/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/das-kalendermaedchen-PPN3163389/"
   },
   {
     "store": "mueller",
@@ -4789,6 +4797,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/mortal-kombat-ii-steelbook-4k-uhd-blu-ray-PPN3219264/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/manga-love-story-gesamtausgabe-step-up-love-story-the-one-and-only-step-up-love-story-PPN3217552/"
   },
   {
@@ -4797,19 +4809,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/warum-musste-staatsanwalt-traini-sterben-PPN3219317/"
+    "url": "https://www.mueller.de/p/michael-PPN3202030/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/die-schlacht-von-marathon-PPN3219315/"
+    "url": "https://www.mueller.de/p/michael-PPN3202031/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/warum-musste-staatsanwalt-traini-sterben-PPN3219316/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/die-schlacht-von-marathon-PPN3219314/"
+    "url": "https://www.mueller.de/p/michael-steelbook-4k-uhd-blu-ray-PPN3202033/"
   },
   {
     "store": "mueller",
@@ -5137,6 +5145,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/die-loewenmutter-PPN3180640/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/ein-wiedersehen-im-sommer-PPN3197325/"
   },
   {
@@ -5146,14 +5158,6 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/der-verliebte-schwarzbrenner-und-wie-er-die-welt-sah-PPN3197613/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/herzschlag-der-liebe-PPN3197387/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/ab-durch-die-mitte-PPN3199439/"
   },
   {
     "store": "mueller",
@@ -5261,6 +5265,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/puma-herren-boxer-everyday-basic-2er-pack-PPN3171655/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/nur-die-herren-boxer-3d-flex-2er-pack-IPN3028272/"
   },
   {
@@ -5362,10 +5370,6 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/fila-damen-bh-elastisch-mit-logo-PPN3153888/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/puma-herren-boxer-everyday-basic-2er-pack-PPN3171655/"
   },
   {
     "store": "mueller",

@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-28T12:56:35.066Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-28T15:03:38.906Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -389,6 +389,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Backmischung – Classic Brownies, 462 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Backmischung – Zitronenkuchen, 525 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Backmischung – Käsekuchen, 580 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Handgeschirrspülmittel – Handgeschirrspülmittel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.75,newP:1.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Joghurt mit der Ecke – Joghurt mit der Ecke",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.89,newP:0.89,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Bad Reichenhaller Alpen JodSalz – Bad Reichenhaller Alpen JodSalz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.85,newP:0.85,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Bad Reichenhaller Alpen Salz – Bad Reichenhaller Alpen Salz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.75,newP:0.75,disc:0,unit:""},
@@ -536,7 +537,7 @@
   {store:"LIDL",storeId:"lidl",name:"Sonnenschirm-Schutzhülle / Polsterauflagen-Aufbewahrungstasche – Sonnenschirm-Schutzhülle / Polsterauflagen-Aufbewahrungstasche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Elektro-Kühlbox, mit zusätzlicher Warmhaltefunktion – Elektro-Kühlbox, mit zusätzlicher Warmhaltefunktion",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Schlafsack – Schlafsack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Familienzelt, 4 Personen – Familienzelt, 4 Personen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:129,newP:129,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Familienzelt, 4 Personen – Familienzelt, 4 Personen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.99,newP:99.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Strickpullover – Strickpullover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Herren Sneaker – Herren Sneaker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Herren Jeans – Herren Jeans",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
@@ -1053,7 +1054,7 @@
   {store:"Müller",storeId:"mueller",name:"MUGLER Angel Eau de Parfum Nachfüllbar – MUGLER Angel Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:44.95,newP:44.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"BIOTHERM Eau Citrus Tonic Eau de Toilette – BIOTHERM Eau Citrus Tonic Eau de Toilette",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.95,newP:9.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Christina Aguilera Definition Eau de Parfum – Christina Aguilera Definition Eau de Parfum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2202120,newP:2202120,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"EMPORIO ARMANI Power of You Eau de Parfum – EMPORIO ARMANI Power of You Eau de Parfum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3196317,newP:3196317,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"EMPORIO ARMANI Power of You Eau de Parfum – EMPORIO ARMANI Power of You Eau de Parfum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.95,newP:24.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"M. Asam® MAGIC FINISH Make-Up Summer Teint SPF 30 – M. Asam® MAGIC FINISH Make-Up Summer Teint SPF 30",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.95,newP:24.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Clinique Even Better™ Makeup Broad Spectrum SPF 15 – Clinique Even Better™ Makeup Broad Spectrum SPF 15",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:26.95,newP:26.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"ESTÉE LAUDER Double Wear Stay-In-Place Makeup SPF 10 – ESTÉE LAUDER Double Wear Stay-In-Place Makeup SPF 10",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.95,newP:59.95,disc:0,unit:""},
@@ -1070,7 +1071,7 @@
   {store:"Müller",storeId:"mueller",name:"Oral-B iO Series 10 Eclipse Gold Special Edition – Oral-B iO Series 10 Eclipse Gold Special Edition",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:349.99,newP:349.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Oral-B Whitening Set – Oral-B Whitening Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Baby Brezza Flaschenzubereiter Formula Pro Advanced – Baby Brezza Flaschenzubereiter Formula Pro Advanced",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:289.9,newP:289.9,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"BABYMOOV Babynahrungszubereiter Nutribaby(+) – BABYMOOV Babynahrungszubereiter Nutribaby(+)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3171241,newP:3171241,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"BABYMOOV Babynahrungszubereiter Nutribaby(+) – BABYMOOV Babynahrungszubereiter Nutribaby(+)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:139.9,newP:139.9,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"BABYMOOV Babynahrungszubereiter Nutribaby(+) Glass – BABYMOOV Babynahrungszubereiter Nutribaby(+) Glass",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3171360,newP:3171360,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Magilano - SKYJO – Das unterhaltsame Kartenspiel für Jung und Alt – Magilano - SKYJO – Das unterhaltsame Kartenspiel für Jung und Alt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"LEGO Editions 43020 Offizieller Pokal der FIFA Fußball-Weltmeisterschaft – LEGO Editions 43020 Offizieller Pokal der FIFA Fußball-Weltmeisterschaft",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:139,newP:139,disc:0,unit:""},
@@ -4967,6 +4968,15 @@
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Eistee 750 ml, Alpenkräuter – Bio-Eistee 750 ml, Alpenkräuter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Limo 500 ml, Orange – Bio-Limo 500 ml, Orange",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.38,newP:1.38,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Hackfleisch vom Rind 800 g – Hackfleisch vom Rind 800 g",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:11.86,newP:11.86,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 3 Midi Plus 7-11kg Monatsbox – Pampers
+    
+
+                                
+        Premium Protection Windeln Gr. 3 Midi Plus 7-11kg Monatsbox",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:55.75,newP:55.75,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
     
 
@@ -6388,3 +6398,82 @@
   {store:"LIDL",storeId:"lidl",name:"Damen Bauchtasche – Damen Bauchtasche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Damen Musselinkleid – Damen Musselinkleid",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Damen Musselin-Bluse – Damen Musselin-Bluse",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Skyr-Drink – Skyr-Drink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Jean&Len
+    
+
+                                
+        Gentle Rose Care Deo Roll-On – Jean&Len
+    
+
+                                
+        Gentle Rose Care Deo Roll-On",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Plüsch Toast – IDEENWELT
+    
+
+                                
+        Plüsch Toast",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Sneaker – Damen Sneaker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Jeansrock – Damen Jeansrock",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Bauchtasche – Damen Bauchtasche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Feinstrick-Pullover – Damen Feinstrick-Pullover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Bast-Handtasche – Bast-Handtasche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Shorts – Herren Shorts",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Piqué Poloshirt – Herren Piqué Poloshirt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Sneaker – Herren Sneaker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweathose – Kleinkinder Sweathose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweatpullover – Kleinkinder Sweatpullover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kleinkinder T-Shirts, 3 Stück, aus reiner Baumwolle – Kleinkinder T-Shirts, 3 Stück, aus reiner Baumwolle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"& Cie Riesling & Weißburgunder Pfalz QbA trocken, Weißwein 2024 – & Cie Riesling & Weißburgunder Pfalz QbA trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Gewürztraminer Pfalz QbA trocken, Weißwein 2024 – Gewürztraminer Pfalz QbA trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.29,newP:5.29,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Gaudenzio Lagrein Trentino DOC trocken, Rotwein 2023 – Gaudenzio Lagrein Trentino DOC trocken, Rotwein 2023",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Primitivo di Manduria DOP trocken, Rotwein 2024 – Primitivo di Manduria DOP trocken, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Non Plus Ultra Black Edition (Rum-Basis) mit Geschenkbox 42% Vol – Non Plus Ultra Black Edition (Rum-Basis) mit Geschenkbox 42% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:89.99,newP:89.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Mr Finton´s Rum 40% Vol – Mr Finton´s Rum 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"FABER-CASTELL JUMBO Farbstift Grip 12er-Etui – FABER-CASTELL JUMBO Farbstift Grip 12er-Etui",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Pelikan Zeichenblock A3 sortiert 20 Blatt 100g/qm – Pelikan Zeichenblock A3 sortiert 20 Blatt 100g/qm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Pritt Klebestift 43g – Pritt Klebestift 43g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"PAPERZONE Collegeblock A4 Lineatur 28 80 Blatt – PAPERZONE Collegeblock A4 Lineatur 28 80 Blatt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"FABER-CASTELL Farbstift Grip Colour 12er-Etui Karton – FABER-CASTELL Farbstift Grip Colour 12er-Etui Karton",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"PAPERZONE Collegeblock A4 Lineatur 27 80 Blatt – PAPERZONE Collegeblock A4 Lineatur 27 80 Blatt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Die Ehefrau – Was hat sie zu verbergen? – Die Ehefrau – Was hat sie zu verbergen?",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17,newP:17,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Zwischen Ende und Anfang – Zwischen Ende und Anfang",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16,newP:16,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Die Suche – Die Suche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13,newP:13,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Secret – Du sollst mich fürchten – Secret – Du sollst mich fürchten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Der verbotene Liebesbrief – Der verbotene Liebesbrief",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13,newP:13,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Dieser Sommer gehört mir – Dieser Sommer gehört mir",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13,newP:13,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Blood – Du sollst bereuen – Blood – Du sollst bereuen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"essie Color Nagellack glass nails – essie Color Nagellack glass nails",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.95,newP:8.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"AVEO Professional Nagellackentferner acetonfrei – AVEO Professional Nagellackentferner acetonfrei",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"NIVEA soft Creme Erfrischende Feuchtigkeitscreme – NIVEA soft Creme Erfrischende Feuchtigkeitscreme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.85,newP:3.85,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"LEGO Technic 42241 Grüner Bugatti Chiron Pur Sport Hypersportwagen – LEGO Technic 42241 Grüner Bugatti Chiron Pur Sport Hypersportwagen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.95,newP:49.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Mortal Kombat II - Steelbook (4K-UHD+Blu-ray) – Mortal Kombat II - Steelbook (4K-UHD+Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.99,newP:34.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Michael – Michael",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.99,newP:13.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Michael – Michael",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Michael  (Steelbook, 4K-UHD+Blu-ray) – Michael  (Steelbook, 4K-UHD+Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.99,newP:34.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Yoshi and the Mysterious Book - Nintendo Switch 2 – Yoshi and the Mysterious Book - Nintendo Switch 2",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Super Mario Party Jamboree - Nintendo Switch – Super Mario Party Jamboree - Nintendo Switch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Nintendo Switch 2 Konsole + Pokémon Pokopia – Nintendo Switch 2 Konsole + Pokémon Pokopia",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:479,newP:479,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Primavera Bio Schlafwohl Kissenspray – Primavera Bio Schlafwohl Kissenspray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.32,newP:10.32,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Primavera Lavendel fein bio – Primavera Lavendel fein bio",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.12,newP:11.12,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"SPEICK Original Seife – SPEICK Original Seife",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.95,newP:1.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Primavera Teebaum bio – Primavera Teebaum bio",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.52,newP:5.52,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Primavera Rosenblütenwasser bio – Primavera Rosenblütenwasser bio",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.12,newP:11.12,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"rotho Korb DIN A5 COUNTRY 6l – rotho Korb DIN A5 COUNTRY 6l",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"WENKO Vakuum Raumspar-Kleidersack L – WENKO Vakuum Raumspar-Kleidersack L",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.79,newP:9.79,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Lana Grossa Sockenwolle Woolycell Duo 4-fach – Lana Grossa Sockenwolle Woolycell Duo 4-fach",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.95,newP:10.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Die Löwenmutter – Die Löwenmutter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13,newP:13,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Ein Wiedersehen im Sommer – Ein Wiedersehen im Sommer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14,newP:14,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Der Buchclub am Strand – Der Buchclub am Strand",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13,newP:13,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Der verliebte Schwarzbrenner und wie er die Welt sah – Der verliebte Schwarzbrenner und wie er die Welt sah",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13,newP:13,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Levis Herren Unterhose Boxer 2er Pack – Levis Herren Unterhose Boxer 2er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"PUMA Herren Boxer Everyday Basic 2er Pack – PUMA Herren Boxer Everyday Basic 2er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"NUR DIE Herren Boxer 3D Flex 2er Pack – NUR DIE Herren Boxer 3D Flex 2er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Happy Socks Herren Boxershorts Black and White 3er Pack – Happy Socks Herren Boxershorts Black and White 3er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29,newP:29,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"PUMA Herren Boxershorts Everyday Basic 3er Pack – PUMA Herren Boxershorts Everyday Basic 3er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15,newP:15,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"SNOCKS Herren Boxershorts aus Bio-Baumwolle 2er Pack – SNOCKS Herren Boxershorts aus Bio-Baumwolle 2er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"CAMP DAVID Herren Unterhose Boxer 2er Pack – CAMP DAVID Herren Unterhose Boxer 2er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
