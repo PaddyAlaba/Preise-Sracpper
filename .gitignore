@@ -1,0 +1,7 @@
+node_modules/
+npm-debug.log*
+mueller-prospekt.pdf
+mueller-pdf-url.txt
+lidl-prospekt.pdf
+schwarz-leaflet-pdf-url.txt
+__pycache__/
