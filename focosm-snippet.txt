@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-07-28T11:08:54.470Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-07-28T12:56:35.066Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -100,6 +100,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Joghurterzeugnis – Joghurterzeugnis",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.79,newP:0.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Cabernet Sauvignon Pays d´Oc IGP – Cabernet Sauvignon Pays d´Oc IGP",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Fruchtjoghurt – High-Protein-Fruchtjoghurt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"High-Protein-Pudding – High-Protein-Pudding",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspültabs Classic – Geschirrspültabs Classic",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.69,newP:2.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspültabs All-in-One – Geschirrspültabs All-in-One",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Geschirrspülmittel – Geschirrspülmittel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.85,newP:0.85,disc:0,unit:""},
@@ -114,6 +115,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Magnesium- / Calcium-Brausetabletten – Magnesium- / Calcium-Brausetabletten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.5,newP:0.5,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Reiniger – Reiniger",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.45,newP:1.45,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Cremissimo – Cremissimo",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Kartoffelchips – Kartoffelchips",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Asiatisches Nudelgericht – Asiatisches Nudelgericht",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Knuspermüsli Klassik – Knuspermüsli Klassik",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Natives Olivenöl Extra – Natives Olivenöl Extra",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.95,newP:6.95,disc:0,unit:""},
@@ -143,6 +145,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Bio-Tofu geräuchert – Bio-Tofu geräuchert",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Feuchtigkeitsfluid Energykick – Feuchtigkeitsfluid Energykick",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.35,newP:2.35,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"WC-Reiniger Zitrone – WC-Reiniger Zitrone",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Eco Spülmittel Aloe Vera-Duft – Eco Spülmittel Aloe Vera-Duft",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Damenbinden Ultradünn Normal – Damenbinden Ultradünn Normal",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Slipeinlagen Normal – Slipeinlagen Normal",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Wattestäbchen – Wattestäbchen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.7,newP:0.7,disc:0,unit:""},
@@ -194,10 +197,14 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Müsliriegel – Milch Classic, 120 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Müsliriegel – Schoko, 150 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Müsliriegel – Schoko Banane, 150 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Würfelzucker – Würfelzucker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.39,newP:1.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Puderzucker – Puderzucker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.49,newP:0.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Raffinade Zucker – Raffinade Zucker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Zahncreme – Zahncreme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.75,newP:1.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Creme und Soft – Creme und Soft",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.85,newP:3.85,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Milchreis – Milchreis",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Fanta / Sprite / Mezzo Mix – Fanta / Sprite / Mezzo Mix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Juicy – Juicy",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Light / Zero / Zero Koffein – Light / Zero / Zero Koffein",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Original Taste – Original Taste",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Nutella – Nutella",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.79,newP:5.79,disc:0,unit:""},
@@ -300,8 +307,10 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Kalinka Kefir / Ayran – Kalinka Kefir / Ayran",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Müllermilch – Müllermilch",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fruit – Fruit",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.29,newP:0.29,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Zahncreme XXL – Zahncreme XXL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Flüssigwaschmittel – Flüssigwaschmittel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.95,newP:10.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"All-in-1-Pods – All-in-1-Pods",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.95,newP:10.95,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Mundspülung – Mundspülung",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.95,newP:6.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Extra Fresh – Extra Fresh",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.95,newP:2.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Die Ofenfrische Vier Käse – Die Ofenfrische Vier Käse",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Duschgel – Duschgel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
@@ -4858,3 +4867,1524 @@
   {store:"Müller",storeId:"mueller",name:"LANCÔME Idôle Eau de Parfum Nachfüllbar – LANCÔME Idôle Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:66.95,newP:66.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"BOSS Bottled Beyond Eau de Parfum Nachfüllbar – BOSS Bottled Beyond Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:79.95,newP:79.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"BIOTHERM Lait Corporel Körpermilch – BIOTHERM Lait Corporel Körpermilch",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:16.35,newP:16.35,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Sekt 0,0 % – Sekt 0,0 %",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Äpfel Krumme Dinger 2 kg – Äpfel Krumme Dinger 2 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Trauben hell, kernlos 500 g – Trauben hell, kernlos 500 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.58,newP:2.58,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Heidelbeeren 500 g – Heidelbeeren 500 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.98,newP:5.98,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Nektarinen 1 kg – Nektarinen 1 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Zuckeraprikosen 350 g – Zuckeraprikosen 350 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.54,newP:4.54,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Zitronen 750 g – Zitronen 750 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.79,newP:1.79,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Kiwi grün, Stück – Kiwi grün, Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.44,newP:0.44,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Zucchini, lose – Zucchini, lose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.11,newP:1.11,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Aubergine, Stück – Aubergine, Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.59,newP:0.59,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Wassermelone kernarm, lose – Wassermelone kernarm, lose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Sonnentomaten, lose – Sonnentomaten, lose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.38,newP:4.38,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Avocado XL Stück – Avocado XL Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Ananas, lose – Ananas, lose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Rinder-Cevapcici 400 g – Rinder-Cevapcici 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.98,newP:11.98,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Schweine-Nackensteaks gewürzt 600 g, Ranger – Schweine-Nackensteaks gewürzt 600 g, Ranger",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.98,newP:7.98,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Rind Hamburger 400 g – Rind Hamburger 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.23,newP:11.23,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Chicken Nuggets mit Dip 1 kg – Chicken Nuggets mit Dip 1 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Hähnchen-Flügel 1,1 kg, Natur – Hähnchen-Flügel 1,1 kg, Natur",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.35,newP:4.35,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Hähnchen-Flügel 1,1 kg, Gewürzt – Hähnchen-Flügel 1,1 kg, Gewürzt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.35,newP:4.35,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Getrocknete Cranberries 200 g – Getrocknete Cranberries 200 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.95,newP:7.95,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Mozzarella, gerieben 250 g – Mozzarella, gerieben 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.56,newP:5.56,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Lasagneblätter 500 g – Lasagneblätter 500 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2,newP:2,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Salzbrezeln 250 g – Löslicher Kaffee Entkoffeiniert, 200 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.69,newP:0.69,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bacon 150 g – Bacon 150 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.27,newP:9.27,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Mayo Spezialitäten 250 ml, Trüffel – Mayo Spezialitäten 250 ml, Trüffel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.76,newP:4.76,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Mayo Spezialitäten 250 ml, Parmesan – Mayo Spezialitäten 250 ml, Parmesan",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.76,newP:4.76,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Mayo Spezialitäten 250 ml, Chipotle – Mayo Spezialitäten 250 ml, Chipotle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.76,newP:4.76,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Automatischer Schlauchaufroller – Automatischer Schlauchaufroller",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Garten-Artikel, 35er-Pack, Pflanzenbinder – Garten-Artikel, 35er-Pack, Pflanzenbinder",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Outdoor-Sandalen, Rosa, 26 – Outdoor-Sandalen, Rosa, 26",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Yoga-Pilates Sortiment, Pilates Ball Set – Yoga-Pilates Sortiment, Pilates Ball Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Trekking-Schuhe, Mauve, 37 – Trekking-Schuhe, Mauve, 37",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Tischtennis-Set, Schwarz – Tischtennis-Set, Schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Outdoor-Spielset, Leitergolf – Outdoor-Spielset, Leitergolf",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Matsch- und Buddel-Kleidung, Rosa, 86/92 – Matsch- und Buddel-Kleidung, Rosa, 86/92",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Kinder Campingstuhl, Koala – Kinder Campingstuhl, Koala",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Gehhilfe Sortiment, Greifstock – Gehhilfe Sortiment, Greifstock",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Kinder Windjacke, Schwarz, 122/128 – Kinder Windjacke, Schwarz, 122/128",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Stirnleuchte, Schwarz – Stirnleuchte, Schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Trekkingsortiment, Sitzkissen Grau – Trekkingsortiment, Sitzkissen Grau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Außentischleuchte Sortiment, Pilz, Schwarz – Außentischleuchte Sortiment, Pilz, Schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Wander/Trekkingstock, EVA, Orange – Wander/Trekkingstock, EVA, Orange",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.49,newP:6.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Küchenrolle XXL, 3-lagig – Küchenrolle XXL, 3-lagig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.69,newP:6.69,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Küchenmesser-Set 5 tlg. – Küchenmesser-Set 5 tlg.",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Besteck-Garnitur 60-teilig – Besteck-Garnitur 60-teilig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Wasserfilter 3er-Set – Wasserfilter 3er-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"10-in-1- Profi für Eiscreme und Getränke – 10-in-1- Profi für Eiscreme und Getränke",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.99,newP:99.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Einweggeschirr Party-Sortiment, Teller rund, Weiß, 50er-Pack – Einweggeschirr Party-Sortiment, Teller rund, Weiß, 50er-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Küchenbürsten, Spülbürste 3er-Set, Schwarz – Küchenbürsten, Spülbürste 3er-Set, Schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Multifunktionshacker, Blau – Multifunktionshacker, Blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"HOME CREATION, Bad- und Küchenarmaturen, Waschbecken – HOME CREATION, Bad- und Küchenarmaturen, Waschbecken",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bedruckte Geschirrtücher 3er-Pack, Fischer – Bedruckte Geschirrtücher 3er-Pack, Fischer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Edelstahl-Trinkflasche, Grau – Edelstahl-Trinkflasche, Grau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Display, Spülbürsten – Display, Spülbürsten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Elektrische Küchenhelfer, Stabmixer, Beige – Elektrische Küchenhelfer, Stabmixer, Beige",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Glas- Frischhaltedosen, 3er-Set, Rechteckig, Blau – Glas- Frischhaltedosen, 3er-Set, Rechteckig, Blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Isolierbecher 1.150 ml, Rosa/Weiß Streifen – Isolierbecher 1.150 ml, Rosa/Weiß Streifen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bunte Keramic-Pfannen/Töpf, Beige Pfanne – Bunte Keramic-Pfannen/Töpf, Beige Pfanne",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Salat-Zubehör, Gemüsehobel, Warmes Grau – Salat-Zubehör, Gemüsehobel, Warmes Grau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Geschirr-Abtropfgestell, Schwarz – Geschirr-Abtropfgestell, Schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Wasserkocher oder Doppelschlitz-Toaster, Wasserkocher, Beige – Wasserkocher oder Doppelschlitz-Toaster, Wasserkocher, Beige",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Antibakterielle Schneidebretter 3er-Set, Blau – Antibakterielle Schneidebretter 3er-Set, Blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Tischdecke, Orange – Tischdecke, Orange",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Küchen Aufbewahrung, Allzweckbehälter – Küchen Aufbewahrung, Allzweckbehälter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Icon Gläser, Biene – Icon Gläser, Biene",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bratpfanne 20 cm, Magenta – Bratpfanne 20 cm, Magenta",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Eisbox-Sortiment, Eisbox, Blau – Eisbox-Sortiment, Eisbox, Blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Mülleimer 30 l, Blau – Mülleimer 30 l, Blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Waffel Piquet Geschirrt 3er Pack, Blau – Waffel Piquet Geschirrt 3er Pack, Blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Heißluftfritteuse, Schwarz – Heißluftfritteuse, Schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39.99,newP:39.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Frischhaltedosen 5er-Set, Eckig, Beige – Frischhaltedosen 5er-Set, Eckig, Beige",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Küchen-Organizer, Deckel – Küchen-Organizer, Deckel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Öko Geschirrspülmittel 500 ml, Aloe Vera – Öko Geschirrspülmittel 500 ml, Aloe Vera",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.9,newP:1.9,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Scheuerschwamm 6er-Pack, Topf-Reiniger – Scheuerschwamm 6er-Pack, Topf-Reiniger",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.65,newP:0.65,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Teppich Flecken-Bürste 650 ml – Teppich Flecken-Bürste 650 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.31,newP:5.31,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Polster Flecken-Bürste 400 ml – Polster Flecken-Bürste 400 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.63,newP:8.63,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Waschmaschinen Frische-Reiniger 60 g – Waschmaschinen Frische-Reiniger 60 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.17,newP:49.17,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Spülmaschinen-Reiniger-Caps 60 g – Spülmaschinen-Reiniger-Caps 60 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.17,newP:49.17,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Spezialsalz 2 kg – Spezialsalz 2 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.38,newP:0.38,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Essigreiniger 1 l – Essigreiniger 1 l",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.75,newP:0.75,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Waschmaschinenpflege, 2 x 250 ml – Waschmaschinenpflege, 2 x 250 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.89,newP:2.89,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Waschmaschinen Komplett-Pflege Floral 250 ml – Waschmaschinen Komplett-Pflege Floral 250 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.6,newP:10.6,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Deluxe Feuchtes Toilettenpapier 2 x 50 Tücher, Jasmin-Grüner Tee – Deluxe Feuchtes Toilettenpapier 2 x 50 Tücher, Jasmin-Grüner Tee",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Kraft Aktiv 4 x 50 g, Duftspüler Lemon – Kraft Aktiv 4 x 50 g, Duftspüler Lemon",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.2,newP:1.2,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Toastbrötchen 335 g, Dinkel – Toastbrötchen 335 g, Dinkel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.96,newP:2.96,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Laugenstangen 0,8 kg – Laugenstangen 0,8 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.43,newP:2.43,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Gelierzucker 2:1 XXL 1 kg – Gelierzucker 2:1 XXL 1 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Wienerle 250 g, Wiener – Bio-Wienerle 250 g, Wiener",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Wienerle 250 g, Geflügel – Stück, 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Obstsortiment 300 g, Beerenmischung – Bio-Obstsortiment 300 g, Beerenmischung",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10,newP:10,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Obstsortiment 300 g, Erdbeeren – Bio-Obstsortiment 300 g, Erdbeeren",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10,newP:10,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Obstsortiment 300 g, Himbeeren – Bio-Obstsortiment 300 g, Himbeeren",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10,newP:10,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Obstsortiment 300 g, Heidelbeeren – Bio-Obstsortiment 300 g, Heidelbeeren",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10,newP:10,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Obstsortiment 300 g, Mango – Bio-Obstsortiment 300 g, Mango",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10,newP:10,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Ingwer Shot 150 ml, Ingwer – Bio-Ingwer Shot 150 ml, Ingwer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.6,newP:8.6,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Ingwer Shot 150 ml, Kurkuma – Bio-Ingwer Shot 150 ml, Kurkuma",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.6,newP:8.6,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Eistee 750 ml, Alpenkräuter – Bio-Eistee 750 ml, Alpenkräuter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Limo 500 ml, Orange – Bio-Limo 500 ml, Orange",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.38,newP:1.38,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Hackfleisch vom Rind 800 g – Hackfleisch vom Rind 800 g",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:11.86,newP:11.86,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Bento-Box Otter – IDEENWELT
+    
+
+                                
+        Bento-Box Otter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Bento-Box Giraffe – IDEENWELT
+    
+
+                                
+        Bento-Box Giraffe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Bento-Box Otter – IDEENWELT
+    
+
+                                
+        Bento-Box Otter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Obst- und Gemüseausstecher 7er Set – IDEENWELT
+    
+
+                                
+        Obst- und Gemüseausstecher 7er Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Sanduhren 2min, 5min, 10m, 3er- Set – IDEENWELT
+    
+
+                                
+        Sanduhren 2min, 5min, 10m, 3er- Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Snackbox eckig – IDEENWELT
+    
+
+                                
+        Snackbox eckig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Snackbox rund – IDEENWELT
+    
+
+                                
+        Snackbox rund",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Bento-Box Giraffe – IDEENWELT
+    
+
+                                
+        Bento-Box Giraffe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Melitta
+    
+
+                                
+        Kaffee Auslese Klassisch gemahlen – Melitta
+    
+
+                                
+        Kaffee Auslese Klassisch gemahlen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Nescafé Dolce Gusto
+    
+
+                                
+        Café au Lait Kaffeekapseln – Nescafé Dolce Gusto
+    
+
+                                
+        Café au Lait Kaffeekapseln",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris Revitalift
+    
+
+                                
+        Laser Tagescreme, Anti-Aging mit Pro-Retinol und Hyaluronsäure, 50 ml online kaufen – L’Oréal Paris Revitalift
+    
+
+                                
+        Laser Tagescreme, Anti-Aging mit Pro-Retinol und Hyaluronsäure, 50 ml online kaufen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.99,newP:13.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris Revitalift
+    
+
+                                
+        Anti-Age Nachtcreme Laser X3 Dreifach-Power – L’Oréal Paris Revitalift
+    
+
+                                
+        Anti-Age Nachtcreme Laser X3 Dreifach-Power",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.99,newP:13.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Schauma
+    
+
+                                
+        Shampoo 7 Kräuter – Schauma
+    
+
+                                
+        Shampoo 7 Kräuter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Schauma
+    
+
+                                
+        Spülung Repair & Pflege – Schauma
+    
+
+                                
+        Spülung Repair & Pflege",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"LA RIVE
+    
+
+                                
+        La Rive Colossus, EdT 90ml – LA RIVE
+    
+
+                                
+        La Rive Colossus, EdT 90ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.55,newP:5.55,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"LA RIVE
+    
+
+                                
+        Sweet Velvet, EdP 90 ml – LA RIVE
+    
+
+                                
+        Sweet Velvet, EdP 90 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.55,newP:5.55,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Zewa
+    
+
+                                
+        Haushaltstücher Wisch & Weg Reinweiß – Zewa
+    
+
+                                
+        Haushaltstücher Wisch & Weg Reinweiß",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Garnier Wahre Schätze
+    
+
+                                
+        Reparierendes Shampoo Honig Schätze – Garnier Wahre Schätze
+    
+
+                                
+        Reparierendes Shampoo Honig Schätze",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Garnier Wahre Schätze
+    
+
+                                
+        Spülung Honig Schätze Strapaziertes & Brüchiges Haar – Garnier Wahre Schätze
+    
+
+                                
+        Spülung Honig Schätze Strapaziertes & Brüchiges Haar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        Feuchttücher 99% Wasser – Pampers
+    
+
+                                
+        Feuchttücher 99% Wasser",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Finish
+    
+
+                                
+        Ultimate Citrus Caps Maxipack – Finish
+    
+
+                                
+        Ultimate Citrus Caps Maxipack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Perwoll
+    
+
+                                
+        Renew Colorwaschmittel Flüssig Blütenrausch 27 WL – Perwoll
+    
+
+                                
+        Renew Colorwaschmittel Flüssig Blütenrausch 27 WL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Perwoll
+    
+
+                                
+        Renew Colorwaschmittel Flüssig 27 WL – Perwoll
+    
+
+                                
+        Renew Colorwaschmittel Flüssig 27 WL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Perwoll
+    
+
+                                
+        Renew Feinwaschmittel Wolle Flüssig 27 WL – Perwoll
+    
+
+                                
+        Renew Feinwaschmittel Wolle Flüssig 27 WL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Perwoll
+    
+
+                                
+        Renew Black Waschmittel Flüssig 27 WL – Perwoll
+    
+
+                                
+        Renew Black Waschmittel Flüssig 27 WL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Sheba
+    
+
+                                
+        Selection in Sauce Geflügel Variation Multipack – Sheba
+    
+
+                                
+        Selection in Sauce Geflügel Variation Multipack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.49,newP:5.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Tier – Tier",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.62,newP:1.62,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Tier – Tier",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.62,newP:1.62,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Perfect Fit
+    
+
+                                
+        Katze Trockenfutter Sensitive 1+ mit Truthahn – Perfect Fit
+    
+
+                                
+        Katze Trockenfutter Sensitive 1+ mit Truthahn",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.49,newP:5.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"NIVEA
+    
+
+                                
+        Fresh Natural Deodorant Spray – NIVEA
+    
+
+                                
+        Fresh Natural Deodorant Spray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.65,newP:2.65,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"beurer
+    
+
+                                
+        Insektenstichheiler BR 08 – beurer
+    
+
+                                
+        Insektenstichheiler BR 08",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ASS
+    
+
+                                
+        Abenteuer Schule - ABC – ASS
+    
+
+                                
+        Abenteuer Schule - ABC",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ASS
+    
+
+                                
+        Abenteuer Schule Naturbingo – ASS
+    
+
+                                
+        Abenteuer Schule Naturbingo",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ASS
+    
+
+                                
+        Abenteuer Schule Buchstaben Schreiben – ASS
+    
+
+                                
+        Abenteuer Schule Buchstaben Schreiben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ASS
+    
+
+                                
+        Abenteuer Schule - ABC – ASS
+    
+
+                                
+        Abenteuer Schule - ABC",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Play-Doh
+    
+
+                                
+        Knete Farbenpack Classic – Play-Doh
+    
+
+                                
+        Knete Farbenpack Classic",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Tischtennis-Set – IDEENWELT
+    
+
+                                
+        Tischtennis-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Zuru
+    
+
+                                
+        Snackles Disney – Zuru
+    
+
+                                
+        Snackles Disney",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"FILA
+    
+
+                                
+        Fila Sneakersocken 3er-Set weiß Gr. 35/38 – FILA
+    
+
+                                
+        Fila Sneakersocken 3er-Set weiß Gr. 35/38",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Light Frische Baumwollblüte – Lenor
+    
+
+                                
+        Wäscheparfüm Light Frische Baumwollblüte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Unstoppables Fresh – Lenor
+    
+
+                                
+        Wäscheparfüm Unstoppables Fresh",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Guess
+    
+
+                                
+        Seductive Desire for Women, Fragrance Mist 250ml – Guess
+    
+
+                                
+        Seductive Desire for Women, Fragrance Mist 250ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Dragon Fruit Extra Short Square – Doonails
+    
+
+                                
+        Press Ons Dragon Fruit Extra Short Square",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Square Peach Please – Doonails
+    
+
+                                
+        Soft Gel Press Ons Short Square Peach Please",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Antikal
+    
+
+                                
+        Entkalker Antibakteriell Spray – Antikal
+    
+
+                                
+        Entkalker Antibakteriell Spray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Sensodyne
+    
+
+                                
+        MultiCare Sanftweiß Zahncreme Doppelpack – Sensodyne
+    
+
+                                
+        MultiCare Sanftweiß Zahncreme Doppelpack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.4,newP:6.4,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"CeraVe
+    
+
+                                
+        Feuchtigkeitsspendende Reinigungslotion – CeraVe
+    
+
+                                
+        Feuchtigkeitsspendende Reinigungslotion",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.99,newP:13.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"tetesept
+    
+
+                                
+        Stielwarzen Entferner Set – tetesept
+    
+
+                                
+        Stielwarzen Entferner Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Etikettendrucker – IDEENWELT
+    
+
+                                
+        Etikettendrucker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Jean&Len
+    
+
+                                
+        Fruchtiges Duschgel Pfirsich & Maracuja – Jean&Len
+    
+
+                                
+        Fruchtiges Duschgel Pfirsich & Maracuja",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Montessori Fingerzählspiel – IDEENWELT
+    
+
+                                
+        Montessori Fingerzählspiel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Galaxieprojektor – IDEENWELT
+    
+
+                                
+        Galaxieprojektor",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kindertrinkflasche Otter – IDEENWELT
+    
+
+                                
+        Kindertrinkflasche Otter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kindertrinkflasche Giraffe – IDEENWELT
+    
+
+                                
+        Kindertrinkflasche Giraffe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kindertrinkflasche Otter – IDEENWELT
+    
+
+                                
+        Kindertrinkflasche Otter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"LA RIVE
+    
+
+                                
+        Soleil Rouge, EdP 90 ml – LA RIVE
+    
+
+                                
+        Soleil Rouge, EdP 90 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.55,newP:5.55,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"domol
+    
+
+                                
+        Quick & Cool Feinwaschmittel Fresh Boost 20 WL – domol
+    
+
+                                
+        Quick & Cool Feinwaschmittel Fresh Boost 20 WL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Isana Trockenshampoo Orange Harmony 200ml – ISANA
+    
+
+                                
+        Isana Trockenshampoo Orange Harmony 200ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Spurrillen-Übungsblock Buchstaben – IDEENWELT
+    
+
+                                
+        Spurrillen-Übungsblock Buchstaben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Spurrillen-Übungsblock Zahlen – IDEENWELT
+    
+
+                                
+        Spurrillen-Übungsblock Zahlen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Spurrillen-Übungsblock Buchstaben – IDEENWELT
+    
+
+                                
+        Spurrillen-Übungsblock Buchstaben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Spurrillenbuch Erste Wörter – IDEENWELT
+    
+
+                                
+        Spurrillenbuch Erste Wörter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Magnetbauset – IDEENWELT
+    
+
+                                
+        Magnetbauset",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Magnetbauset – IDEENWELT
+    
+
+                                
+        Magnetbauset",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Magnetbauset Auto – IDEENWELT
+    
+
+                                
+        Magnetbauset Auto",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Holz-Logikspiel – IDEENWELT
+    
+
+                                
+        Holz-Logikspiel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernwecker weiß – IDEENWELT
+    
+
+                                
+        Lernwecker weiß",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernwecker mint – IDEENWELT
+    
+
+                                
+        Lernwecker mint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Babydream
+    
+
+                                
+        Nagelschere – Babydream
+    
+
+                                
+        Nagelschere",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Wilkinson Sword
+    
+
+                                
+        Intuition Quattro Rasierklingen – Wilkinson Sword
+    
+
+                                
+        Intuition Quattro Rasierklingen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Sensodyne
+    
+
+                                
+        Sensitiv Fluorid Zahncreme – Sensodyne
+    
+
+                                
+        Sensitiv Fluorid Zahncreme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.2,newP:3.2,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kindertrinkflasche Giraffe – IDEENWELT
+    
+
+                                
+        Kindertrinkflasche Giraffe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Kugelschreiber Multi Color 3er Set – IDEENWELT
+    
+
+                                
+        Kugelschreiber Multi Color 3er Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Klappboxen A6 in Blau, Gelb + Rose – IDEENWELT
+    
+
+                                
+        Klappboxen A6 in Blau, Gelb + Rose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Klappboxen A5 in Gelb + Rosa – IDEENWELT
+    
+
+                                
+        Klappboxen A5 in Gelb + Rosa",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Klappboxen A5 in Gelb + Orange – IDEENWELT
+    
+
+                                
+        Klappboxen A5 in Gelb + Orange",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Stickerblock Capybara – IDEENWELT
+    
+
+                                
+        Stickerblock Capybara",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Trockenshampoo Wild Leo – ISANA
+    
+
+                                
+        Trockenshampoo Wild Leo",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Baumwollkorb creme – IDEENWELT
+    
+
+                                
+        Baumwollkorb creme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Baumwollkorb grün – IDEENWELT
+    
+
+                                
+        Baumwollkorb grün",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Jean&Len
+    
+
+                                
+        Deospray vanilla comfort – Jean&Len
+    
+
+                                
+        Deospray vanilla comfort",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Spurrillenbuch Erste Wörter – IDEENWELT
+    
+
+                                
+        Spurrillenbuch Erste Wörter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Magnetbauset Auto – IDEENWELT
+    
+
+                                
+        Magnetbauset Auto",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"prokudent
+    
+
+                                
+        Interdental Bürstchen ISO 1 – prokudent
+    
+
+                                
+        Interdental Bürstchen ISO 1",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.65,newP:1.65,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Sensodyne
+    
+
+                                
+        Extra Frisch Zahncreme – Sensodyne
+    
+
+                                
+        Extra Frisch Zahncreme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.2,newP:3.2,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Orchidee Vanille XL-Pack – Lenor
+    
+
+                                
+        Wäscheparfüm Orchidee Vanille XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Light Frische Baumwollblüte XL-Pack – Lenor
+    
+
+                                
+        Wäscheparfüm Light Frische Baumwollblüte XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Aprilfrisch XL-Pack – Lenor
+    
+
+                                
+        Wäscheparfüm Aprilfrisch XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Unstoppables Fresh XL-Pack – Lenor
+    
+
+                                
+        Wäscheparfüm Unstoppables Fresh XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"nerds
+    
+
+                                
+        Colloidal Oatmeal Gentle Soothing Cleanser – nerds
+    
+
+                                
+        Colloidal Oatmeal Gentle Soothing Cleanser",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Schreibtischorganizer – IDEENWELT
+    
+
+                                
+        Schreibtischorganizer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Getönte Lippenpflege rosy – ISANA
+    
+
+                                
+        Getönte Lippenpflege rosy",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Mal- und Stickerbuch Einhorn – IDEENWELT
+    
+
+                                
+        Mal- und Stickerbuch Einhorn",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Mal- und Stickerbuch Dino – IDEENWELT
+    
+
+                                
+        Mal- und Stickerbuch Dino",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Mal- und Stickerbuch Einhorn – IDEENWELT
+    
+
+                                
+        Mal- und Stickerbuch Einhorn",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Radierbare Tintenroller 2er Set – IDEENWELT
+    
+
+                                
+        Radierbare Tintenroller 2er Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Kindergarten – IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Kindergarten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Kniffelig – IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Kniffelig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Kindergarten – IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Kindergarten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Vorschule – IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Vorschule",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"sunozon
+    
+
+                                
+        CC Getöntes Sonnenfluid LSF 50 – sunozon
+    
+
+                                
+        CC Getöntes Sonnenfluid LSF 50",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"sunozon
+    
+
+                                
+        BB Getöntes Sonnenfluid LSF 50 – sunozon
+    
+
+                                
+        BB Getöntes Sonnenfluid LSF 50",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Wrigley`s
+    
+
+                                
+        Strong Mint, zuckerfrei & erfrischend – Wrigley`s
+    
+
+                                
+        Strong Mint, zuckerfrei & erfrischend",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"head & shoulders
+    
+
+                                
+        Anti-Schuppen Shampoo Menthol Anti-Juckreiz – head & shoulders
+    
+
+                                
+        Anti-Schuppen Shampoo Menthol Anti-Juckreiz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"bruno banani
+    
+
+                                
+        3 in 1 Shower Gel Arctic Vanilla – bruno banani
+    
+
+                                
+        3 in 1 Shower Gel Arctic Vanilla",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.4,newP:2.4,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Vorschule – IDEENWELT
+    
+
+                                
+        Lernbox mit Stift Vorschule",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"CD
+    
+
+                                
+        Deo Zerstäuber Aqua Essence – CD
+    
+
+                                
+        Deo Zerstäuber Aqua Essence",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.09,newP:3.09,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Schlüsselanhänger mit Karabiner schwarz – IDEENWELT
+    
+
+                                
+        Schlüsselanhänger mit Karabiner schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Schlüsselanhänger mit Karabiner schwarz – IDEENWELT
+    
+
+                                
+        Schlüsselanhänger mit Karabiner schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Schlüsselanhänger mit Karabiner blau – IDEENWELT
+    
+
+                                
+        Schlüsselanhänger mit Karabiner blau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Schlüsselanhänger mit Karabiner rot – IDEENWELT
+    
+
+                                
+        Schlüsselanhänger mit Karabiner rot",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Dove
+    
+
+                                
+        Advanced Care Duschcreme Wohltuende Pflege Pfirsich & Reismilch – Dove
+    
+
+                                
+        Advanced Care Duschcreme Wohltuende Pflege Pfirsich & Reismilch",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Elektrisches Memoboard mint – IDEENWELT
+    
+
+                                
+        Elektrisches Memoboard mint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Elektrisches Memoboard orange – IDEENWELT
+    
+
+                                
+        Elektrisches Memoboard orange",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        RGB-Neonschlauch – IDEENWELT
+    
+
+                                
+        RGB-Neonschlauch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pampers
+    
+
+                                
+        Feuchttücher Fresh Clean 480 Stück – Pampers
+    
+
+                                
+        Feuchttücher Fresh Clean 480 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"nerds
+    
+
+                                
+        15% Vitamin C + 2% Glutathione Fresh Active Serum – nerds
+    
+
+                                
+        15% Vitamin C + 2% Glutathione Fresh Active Serum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Deko-Girlande Schulkind – IDEENWELT
+    
+
+                                
+        Deko-Girlande Schulkind",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Deko-Girlande Blumen in Pastellfarben – IDEENWELT
+    
+
+                                
+        Deko-Girlande Blumen in Pastellfarben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Deko-Girlande Schulkind – IDEENWELT
+    
+
+                                
+        Deko-Girlande Schulkind",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Deko-Girlande Blumen in leuchtenden Farben – IDEENWELT
+    
+
+                                
+        Deko-Girlande Blumen in leuchtenden Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"SOS
+    
+
+                                
+        Sterile Silikon Wundschutz-Auflage Professional – SOS
+    
+
+                                
+        Sterile Silikon Wundschutz-Auflage Professional",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.2,newP:3.2,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"nerds
+    
+
+                                
+        Multi-Peptide Smart-Aging Moisturizer – nerds
+    
+
+                                
+        Multi-Peptide Smart-Aging Moisturizer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Miniju
+    
+
+                                
+        2-in-1 Pizza / Torte – Miniju
+    
+
+                                
+        2-in-1 Pizza / Torte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Jean&Len
+    
+
+                                
+        Deospray 5in1 protect – Jean&Len
+    
+
+                                
+        Deospray 5in1 protect",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Jean&Len
+    
+
+                                
+        Sensitiv Deo Roll-On pure cotton power – Jean&Len
+    
+
+                                
+        Sensitiv Deo Roll-On pure cotton power",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Play-Doh
+    
+
+                                
+        Knete Farbenpack Schimmerglanzknete – Play-Doh
+    
+
+                                
+        Knete Farbenpack Schimmerglanzknete",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"SOS
+    
+
+                                
+        SOS Steriler WundverbSen XL PRO 5ST – SOS
+    
+
+                                
+        SOS Steriler WundverbSen XL PRO 5ST",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.4,newP:2.4,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wackelfigur Giraffe – IDEENWELT
+    
+
+                                
+        Wackelfigur Giraffe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wackelfigur Giraffe – IDEENWELT
+    
+
+                                
+        Wackelfigur Giraffe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wackelfigur Kaktus – IDEENWELT
+    
+
+                                
+        Wackelfigur Kaktus",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Plüsch Geodreieck – IDEENWELT
+    
+
+                                
+        Plüsch Geodreieck",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Plüsch Banane – IDEENWELT
+    
+
+                                
+        Plüsch Banane",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Plüsch Geodreieck – IDEENWELT
+    
+
+                                
+        Plüsch Geodreieck",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Plüsch Toast – IDEENWELT
+    
+
+                                
+        Plüsch Toast",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Wackelfigur Kaktus – IDEENWELT
+    
+
+                                
+        Wackelfigur Kaktus",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Stempelset 18 tlg. – IDEENWELT
+    
+
+                                
+        Stempelset 18 tlg.",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Mal- und Stickerbuch Dino – IDEENWELT
+    
+
+                                
+        Mal- und Stickerbuch Dino",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernspiel Uhr – IDEENWELT
+    
+
+                                
+        Lernspiel Uhr",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernspiel Uhr – IDEENWELT
+    
+
+                                
+        Lernspiel Uhr",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernspiel Englisch – IDEENWELT
+    
+
+                                
+        Lernspiel Englisch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernspiel Rechnen – IDEENWELT
+    
+
+                                
+        Lernspiel Rechnen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"nerds
+    
+
+                                
+        12 Niacinamide% + 1% Zinc PCA Serum – nerds
+    
+
+                                
+        12 Niacinamide% + 1% Zinc PCA Serum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"bruno banani
+    
+
+                                
+        Deodorant Spray Arctic Vanilla – bruno banani
+    
+
+                                
+        Deodorant Spray Arctic Vanilla",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.44,newP:3.44,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"sunozon
+    
+
+                                
+        Transparenter Sun Stick LSF 50 – sunozon
+    
+
+                                
+        Transparenter Sun Stick LSF 50",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"sebamed
+    
+
+                                
+        Frische Dusche – sebamed
+    
+
+                                
+        Frische Dusche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Lernspiel Rechnen – IDEENWELT
+    
+
+                                
+        Lernspiel Rechnen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        Lip Balm Power Peptide Pink Kiss – ISANA
+    
+
+                                
+        Lip Balm Power Peptide Pink Kiss",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Modellauto VW Hippie – IDEENWELT
+    
+
+                                
+        Modellauto VW Hippie",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Modellauto VW Buzz – IDEENWELT
+    
+
+                                
+        Modellauto VW Buzz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Modellauto VW Feuerwehr – IDEENWELT
+    
+
+                                
+        Modellauto VW Feuerwehr",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Modellauto VW Polizei – IDEENWELT
+    
+
+                                
+        Modellauto VW Polizei",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"sunozon
+    
+
+                                
+        Classic Spray LSF 30 – sunozon
+    
+
+                                
+        Classic Spray LSF 30",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Sonnenpflege – Sonnenpflege",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:314.14,newP:314.14,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pflege & Duft – Pflege & Duft",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.51,newP:15.51,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Dusch-Teleskopbürste – IDEENWELT
+    
+
+                                
+        Dusch-Teleskopbürste",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA MEN
+    
+
+                                
+        Q10 Anti-Faltencreme LSF 15 – ISANA MEN
+    
+
+                                
+        Q10 Anti-Faltencreme LSF 15",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Syoss
+    
+
+                                
+        Oleo Intense Öl-Coloration 4_50 Kühles Naturbraun – Syoss
+    
+
+                                
+        Oleo Intense Öl-Coloration 4_50 Kühles Naturbraun",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Klappsessel »Houston« hellgrau-meliert, 2 Stück – Alu-Klappsessel »Houston« hellgrau-meliert, 2 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:79.99,newP:79.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Klappsessel »Toronto«, 2 Stück – Alu-Klappsessel »Toronto«, 2 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:119,newP:119,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Relaxsessel »Miami«, im Rope-Design, anthrazit – Relaxsessel »Miami«, im Rope-Design, anthrazit",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Relax-Sonnenliege »Sevilla« – Relax-Sonnenliege »Sevilla«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.99,newP:99.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Metal-Frame-Pool, Ø 300 x H 76 cm, inkl. Filterpumpe – Metal-Frame-Pool, Ø 300 x H 76 cm, inkl. Filterpumpe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.99,newP:99.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Holzkohle Fassgrill »Kansas«, mit Gestell, B 60 x H 95 x T 79 cm – Holzkohle Fassgrill »Kansas«, mit Gestell, B 60 x H 95 x T 79 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Tischgrill »EDS SETG 2000 B1« – Tischgrill »EDS SETG 2000 B1«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:64.99,newP:64.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Wasserpistole »Thunder / Tornado / Battle« – Wasserpistole »Thunder / Tornado / Battle«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Schwarzwald Distilled Dry Gin 43% Vol – Schwarzwald Distilled Dry Gin 43% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Flor de Sevilla Distilled Gin 41,3% Vol – Flor de Sevilla Distilled Gin 41,3% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Rangpur Lime Distilled Gin 41,3% Vol – Rangpur Lime Distilled Gin 41,3% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Mini-Kontaktgrill – Mini-Kontaktgrill",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Sandwichmaker – Sandwichmaker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Doppellangschlitz-Toaster – Doppellangschlitz-Toaster",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Teller-\ Schüssel-Set, 4-teilig – Teller-\ Schüssel-Set, 4-teilig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Stechbeitel- / Holzschnitz-Set – Stechbeitel- / Holzschnitz-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:18.99,newP:18.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Stichsäge »PSTD 350 B1« – Stichsäge »PSTD 350 B1«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Ordnungs- und Aufbewahrungs-Set, 30-teilig – Ordnungs- und Aufbewahrungs-Set, 30-teilig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Interlock-Organizer, 3er-Set – Interlock-Organizer, 3er-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Neodym-Magnete / Magnethalter mit Clip / Magnethaken / Ösenmagnete / Senkkopf-Topfmagnet-Set – Neodym-Magnete / Magnethalter mit Clip / Magnethaken / Ösenmagnete / Senkkopf-Topfmagnet-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Schlafsack – Schlafsack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Campingzelt, 2 Personen – Campingzelt, 2 Personen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Selbstaufblasende Campingmatte / Luftzellen-Campingmatte mit Kopfkissen – Selbstaufblasende Campingmatte / Luftzellen-Campingmatte mit Kopfkissen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"LED-Solarleuchten, 4 Stück – LED-Solarleuchten, 4 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Sitzkissen »Houston« – Sitzkissen »Houston«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Gartenbank »Sevilla« – Gartenbank »Sevilla«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:149,newP:149,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Klapphocker »Toronto« – Klapphocker »Toronto«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Sneaker – Damen Sneaker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Bauchtasche – Damen Bauchtasche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Musselinkleid – Damen Musselinkleid",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Musselin-Bluse – Damen Musselin-Bluse",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
