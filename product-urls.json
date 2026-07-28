@@ -3169,6 +3169,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-toilettenhocker/p/4068134178954"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-obst--und-gemueseausstecher-7er-set/p/4068134183002"
   },
   {
@@ -3214,10 +3218,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-bento-box-giraffe/p/4068134182937"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-isana-rasiere-perfect-smooth-hot-pink/p/4068134195036"
   },
   {
     "store": "rossmann",
@@ -3313,15 +3313,15 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ass-abenteuer-schule-zahlen/p/4042677454614"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ass-abenteuer-schule-naturbingo/p/4042677454621"
   },
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ass-abenteuer-schule-buchstaben-schreiben/p/4042677455741"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ass-abenteuer-schule---abc/p/4042677454171"
   },
   {
     "store": "rossmann",
@@ -3494,6 +3494,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-cerave-feuchtigkeitsspendende-reinigungslotion/p/3337875597333"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-isana-rasiere-perfect-smooth-hot-pink/p/4068134195036"
   },
   {
     "store": "rossmann",
@@ -4024,10 +4028,6 @@
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-pluesch-toast/p/4068134182487"
   },
   {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-men-energy-augen-pads/p/4068134168207"
-  },
-  {
     "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-alu-klappsessel-houston-hellgrau-meliert-2-stueck/p100400712"
   },
@@ -4105,7 +4105,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/romanetti-aperitivo-rosato-15-vol/p100291472?shopLookId=900000281"
+    "url": "https://www.lidl.de/p/romanetti-aperitivo-rosato-15-vol/p100291472"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/ca-del-lago-rosa-delle-dame-trevenezie-igt-trocken-rosewein-2024/p100336258"
   },
   {
     "store": "lidl",
@@ -4625,6 +4629,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/gillette-venus-klingen-comfortglide-spa-breeze-system-big-pack-IPN3083618/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/rexona-maximum-protection-deo-stick-briqht-bouquet-IPN2983996/"
   },
   {
@@ -4642,10 +4650,6 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/gillette-venus-klingen-deluxe-smooth-sensitive-6918456474/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/nivea-soft-creme-erfrischende-feuchtigkeitscreme-7939/"
   },
   {
     "store": "mueller",
