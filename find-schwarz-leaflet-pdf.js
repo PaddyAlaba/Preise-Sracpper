@@ -1,28 +1,26 @@
 /**
- * find-schwarz-leaflet-pdf.js
+ * find-mueller-pdf-url.js
  * ─────────────────────────────────────────────────────────────────────
- * LIDL (und vermutlich auch Kaufland, da beide zum Schwarz-Konzern
- * gehören) zeigen ihren Prospekt über einen reinen JavaScript-/Bild-
- * Blätterkatalog an – ein normaler Seitenabruf liefert dafür keinen
- * brauchbaren Inhalt (siehe README, Abschnitt "LIDL-Prospekt").
+ * Findet die URL des AKTUELLEN Wochen-Prospekt-PDFs ("App Highlights der
+ * Woche") auf mueller.de/prospekte/. Läuft VOR parse-mueller-flyer.py in
+ * der GitHub-Actions-Pipeline.
  *
- * DER ENTSCHEIDENDE FUND (danke an den Nutzer für den Hinweis!): Dieser
- * Blätterkatalog lädt INTERN trotzdem eine echte PDF-Datei nach – über
- * eine Netzwerk-Anfrage an "endpoints.leaflets.schwarz", deren Antwort
- * ein Feld "pdfUrl" enthält. Das lässt sich über Playwrights
- * Netzwerk-Abhör-Funktion abfangen, OHNE die genaue API-Struktur im
- * Voraus zu kennen (kein Rätselraten wie sonst bei neuen Selektoren nötig
- * – das ist eine der zuverlässigsten Fundstellen bisher).
+ * Hintergrund: mueller.de/prospekte/ verlinkt auf mehrere PDFs (App
+ * Highlights, Parfümerie-Sonderflyer, Schreibwaren-Sonderflyer, ...) –
+ * wir wollen gezielt den WÖCHENTLICHEN "App Highlights"-Prospekt, der
+ * laut Recherche unter einem Pfad wie
+ * ".../shop-master/prospekte/app-highlights/..." liegt.
+ *
+ * ⚠️ Der genaue Linktext/URL-Aufbau konnte nicht an einer aktuellen
+ * Live-Version der Seite verifiziert werden (nur an einer möglicherweise
+ * älteren zwischengespeicherten Version) – nach dem ersten echten Lauf
+ * prüfen, ob der richtige Link gefunden wurde (siehe Konsolen-Ausgabe).
  *
  * AUSFÜHRUNG:
- *   node find-schwarz-leaflet-pdf.js [leaflet-viewer-url]
+ *   node find-mueller-pdf-url.js
  *
- * Ohne Argument wird die Standard-LIDL-Prospekt-URL verwendet. Für
- * Kaufland (falls es dieselbe Technik nutzt) einfach die entsprechende
- * Viewer-URL als Argument übergeben.
- *
- * Ergebnis: schwarz-leaflet-pdf-url.txt (eine Zeile: die gefundene
- * PDF-URL, oder leer, falls nichts gefunden wurde)
+ * Ergebnis: mueller-pdf-url.txt (eine Zeile: die gefundene PDF-URL, oder
+ * leer, falls nichts gefunden wurde)
  * ─────────────────────────────────────────────────────────────────────
  */
 
@@ -30,16 +28,7 @@ const { chromium } = require("playwright");
 const fs = require("fs");
 const { acceptCookieConsent } = require("./cookie-consent.js");
 
-// Stabile "latest-leaflet"-Adresse (verweist laut Nutzer-Hinweis immer auf
-// den JEWEILS aktuellen Prospekt, muss also nicht wöchentlich aktualisiert
-// werden – anders als bei Müller, wo wir die aktuelle Wochen-URL erst
-// suchen mussten).
-const DEFAULT_URL = "https://www.lidl.de/l/prospekte/latest-leaflet-f5771509-f19a-11e9-b196-005056ab0fb6/view/flyer/page/1";
-
 async function main() {
-  const targetUrl = process.argv[2] || DEFAULT_URL;
-  const outputFile = process.argv[3] || "schwarz-leaflet-pdf-url.txt";
-
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({
     userAgent:
@@ -49,57 +38,37 @@ async function main() {
   });
   const page = await context.newPage();
 
-  let pdfUrl = null;
-
-  // Auf JEDE Netzwerk-Antwort horchen, bevor die Seite überhaupt geladen wird –
-  // sonst könnte die entscheidende Anfrage verpasst werden, falls sie sehr
-  // früh im Ladevorgang passiert.
-  page.on("response", async (response) => {
-    if (pdfUrl) return; // schon gefunden, nicht mehr nötig
-    const url = response.url();
-    if (!/endpoints\.leaflets\.schwarz/i.test(url)) return;
-    try {
-      const json = await response.json();
-      // "pdfUrl" laut Nutzer-Anleitung; zusätzlich ein paar plausible
-      // Varianten des Feldnamens als Rückfall (camelCase-Abweichungen
-      // zwischen API-Versionen sind keine Seltenheit).
-      const found = json?.pdfUrl || json?.pdf_url || json?.data?.pdfUrl || null;
-      if (found) {
-        pdfUrl = found;
-        console.log(`✅ PDF-URL gefunden über ${url}`);
-      }
-    } catch {
-      // Antwort war kein JSON oder ließ sich nicht parsen – ignorieren und weitersuchen
-    }
-  });
-
-  console.log(`📂 Öffne ${targetUrl} …`);
-  try {
-    await page.goto(targetUrl, { waitUntil: "domcontentloaded", timeout: 20000 });
-  } catch (err) {
-    console.log(`⚠️  Seite hat nicht vollständig geladen (${err.message}) – prüfe trotzdem, ob die PDF-Anfrage schon passiert ist.`);
-  }
+  console.log("📂 Öffne mueller.de/prospekte/ …");
+  await page.goto("https://www.mueller.de/prospekte/", { waitUntil: "domcontentloaded", timeout: 20000 });
+  await page.waitForTimeout(2000);
   await acceptCookieConsent(page);
-  // Etwas länger warten als sonst üblich – der Blätterkatalog lädt seine
-  // Netzwerk-Anfragen teils erst nach der Cookie-Zustimmung nach.
-  await page.waitForTimeout(4000);
+  await page.waitForTimeout(1000);
+
+  const links = await page.evaluate(() => Array.from(document.querySelectorAll("a[href]")).map(a => a.href));
+
+  // Bevorzugt: Link mit "app-highlights" im Pfad (der wöchentliche Haupt-Prospekt)
+  let pdfUrl = links.find(l => /shop-master\/prospekte\/app-highlights\//i.test(l));
+  // Rückfall: irgendein Link, der wie ein Prospekt-PDF aussieht (S3-Bucket-Pfad
+  // unter "shop-master/prospekte/"), falls "app-highlights" nicht mehr im Pfad steht
+  if (!pdfUrl) {
+    pdfUrl = links.find(l => /mueller-dam-bucket\.s3[^/]*\.amazonaws\.com\/prod\/public\/shop-master\/prospekte\//i.test(l));
+    if (pdfUrl) console.log("⚠️  Kein 'app-highlights'-Link gefunden, verwende ersten passenden Prospekt-Link als Rückfall.");
+  }
 
   await browser.close();
 
   if (!pdfUrl) {
-    console.log("✗ Keine PDF-URL über endpoints.leaflets.schwarz gefunden.");
-    console.log("  Mögliche Gründe: anderer Feldname in der Antwort, Anfrage kam später als 4 Sekunden,");
-    console.log("  oder die Seite nutzt inzwischen einen anderen Mechanismus. Bei Bedarf im Firefox-");
-    console.log("  Inspect-Modus (Netzwerk-Tab) erneut manuell nachschauen, siehe README.");
-    fs.writeFileSync(outputFile, "", "utf-8");
+    console.log("✗ Kein Prospekt-PDF-Link gefunden. Prüfe die Seitenstruktur manuell (siehe README).");
+    fs.writeFileSync("mueller-pdf-url.txt", "", "utf-8");
     process.exit(0); // kein harter Fehler – der Rest der Pipeline soll trotzdem weiterlaufen
   }
 
   console.log(`✅ Gefunden: ${pdfUrl}`);
-  fs.writeFileSync(outputFile, pdfUrl, "utf-8");
+  fs.writeFileSync("mueller-pdf-url.txt", pdfUrl, "utf-8");
 }
 
 main().catch(err => {
   console.error("Unerwarteter Fehler:", err);
+  fs.writeFileSync("mueller-pdf-url.txt", "", "utf-8");
   process.exit(0); // kein harter Fehler
 });
