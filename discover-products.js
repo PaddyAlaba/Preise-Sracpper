@@ -48,10 +48,10 @@ const START_PAGES = [
   { store: "aldi_s",    url: "https://www.aldi-sued.de/produkte/dauerhaft-guenstig/k/1588161425467260" }, // ✅ verifiziert erreichbar (25.07.2026); alte URL "/sortiment.html" lieferte 404
   { store: "kaufland",  url: "https://filiale.kaufland.de/sortiment.html?intcid=Home+Marketplace_None_None_Assortment%3ANavi-Marktplatz" },
   { store: "rewe",      url: "https://www.rewe.de/angebote/" },
-  { store: "dm",        url: "https://www.dm.de/angebote/" },
+  { store: "dm",        url: "https://www.dm.de/ausverkauf" }, // ✅ dm hat keine klassischen Wochenangebote, siehe scrape-offer-pages.js
   { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/neu-im-sortiment" },
   { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" }, // echter Online-Shop (EDEKA Südwest), nicht die dezentrale Hauptseite
-  { store: "netto",     url: "https://www.netto-online.de/angebote/" },
+  { store: "netto",     url: "https://www.netto-online.de/angebote/c-N07" }, // ✅ präzisere, echte Angebots-Kategorieseite
   { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
   // "penny" bewusst entfernt: shop.penny.de verbietet automatisierten Zugriff
   // ausdrücklich über robots.txt (bestätigt 25.07.2026) – das respektieren wir.
@@ -62,7 +62,7 @@ const START_PAGES = [
   { store: "nahkauf",   url: "https://www.nahkauf.de/angebote/" },
   // "denns" bewusst entfernt: bestätigt kein allgemeiner Online-Shop
   // vorhanden (siehe stores.config.js) – würde nur Zeit/Budget verschwenden.
-  { store: "mueller",   url: "https://www.mueller.de/angebote/" },
+  { store: "mueller",   url: "https://www.mueller.de/prospekte/" }, // ✅ verifiziert (27.07.2026): echte strukturierte Preise, NICHT /angebote/
   // "real" bewusst ausgelassen: real.de existiert seit 2021 nicht mehr
   // eigenständig, sondern leitet zu kaufland.de weiter (siehe stores.config.js,
   // status "defunct") – wird bereits über den "kaufland"-Eintrag abgedeckt.
@@ -142,7 +142,7 @@ const CATEGORY_LINK_PATTERNS = {
   marktkauf: /marktkauf\.de\/(angebote|kategorie|c\/).+/,
   nahkauf: /nahkauf\.de\/(angebote|kategorie|c\/).+/,
   denns: /biomarkt\.de\/(angebote|kategorie|c\/).+/,
-  mueller: /mueller\.de\/(angebote|kategorie|c\/).+/,
+  mueller: /mueller\.de\/(prospekte|angebote|kategorie|c\/).+/,
 };
 
 function classify(storeKey, href) {
@@ -197,4 +197,117 @@ function normalizeUrl(url) {
 // Strengerer Vergleichs-Schlüssel NUR zur Duplikat-Erkennung (nicht für die
 // tatsächlich gespeicherte/besuchte URL!): entfernt zusätzlich alle
 // Abfrageparameter (?...). Grund: Manche Märkte (z.B. LIDL, Rossmann)
-// hängen Tracking-Parameter wie "?fromRecommendation=true&sc
+// hängen Tracking-Parameter wie "?fromRecommendation=true&scenario=..."
+// an ansonsten identische Produkt-URLs an – ohne diese Zusatzprüfung
+// wurde dasselbe Produkt mehrfach als "neu" erkannt und mehrfach
+// gespeichert (führte zu doppelten Einträgen mit identischem Preis in
+// FoCoSm, siehe Rückmeldung vom 25.07.2026). Die eigentlich gespeicherte
+// URL bleibt unverändert vollständig, damit sie weiterhin funktioniert.
+function dedupKey(url) {
+  return normalizeUrl(url).split("?")[0];
+}
+
+async function crawlFromStartPage(page, storeKey, startUrl, stats) {
+  const productUrls = new Set();
+  const seenProductKeys = new Set(); // für die strengere Duplikat-Prüfung (siehe dedupKey)
+  const visitedPages = new Set();
+  let frontier = [{ url: startUrl, depth: 0 }];
+  let pagesForThisStore = 0;
+
+  while (frontier.length > 0) {
+    if (stats.pagesVisited >= MAX_PAGES_TOTAL) {
+      console.log(`  ⛔ Globale Sicherheitsgrenze erreicht (${MAX_PAGES_TOTAL} Seiten insgesamt, alle Märkte zusammen) – breche Suche ab.`);
+      break;
+    }
+    if (pagesForThisStore >= MAX_PAGES_PER_STORE) {
+      console.log(`  ⛔ Budget für diesen Markt erreicht (${MAX_PAGES_PER_STORE} Seiten) – weiter zum nächsten Markt, damit alle Märkte drankommen.`);
+      break;
+    }
+    if (productUrls.size >= MAX_PRODUCTS_TOTAL) {
+      console.log(`  ⛔ Sicherheitsgrenze erreicht (${MAX_PRODUCTS_TOTAL} Produkte) – breche Suche ab.`);
+      break;
+    }
+
+    const { url: rawUrl, depth } = frontier.shift();
+    const url = normalizeUrl(rawUrl);
+    if (visitedPages.has(url)) continue;
+    visitedPages.add(url);
+    stats.pagesVisited++;
+    pagesForThisStore++;
+
+    console.log(`  ${"  ".repeat(depth)}→ (Ebene ${depth}) ${url}`);
+    let links;
+    try {
+      links = await visitPage(page, url);
+    } catch (err) {
+      console.log(`  ${"  ".repeat(depth)}✗ Fehler: ${err.message}`);
+      continue;
+    }
+    await sleep(DELAY_MS);
+
+    const uniqueLinks = [...new Set(links.map(normalizeUrl))];
+    let foundProducts = 0, foundCategories = 0;
+    for (const href of uniqueLinks) {
+      const kind = classify(storeKey, href);
+      if (kind === "product" && !seenProductKeys.has(dedupKey(href))) {
+        seenProductKeys.add(dedupKey(href));
+        productUrls.add(href);
+        foundProducts++;
+      } else if (kind === "category" && depth < MAX_DEPTH && !visitedPages.has(href)) {
+        frontier.push({ url: href, depth: depth + 1 });
+        foundCategories++;
+      }
+    }
+    console.log(`  ${"  ".repeat(depth)}  ✓ ${foundProducts} Produkt-Link(s), ${foundCategories} weitere Kategorie-Link(s) gefunden`);
+  }
+
+  return [...productUrls];
+}
+
+async function main() {
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({
+    userAgent:
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    locale: "de-DE",
+  });
+  const page = await context.newPage();
+
+  const stats = { pagesVisited: 0 };
+  let allFound = [];
+
+  for (const { store, url } of START_PAGES) {
+    const storeInfo = STORES[store];
+    console.log(`\n📂 [${storeInfo?.name || store}] Starte Suche ab: ${url}`);
+    if (!PRODUCT_LINK_PATTERNS[store]) {
+      console.log(`  ⚠️  Kein Produkt-Muster für "${store}" hinterlegt – überspringe.`);
+      continue;
+    }
+    if (!CATEGORY_LINK_PATTERNS[store]) {
+      console.log(`  ℹ️  Kein Kategorie-Muster für "${store}" hinterlegt – es wird NUR die Startseite selbst durchsucht (keine Unterkategorien).`);
+    }
+    const found = await crawlFromStartPage(page, store, url, stats);
+    console.log(`  ✅ Insgesamt ${found.length} Produkt-URL(s) für "${storeInfo?.name || store}" gefunden.`);
+    allFound = allFound.concat(found.map(u => ({ store, url: u })));
+  }
+
+  await browser.close();
+
+  const seen = new Set();
+  const deduped = allFound.filter(p => {
+    const key = p.store + "|" + p.url;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+
+  fs.writeFileSync("product-urls.json", JSON.stringify(deduped, null, 2), "utf-8");
+  console.log(`\n✅ Fertig. ${deduped.length} eindeutige Produkt-URLs gefunden (${stats.pagesVisited} Seiten besucht) → product-urls.json`);
+  console.log("   Als Nächstes: node scrape-markets.js (liest product-urls.json automatisch mit ein)");
+}
+
+main().catch(err => {
+  console.error("Unerwarteter Fehler:", err);
+  process.exit(1);
+});
