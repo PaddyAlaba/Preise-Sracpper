@@ -42,7 +42,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 220
     permissions:
       contents: write   # nötig, damit der Job die Ergebnis-Datei zurück committen darf
 
@@ -73,7 +73,44 @@ jobs:
       - name: Echte Prospekt-Angebote von den Übersichtsseiten lesen
         run: node scrape-offer-pages.js
         continue-on-error: true  # neue, noch nicht final geschärfte Selektoren – soll den restlichen Lauf nicht abbrechen
-        timeout-minutes: 20
+        timeout-minutes: 45       # erhöht: jetzt 64 einzelne GLOBUS-Markthallen zusätzlich zu den anderen Märkten (siehe globus-locations.js)
+
+      # ── Müller-Sonderweg: Prospekt liegt als PDF vor, nicht als normale
+      # HTML-Seite (siehe README, Abschnitt "Müller-PDF-Prospekt"). Eigener,
+      # unabhängiger Pfad mit Python + pdfplumber statt Playwright/HTML.
+      - name: Müller-Prospekt-PDF-Adresse finden
+        run: node find-mueller-pdf-url.js
+        continue-on-error: true
+        timeout-minutes: 5
+
+      - name: Python einrichten (nur für Müller-PDF-Auswertung)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python-Abhängigkeiten installieren (nur Müller-PDF)
+        run: pip install --break-system-packages pdfplumber requests
+        continue-on-error: true
+
+      - name: Müller-Prospekt-PDF auswerten
+        run: python3 parse-mueller-flyer.py
+        continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung – siehe README
+        timeout-minutes: 10
+
+      # ── LIDL-Sonderweg: Blätterkatalog lädt intern eine echte PDF-Datei
+      # über eine Schwarz-Konzern-eigene API nach (Netzwerk-Anfrage an
+      # "endpoints.leaflets.schwarz", Feld "pdfUrl" in der Antwort) – vom
+      # Nutzer selbst im Browser-Inspektor gefunden. Python-Umgebung ist
+      # durch den Müller-Schritt oben schon eingerichtet.
+      - name: LIDL-Prospekt-PDF-Adresse finden (Netzwerk-Abhören)
+        run: node find-schwarz-leaflet-pdf.js
+        continue-on-error: true
+        timeout-minutes: 5
+
+      - name: LIDL-Prospekt-PDF auswerten
+        run: python3 parse-lidl-flyer.py
+        continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung UND ungetestetes Layout – siehe README
+        timeout-minutes: 10
 
       - name: In FoCoSm-Format umwandeln
         run: node convert-to-focosm.js
@@ -82,7 +119,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add markt-produkte.json focosm-snippet.txt product-urls.json prospekt-angebote.json
+          git add markt-produkte.json focosm-snippet.txt product-urls.json prospekt-angebote.json mueller-prospekt-angebote.json lidl-prospekt-angebote.json
           # Nur committen, wenn sich tatsächlich etwas geändert hat
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           # Sicherheitsnetz: falls zwischenzeitlich (z.B. durch eine manuelle
@@ -130,10 +167,14 @@ jobs:
           git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/${PUBLIC_REPO}.git" public-mirror
           cp markt-produkte.json public-mirror/markt-produkte.json
           cp prospekt-angebote.json public-mirror/prospekt-angebote.json 2>/dev/null || true
+          cp mueller-prospekt-angebote.json public-mirror/mueller-prospekt-angebote.json 2>/dev/null || true
+          cp lidl-prospekt-angebote.json public-mirror/lidl-prospekt-angebote.json 2>/dev/null || true
           cd public-mirror
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add markt-produkte.json
           git add prospekt-angebote.json 2>/dev/null || true
+          git add mueller-prospekt-angebote.json 2>/dev/null || true
+          git add lidl-prospekt-angebote.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           git push
