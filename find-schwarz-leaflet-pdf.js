@@ -1,26 +1,28 @@
 /**
- * find-mueller-pdf-url.js
+ * find-schwarz-leaflet-pdf.js
  * ─────────────────────────────────────────────────────────────────────
- * Findet die URL des AKTUELLEN Wochen-Prospekt-PDFs ("App Highlights der
- * Woche") auf mueller.de/prospekte/. Läuft VOR parse-mueller-flyer.py in
- * der GitHub-Actions-Pipeline.
+ * LIDL (und vermutlich auch Kaufland, da beide zum Schwarz-Konzern
+ * gehören) zeigen ihren Prospekt über einen reinen JavaScript-/Bild-
+ * Blätterkatalog an – ein normaler Seitenabruf liefert dafür keinen
+ * brauchbaren Inhalt (siehe README, Abschnitt "LIDL-Prospekt").
  *
- * Hintergrund: mueller.de/prospekte/ verlinkt auf mehrere PDFs (App
- * Highlights, Parfümerie-Sonderflyer, Schreibwaren-Sonderflyer, ...) –
- * wir wollen gezielt den WÖCHENTLICHEN "App Highlights"-Prospekt, der
- * laut Recherche unter einem Pfad wie
- * ".../shop-master/prospekte/app-highlights/..." liegt.
- *
- * ⚠️ Der genaue Linktext/URL-Aufbau konnte nicht an einer aktuellen
- * Live-Version der Seite verifiziert werden (nur an einer möglicherweise
- * älteren zwischengespeicherten Version) – nach dem ersten echten Lauf
- * prüfen, ob der richtige Link gefunden wurde (siehe Konsolen-Ausgabe).
+ * DER ENTSCHEIDENDE FUND (danke an den Nutzer für den Hinweis!): Dieser
+ * Blätterkatalog lädt INTERN trotzdem eine echte PDF-Datei nach – über
+ * eine Netzwerk-Anfrage an "endpoints.leaflets.schwarz", deren Antwort
+ * ein Feld "pdfUrl" enthält. Das lässt sich über Playwrights
+ * Netzwerk-Abhör-Funktion abfangen, OHNE die genaue API-Struktur im
+ * Voraus zu kennen (kein Rätselraten wie sonst bei neuen Selektoren nötig
+ * – das ist eine der zuverlässigsten Fundstellen bisher).
  *
  * AUSFÜHRUNG:
- *   node find-mueller-pdf-url.js
+ *   node find-schwarz-leaflet-pdf.js [leaflet-viewer-url]
  *
- * Ergebnis: mueller-pdf-url.txt (eine Zeile: die gefundene PDF-URL, oder
- * leer, falls nichts gefunden wurde)
+ * Ohne Argument wird die Standard-LIDL-Prospekt-URL verwendet. Für
+ * Kaufland (falls es dieselbe Technik nutzt) einfach die entsprechende
+ * Viewer-URL als Argument übergeben.
+ *
+ * Ergebnis: schwarz-leaflet-pdf-url.txt (eine Zeile: die gefundene
+ * PDF-URL, oder leer, falls nichts gefunden wurde)
  * ─────────────────────────────────────────────────────────────────────
  */
 
@@ -28,7 +30,16 @@ const { chromium } = require("playwright");
 const fs = require("fs");
 const { acceptCookieConsent } = require("./cookie-consent.js");
 
+// Stabile "latest-leaflet"-Adresse (verweist laut Nutzer-Hinweis immer auf
+// den JEWEILS aktuellen Prospekt, muss also nicht wöchentlich aktualisiert
+// werden – anders als bei Müller, wo wir die aktuelle Wochen-URL erst
+// suchen mussten).
+const DEFAULT_URL = "https://www.lidl.de/l/prospekte/latest-leaflet-f5771509-f19a-11e9-b196-005056ab0fb6/view/flyer/page/1";
+
 async function main() {
+  const targetUrl = process.argv[2] || DEFAULT_URL;
+  const outputFile = process.argv[3] || "schwarz-leaflet-pdf-url.txt";
+
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({
     userAgent:
@@ -38,37 +49,81 @@ async function main() {
   });
   const page = await context.newPage();
 
-  console.log("📂 Öffne mueller.de/prospekte/ …");
-  await page.goto("https://www.mueller.de/prospekte/", { waitUntil: "domcontentloaded", timeout: 20000 });
-  await page.waitForTimeout(2000);
-  await acceptCookieConsent(page);
-  await page.waitForTimeout(1000);
+  let pdfUrl = null;
+  const seenRelevantUrls = []; // Diagnose: ALLE Anfragen sammeln, die entfernt mit "leaflet"/"schwarz" zu tun haben
 
-  const links = await page.evaluate(() => Array.from(document.querySelectorAll("a[href]")).map(a => a.href));
+  // Auf JEDE Netzwerk-Antwort horchen, bevor die Seite überhaupt geladen wird –
+  // sonst könnte die entscheidende Anfrage verpasst werden, falls sie sehr
+  // früh im Ladevorgang passiert.
+  page.on("response", async (response) => {
+    const url = response.url();
+    // Breiter gefasst als nur "endpoints.leaflets.schwarz" – falls die Domain
+    // leicht anders aufgebaut ist (z.B. andere Subdomain-Reihenfolge), soll
+    // das trotzdem auffallen und in der Diagnose-Liste landen.
+    const isRelevant = /leaflet/i.test(url) && /schwarz/i.test(url);
+    if (isRelevant) seenRelevantUrls.push(url);
 
-  // Bevorzugt: Link mit "app-highlights" im Pfad (der wöchentliche Haupt-Prospekt)
-  let pdfUrl = links.find(l => /shop-master\/prospekte\/app-highlights\//i.test(l));
-  // Rückfall: irgendein Link, der wie ein Prospekt-PDF aussieht (S3-Bucket-Pfad
-  // unter "shop-master/prospekte/"), falls "app-highlights" nicht mehr im Pfad steht
-  if (!pdfUrl) {
-    pdfUrl = links.find(l => /mueller-dam-bucket\.s3[^/]*\.amazonaws\.com\/prod\/public\/shop-master\/prospekte\//i.test(l));
-    if (pdfUrl) console.log("⚠️  Kein 'app-highlights'-Link gefunden, verwende ersten passenden Prospekt-Link als Rückfall.");
+    if (pdfUrl) return; // schon gefunden, nicht mehr nötig
+    if (!isRelevant) return;
+    try {
+      const json = await response.json();
+      // "pdfUrl" laut Nutzer-Anleitung; zusätzlich ein paar plausible
+      // Varianten des Feldnamens als Rückfall (camelCase-Abweichungen
+      // zwischen API-Versionen sind keine Seltenheit).
+      const found = json?.pdfUrl || json?.pdf_url || json?.data?.pdfUrl
+        || json?.leaflet?.pdfUrl || json?.leafletUrl || null;
+      if (found) {
+        pdfUrl = found;
+        console.log(`✅ PDF-URL gefunden über ${url}`);
+      } else {
+        console.log(`ℹ️  Relevante Antwort gefunden, aber kein "pdfUrl"-Feld erkannt: ${url}`);
+        console.log(`   Antwort-Auszug: ${JSON.stringify(json).slice(0, 300)}`);
+      }
+    } catch {
+      // Antwort war kein JSON oder ließ sich nicht parsen – ignorieren und weitersuchen
+    }
+  });
+
+  console.log(`📂 Öffne ${targetUrl} …`);
+  try {
+    await page.goto(targetUrl, { waitUntil: "domcontentloaded", timeout: 20000 });
+  } catch (err) {
+    console.log(`⚠️  Seite hat nicht vollständig geladen (${err.message}) – prüfe trotzdem, ob die PDF-Anfrage schon passiert ist.`);
   }
+  await acceptCookieConsent(page);
+  // Deutlich länger warten als beim ersten Versuch (4s reichten nicht) – der
+  // Blätterkatalog ist ein aufwändiges JS-Widget, das Zeit zum Initialisieren
+  // braucht. Zusätzlich etwas scrollen/klicken, falls die entscheidende
+  // Anfrage erst durch eine Nutzer-Interaktion ausgelöst wird (z.B. Wechsel
+  // zur ersten Seite des Blätterkatalogs).
+  await page.waitForTimeout(3000);
+  try {
+    await page.mouse.click(640, 400); // Mitte der Seite antippen, falls ein "Los geht's"-Overlay im Weg ist
+    await page.waitForTimeout(1000);
+    await page.mouse.wheel(0, 500);
+  } catch { /* Interaktion fehlgeschlagen – nicht kritisch, einfach weiter warten */ }
+  await page.waitForTimeout(5000);
 
   await browser.close();
 
   if (!pdfUrl) {
-    console.log("✗ Kein Prospekt-PDF-Link gefunden. Prüfe die Seitenstruktur manuell (siehe README).");
-    fs.writeFileSync("mueller-pdf-url.txt", "", "utf-8");
+    console.log("✗ Keine PDF-URL über endpoints.leaflets.schwarz gefunden.");
+    if (seenRelevantUrls.length) {
+      console.log(`ℹ️  Aber ${seenRelevantUrls.length} Anfrage(n) mit "leaflet"+"schwarz" im Pfad gefunden (siehe oben) –`);
+      console.log("   das Antwort-Format entspricht nur nicht der erwarteten Struktur. Bitte den Feldnamen prüfen.");
+    } else {
+      console.log("  Auch KEINE Anfrage mit 'leaflet'+'schwarz' im Pfad gefunden – möglicherweise andere Domain-Struktur,");
+      console.log("  oder die Seite lädt diesen Teil noch später. Bei Bedarf im Firefox-Inspect-Modus erneut nachschauen.");
+    }
+    fs.writeFileSync(outputFile, "", "utf-8");
     process.exit(0); // kein harter Fehler – der Rest der Pipeline soll trotzdem weiterlaufen
   }
 
   console.log(`✅ Gefunden: ${pdfUrl}`);
-  fs.writeFileSync("mueller-pdf-url.txt", pdfUrl, "utf-8");
+  fs.writeFileSync(outputFile, pdfUrl, "utf-8");
 }
 
 main().catch(err => {
   console.error("Unerwarteter Fehler:", err);
-  fs.writeFileSync("mueller-pdf-url.txt", "", "utf-8");
   process.exit(0); // kein harter Fehler
 });
