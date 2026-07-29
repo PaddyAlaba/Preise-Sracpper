@@ -295,16 +295,52 @@ async function scrapeOfferPage(page, storeKey, url, stats, plz = null) {
       }
       console.log(`  🔍 PLZ-Diagnose: ${filled ? `Feld gefunden über Selektor "${matchedSelector}"` : "KEIN Feld gefunden"}, URL vorher: ${page.url()}`);
       if (filled) {
-        // Nach der Eingabe meist Enter drücken ODER einen Such-/Bestätigen-Button klicken
-        await page.keyboard.press("Enter").catch(() => {});
-        const confirmButtons = ["Filiale wählen", "Suchen", "Bestätigen", "Übernehmen", "Auswählen"];
+        // PLZ-Suchfelder sind sehr häufig als AUTOVERVOLLSTÄNDIGUNG gebaut:
+        // nach der Eingabe erscheint eine Vorschlagsliste (z.B. "12345 Musterstadt"),
+        // aus der man einen Eintrag AUSWÄHLEN muss – reines Enter-Drücken
+        // reicht dann nicht. Das könnte erklären, warum bisher trotz
+        // gefundenem Feld nie eine Navigation stattfand. Erst kurz warten,
+        // ob ein Vorschlag erscheint, und diesen dann anklicken.
+        await page.waitForTimeout(1200);
+        const suggestionSelectors = [
+          "li[role='option']", "[role='option']", "li[class*='suggest' i]",
+          "[class*='autocomplete' i] li", "[class*='dropdown' i] li", "ul li",
+        ];
+        let suggestionClicked = false;
+        for (const sel of suggestionSelectors) {
+          const item = page.locator(sel).first();
+          if (await item.count().catch(() => 0)) {
+            await item.click({ timeout: 2000 }).catch(() => {});
+            suggestionClicked = true;
+            console.log(`  🔍 PLZ-Diagnose: Vorschlag aus Liste "${sel}" angeklickt`);
+            break;
+          }
+        }
+        if (!suggestionClicked) {
+          // Kein Vorschlag gefunden – Tastatur-Variante probieren (Pfeiltaste
+          // runter wählt oft den ersten Autovervollständigungs-Vorschlag aus)
+          await page.keyboard.press("ArrowDown").catch(() => {});
+          await page.keyboard.press("Enter").catch(() => {});
+        }
+        // Zusätzlich weiterhin nach einem klassischen Bestätigen-Button
+        // suchen (falls die Seite doch kein Autovervollständigungs-Muster
+        // nutzt) – jetzt auch über reinen Text-Inhalt, nicht nur role="button",
+        // da viele Web-Oberflächen <div>/<a> statt <button> für Klickflächen
+        // verwenden (kein role="button"-Attribut gesetzt).
+        const confirmLabels = ["Filiale wählen", "Suchen", "Bestätigen", "Übernehmen", "Auswählen", "Standort", "Los", "Finden", "Anzeigen"];
         let clickedButton = null;
-        for (const label of confirmButtons) {
+        for (const label of confirmLabels) {
           const btn = page.getByRole("button", { name: label, exact: false }).first();
-          if (await btn.count().catch(() => 0)) { await btn.click({ timeout: 2000 }).catch(() => {}); clickedButton = label; break; }
+          if (await btn.count().catch(() => 0)) { await btn.click({ timeout: 2000 }).catch(() => {}); clickedButton = label + " (button)"; break; }
+        }
+        if (!clickedButton) {
+          for (const label of confirmLabels) {
+            const el = page.getByText(label, { exact: false }).first();
+            if (await el.count().catch(() => 0)) { await el.click({ timeout: 2000 }).catch(() => {}); clickedButton = label + " (Text-Element)"; break; }
+          }
         }
         await page.waitForTimeout(3000); // Zeit für Nachladen der regionalen Angebote
-        console.log(`  🔍 PLZ-Diagnose: Button "${clickedButton || "keiner gefunden"}" geklickt, URL nachher: ${page.url()}`);
+        console.log(`  🔍 PLZ-Diagnose: Vorschlag angeklickt: ${suggestionClicked}, Button "${clickedButton || "keiner gefunden"}", URL nachher: ${page.url()}`);
       } else {
         console.log(`  ⚠️  Konnte kein PLZ-Eingabefeld finden – Ergebnis evtl. ohne Regionsbezug.`);
       }
