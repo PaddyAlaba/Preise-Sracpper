@@ -3325,10 +3325,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-etienne-aigner-private-number-for-men-edt-100-ml/p/4013670841022"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-hugo-boss-hugo-reversed-edt-75-ml/p/3616304076992"
   },
   {
@@ -3398,6 +3394,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-reynolds-und-reynolds-midnight-oak-edp-100-ml/p/4260609797763"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-reynolds-und-reynolds-botanical-bliss-edp-100-ml/p/4260609797701"
   },
   {
     "store": "rossmann",
@@ -3606,10 +3606,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-kindertrinkflasche-otter/p/4068134182951"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-4-maxi-36-stueck-9-15-kg/p/4068134192424"
   },
   {
     "store": "rossmann",
@@ -3861,10 +3857,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-herbal-essences-magisches-serum-fiji/p/8006530294072"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-baby-dry-windeln-gr5-junior-11-16kg-xxl-pack-120-stueck/p/8006530144056"
   },
   {
@@ -4066,6 +4058,14 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-baumwollkorb-gruen/p/4068134176387"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-fussreinigungsmatte-blau/p/4068134178756"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-shirin-beauty-koerpermilch-glazed-strawberry-butter-cream/p/4069826000737"
   },
   {
     "store": "rossmann",
@@ -4577,26 +4577,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-holzkohle-fassgrill-kansas-mit-gestell-b-60-x-h-95-x-t-79-cm/p100373008"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-tischgrill-eds-setg-2000-b1/p100406989"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-dutch-oven-set/p100405809"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/char-broil-3-brenner-gasgrill-convective-310-b-mit-deckelthermometer/p100389813"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-pizzastein/p100401013"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-wasserpistole-thunder-tornado-battle/p100405920"
   },
   {
@@ -4921,11 +4901,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grauburgunder-rheinhessen-qba-trocken-weisswein-2025/p100384304"
+    "url": "https://www.lidl.de/p/gruener-veltliner-reserve-niederoesterreich-trocken-weisswein-2025/p100359201"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/gruener-veltliner-reserve-niederoesterreich-trocken-weisswein-2025/p100359201"
+    "url": "https://www.lidl.de/p/grauburgunder-rheinhessen-qba-trocken-weisswein-2025/p100384304"
   },
   {
     "store": "lidl",

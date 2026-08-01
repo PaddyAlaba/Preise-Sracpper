@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T18:14:32.803Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T22:02:55.755Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -1757,7 +1757,7 @@
 
                                 
         Soft Gel Press Ons Extra Short Pillow Talk",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -4096,7 +4096,7 @@
 
                                 
         Haftnotizwürfel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.44,newP:15.44,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:119.8,newP:119.8,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"WellMix
     
 
@@ -4962,7 +4962,7 @@
   {store:"ALDI Süd",storeId:"aldi_s",name:"Laugenstangen 0,8 kg – Laugenstangen 0,8 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.43,newP:2.43,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Gelierzucker 2:1 XXL 1 kg – Gelierzucker 2:1 XXL 1 kg",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Wienerle 250 g, Wiener – Bio-Wienerle 250 g, Wiener",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Wienerle 250 g, Geflügel – Stück, 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Wienerle 250 g, Geflügel – Bio-Wienerle 250 g, Geflügel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Obstsortiment 300 g, Beerenmischung – Bio-Obstsortiment 300 g, Beerenmischung",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10,newP:10,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Obstsortiment 300 g, Erdbeeren – Bio-Obstsortiment 300 g, Erdbeeren",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10,newP:10,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Obstsortiment 300 g, Himbeeren – Bio-Obstsortiment 300 g, Himbeeren",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10,newP:10,disc:0,unit:""},
@@ -6700,11 +6700,12 @@
     
 
                                 
-        Bio Mais-Paniermehl – Bauck Mühle
+        Bio Mais-Paniermehl – Backen, 500g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Bauck Mühle
     
 
                                 
-        Bio Mais-Paniermehl",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+        Bio Mais-Paniermehl – Backen, 500g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"enerBiO
     
 
@@ -6957,8 +6958,8 @@
 
                                 
         Biofolien-Müllbeutel 25 l",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.39,newP:2.39,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
     
 
@@ -7077,7 +7078,7 @@
 
                                 
         Infaillible Skin Ink Foundcealer 180 Medium Cool",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"bebeconfort
     
 
