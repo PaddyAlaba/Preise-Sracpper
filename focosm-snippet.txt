@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T03:29:28.305Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T07:41:58.661Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -556,15 +556,15 @@
   {store:"LIDL",storeId:"lidl",name:"Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite – Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Sandwich-Set / Obst-Set / Fleisch-und-Fisch-Set / Gemüse-Set – Sandwich-Set / Obst-Set / Fleisch-und-Fisch-Set / Gemüse-Set",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweatpullover – Kleinkinder Sweatpullover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Spiel-Küchenzubehör – Spiel-Küchenzubehör",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite – Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Spiel-Küchenzubehör – Spiel-Küchenzubehör",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite – Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39.99,newP:39.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Baby Strickjacke, mit Knopfleiste – Baby Strickjacke, mit Knopfleiste",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Mr Finton´s Vodka 40% Vol – Mr Finton´s Vodka 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Buffalo Trace Kentucky Straight Bourbon Whiskey 40% Vol – Buffalo Trace Kentucky Straight Bourbon Whiskey 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.49,newP:22.49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Vodka 40% Vol – Vodka 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kentucky Straight Bourbon Whiskey 40% Vol – Kentucky Straight Bourbon Whiskey 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.49,newP:22.49,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Holzsandkasten, mit Dach und Eisdiele – Holzsandkasten, mit Dach und Eisdiele",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Tipi mit Rutsche, aus Echtholz – Tipi mit Rutsche, aus Echtholz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:129,newP:129,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Trampolin »Houston«, mit Leiter – Trampolin »Houston«, mit Leiter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:121.25,newP:121.25,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Damen Hipster, 5 Stück, hoher Baumwollanteil – Damen Hipster, 5 Stück, hoher Baumwollanteil",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Hipster, 5 Stück, hoher Baumwollanteil – Damen Hipster, 5 Stück, hoher Baumwollanteil",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Damen Spaghettiträgerhemd, 2 Stück, tailliert geschnitten – Damen Spaghettiträgerhemd, 2 Stück, tailliert geschnitten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Herren Feinripp-Unterziehshirts, 3 Stück – Herren Feinripp-Unterziehshirts, 3 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Baby T-Shirt, 3 Stück, mit Bio-Baumwolle – Baby T-Shirt, 3 Stück, mit Bio-Baumwolle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
@@ -1060,7 +1060,7 @@
   {store:"Müller",storeId:"mueller",name:"ESTÉE LAUDER Double Wear Stay-In-Place Makeup SPF 10 – ESTÉE LAUDER Double Wear Stay-In-Place Makeup SPF 10",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.95,newP:59.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"ESTÉE LAUDER Day Wear Multi-Protection Moisturizer SPF 15 – ESTÉE LAUDER Day Wear Multi-Protection Moisturizer SPF 15",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39.95,newP:39.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"M. Asam® MAGIC FINISH Make-Up Porcelain Teint LSF 30 – M. Asam® MAGIC FINISH Make-Up Porcelain Teint LSF 30",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.95,newP:24.95,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"Clinique Even Better Clinical™ Vitamin Makeup SPF 50 – Clinique Even Better Clinical™ Vitamin Makeup SPF 50",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3083589,newP:3083589,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Clinique Even Better Clinical™ Vitamin Makeup SPF 50 – Clinique Even Better Clinical™ Vitamin Makeup SPF 50",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:56.45,newP:56.45,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Gillette Venus Klingen Spa Breeze Comfortglide – Gillette Venus Klingen Spa Breeze Comfortglide",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.95,newP:14.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Gillette Venus Klingen Comfortglide Spa Breeze System Big Pack – Gillette Venus Klingen Comfortglide Spa Breeze System Big Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:35.95,newP:35.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Rexona Maximum Protection Deo-Stick Briqht Bouquet – Rexona Maximum Protection Deo-Stick Briqht Bouquet",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.95,newP:3.95,disc:0,unit:""},
@@ -1197,7 +1197,7 @@
   {store:"Müller",storeId:"mueller",name:"Miamor Katzensnack Sensible Snack Huhn Pur – Miamor Katzensnack Sensible Snack Huhn Pur",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.06,newP:2.06,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"PURINA GOURMET A la Carte mit Huhn garniert mit Pasta-Perlen – PURINA GOURMET A la Carte mit Huhn garniert mit Pasta-Perlen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.58,newP:0.58,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"SHEBA® Maxi Pack Delikatesse in Gelee Fisch Variation 60x85g – SHEBA® Maxi Pack Delikatesse in Gelee Fisch Variation 60x85g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.95,newP:22.95,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Alu-Premium-Set »Toronto«, 5-teilig - Ausziehtisch & 4 Klappsessel – Alu-Premium-Set »Toronto«, 5-teilig - Ausziehtisch & 4 Klappsessel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:369,newP:369,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Premium-Set »Toronto«, 5-teilig - Ausziehtisch & 4 Klappsessel – Alu-Premium-Set »Toronto«, 5-teilig - Ausziehtisch & 4 Klappsessel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:319,newP:319,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Sonnenliegen-Polsterauflage »Houston« – Sonnenliegen-Polsterauflage »Houston«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"LED-Sommerlichterkette – LED-Sommerlichterkette",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Windspiel – Windspiel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
@@ -2800,6 +2800,11 @@
 
                                 
         Bio Smoothie Drops Himbeere & Heidelbeere mit Joghurt – Hafer, 23g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"GENUSS PLUS KIDS
+    
+
+                                
+        Bio Smoothie Drops Himbeere & Heidelbeere mit Joghurt – Hafer, 23g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"nerds
     
 
@@ -3024,7 +3029,7 @@
     
 
                                 
-        10er Set Pen 68 Filzstifte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+        10er Set Pen 68 Filzstifte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.49,newP:10.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Pelikan
     
 
@@ -3250,7 +3255,7 @@
     
 
                                 
-        Kugelschreiber Reco neon",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8,newP:8,disc:0,unit:""},
+        Kugelschreiber Reco neon",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"enerBiO
     
 
@@ -3277,7 +3282,7 @@
     
 
                                 
-        Cashewmus Salz & Pfeffer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.5,newP:3.5,disc:0,unit:""},
+        Cashewmus Salz & Pfeffer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.2,newP:4.2,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"bilou
     
 
@@ -4299,7 +4304,7 @@
   {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
     
 
@@ -5473,7 +5478,7 @@
     
 
                                 
-        Soleil Rouge, EdP 90 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.55,newP:5.55,disc:0,unit:""},
+        Soleil Rouge, EdP 90 ml",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"domol
     
 
@@ -6376,9 +6381,9 @@
 
                                 
         Oleo Intense Öl-Coloration 4_50 Kühles Naturbraun",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Alu-Klappsessel »Houston« hellgrau-meliert, 2 Stück – Alu-Klappsessel »Houston« hellgrau-meliert, 2 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:79.99,newP:79.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Klappsessel »Houston« hellgrau-meliert, 2 Stück – Alu-Klappsessel »Houston« hellgrau-meliert, 2 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Alu-Klappsessel »Toronto«, 2 Stück – Alu-Klappsessel »Toronto«, 2 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:119,newP:119,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Relaxsessel »Miami«, im Rope-Design, anthrazit – Relaxsessel »Miami«, im Rope-Design, anthrazit",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Relaxsessel »Miami«, im Rope-Design, anthrazit – Relaxsessel »Miami«, im Rope-Design, anthrazit",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Relax-Sonnenliege »Sevilla« – Relax-Sonnenliege »Sevilla«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.99,newP:99.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Metal-Frame-Pool, Ø 300 x H 76 cm, inkl. Filterpumpe – Metal-Frame-Pool, Ø 300 x H 76 cm, inkl. Filterpumpe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.99,newP:99.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Holzkohle Fassgrill »Kansas«, mit Gestell, B 60 x H 95 x T 79 cm – Holzkohle Fassgrill »Kansas«, mit Gestell, B 60 x H 95 x T 79 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
@@ -6398,7 +6403,7 @@
   {store:"LIDL",storeId:"lidl",name:"Neodym-Magnete / Magnethalter mit Clip / Magnethaken / Ösenmagnete / Senkkopf-Topfmagnet-Set – Neodym-Magnete / Magnethalter mit Clip / Magnethaken / Ösenmagnete / Senkkopf-Topfmagnet-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Schlafsack – Schlafsack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Campingzelt, 2 Personen – Campingzelt, 2 Personen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Selbstaufblasende Campingmatte / Luftzellen-Campingmatte mit Kopfkissen – Selbstaufblasende Campingmatte / Luftzellen-Campingmatte mit Kopfkissen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Selbstaufblasende Campingmatte / Luftzellen-Campingmatte mit Kopfkissen – Selbstaufblasende Campingmatte / Luftzellen-Campingmatte mit Kopfkissen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.99,newP:22.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"LED-Solarleuchten, 4 Stück – LED-Solarleuchten, 4 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Sitzkissen »Houston« – Sitzkissen »Houston«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Gartenbank »Sevilla« – Gartenbank »Sevilla«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:149,newP:149,disc:0,unit:""},
@@ -6460,7 +6465,7 @@
   {store:"Müller",storeId:"mueller",name:"AVEO Professional Nagellackentferner acetonfrei – AVEO Professional Nagellackentferner acetonfrei",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"NIVEA soft Creme Erfrischende Feuchtigkeitscreme – NIVEA soft Creme Erfrischende Feuchtigkeitscreme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.85,newP:3.85,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"LEGO Technic 42241 Grüner Bugatti Chiron Pur Sport Hypersportwagen – LEGO Technic 42241 Grüner Bugatti Chiron Pur Sport Hypersportwagen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.95,newP:49.95,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"Mortal Kombat II - Steelbook (4K-UHD+Blu-ray) – Mortal Kombat II - Steelbook (4K-UHD+Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.99,newP:34.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Mortal Kombat II - Steelbook  (4K-UHD+Blu-ray) – Mortal Kombat II - Steelbook  (4K-UHD+Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.99,newP:34.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Michael – Michael",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.99,newP:13.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Michael – Michael",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.99,newP:17.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Michael  (Steelbook, 4K-UHD+Blu-ray) – Michael  (Steelbook, 4K-UHD+Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.99,newP:34.99,disc:0,unit:""},
@@ -7192,3 +7197,27 @@
   {store:"Müller",storeId:"mueller",name:"Duni Dunicel-Tischläufer Tête-à-Tête – Duni Dunicel-Tischläufer Tête-à-Tête",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.5,newP:3.5,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Bella Casa Servietten Bayernraute 33x33cm – Bella Casa Servietten Bayernraute 33x33cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Boltze Tischläufer Rosehip – Boltze Tischläufer Rosehip",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"nerds
+    
+
+                                
+        Barrier Restore Fluid 5% Squalane, 2% Urea & Ceramide NP – nerds
+    
+
+                                
+        Barrier Restore Fluid 5% Squalane, 2% Urea & Ceramide NP",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:18.89,newP:18.89,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Stechbeitel- / Holzschnitz-Set – Stechbeitel- / Holzschnitz-Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:18.99,newP:18.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Riesling Scheurebe Rheinhessen QbA halbtrocken, Weißwein 2024 – Riesling Scheurebe Rheinhessen QbA halbtrocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Königliche Mädchentraube Dunátúli Ungarn lieblich, Weißwein 2025 – Königliche Mädchentraube Dunátúli Ungarn lieblich, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Airén-Verdejo Valdepeñas DO trocken, Weißwein 2024 – Airén-Verdejo Valdepeñas DO trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"JAXON Pastell-Ölkreide 12er-Pack – JAXON Pastell-Ölkreide 12er-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Die vergessene Tochter – Die vergessene Tochter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"RALPH LAUREN Ralph's Club Eau de Parfum – RALPH LAUREN Ralph's Club Eau de Parfum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:69.95,newP:69.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"M. Asam® MAGIC FINISH Make-up Summer Teint LSF 30 – M. Asam® MAGIC FINISH Make-up Summer Teint LSF 30",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.95,newP:9.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"AXE Deospray Alaska ohne Aluminium – AXE Deospray Alaska ohne Aluminium",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Jumbo Spiele - Hitster – Jumbo Spiele - Hitster",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"MEPAL Bento-Lunchbox Take a Break midi – MEPAL Bento-Lunchbox Take a Break midi",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.99,newP:13.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Lana Grossa Basic Cotton Plus – Lana Grossa Basic Cotton Plus",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.95,newP:3.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Lana Grossa Sockenwolle Meilenweit Speciale 4-fach – Lana Grossa Sockenwolle Meilenweit Speciale 4-fach",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.95,newP:3.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Don't let me fall – Don't let me fall",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Hausapotheke Ätherische Öle – Schnelle Hilfe – Hausapotheke Ätherische Öle – Schnelle Hilfe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:18,newP:18,disc:0,unit:""},

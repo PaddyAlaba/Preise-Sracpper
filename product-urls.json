@@ -3201,10 +3201,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-toilettenhocker/p/4068134178954"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-nuss-nougat-creme/p/4068134211446"
   },
   {
@@ -3274,6 +3270,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-isana-after-sun-duschgel-ocean-alchemy/p/4068134186812"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-5-junior-plus-32-stueck-11-17-kg/p/4068134192448"
   },
   {
     "store": "rossmann",
@@ -3569,19 +3569,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-5-junior-plus-32-stueck-11-17-kg/p/4068134192448"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-isana-kids-3in1-dusche-shampoo-und-pflegespuelung-fussball-star/p/4068134183712"
   },
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-kraeutertee-rosmarin-und-thymian/p/4068134181541"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-herbal-essences-haarshampoo-fiji-schwerelose-feuchtigkeit/p/8006530290012"
   },
   {
     "store": "rossmann",
@@ -3837,10 +3829,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-swiffer-staubmagnet-nachfuellpackung-18er/p/8700216676892"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-klappboxen-a6-in-blau-gelb--rose/p/4068134184634"
   },
   {
@@ -4062,6 +4050,14 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-musselin-bademantel-gr-sm/p/4068134179548"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-nerds-barrier-restore-fluid-5-squalane-2-urea-und-ceramide-np/p/5999862080174"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-estrid-starter-kit-fawn/p/7350113022318"
   },
   {
     "store": "rossmann",
@@ -4709,11 +4705,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-stechbeitel-holzschnitz-set/p100399889"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-stichsaege-pstd-350-b1/p100400299"
+    "url": "https://www.lidl.de/p/parkside-stechbeitel-holzschnitz-set/p100399889?shopLookId=900000265"
   },
   {
     "store": "lidl",
@@ -4921,7 +4913,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/weissburgunder-sauvignon-blanc-rheinhessen-qba-trocken-weisswein-2024/p100262746"
+    "url": "https://www.lidl.de/p/riesling-scheurebe-rheinhessen-qba-halbtrocken-weisswein-2024/p100233942"
   },
   {
     "store": "lidl",
@@ -4933,15 +4925,11 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/weissburgunder-sauvignon-blanc-rheinhessen-qba-trocken-weisswein-2024/p100262746"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/silvaner-rheinhessen-qba-trocken-weisswein-2024/p100339492"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/rheinhessen-wine-lovers-traumpaar-weissburgunder-grauburgunder-trocken-weisswein-2024/p100355617"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/grauburgunder-baden-qba-trocken-weisswein-2025/p100384336"
   },
   {
     "store": "lidl",
@@ -4949,7 +4937,19 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/terres-du-midi-rose-igp-trocken-rosewein-2023/p100387561"
+    "url": "https://www.lidl.de/p/koenigliche-maedchentraube-dunatuli-ungarn-lieblich-weisswein-2025/p100210120"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/vino-blanco-airen-espana-trocken-3-l-bag-in-box-weisswein-2025/p100316850"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/rheinhessen-wine-lovers-traumpaar-weissburgunder-grauburgunder-trocken-weisswein-2024/p100355617"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/vega-roja-airen-verdejo-valdepenas-do-trocken-weisswein-2024/p100352761"
   },
   {
     "store": "lidl",
@@ -4958,10 +4958,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/vino-tinto-tempranillo-spanien-3-0-l-bag-in-box-trocken-rotwein-2023/p100359207"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/cimarosa-suedafrika-rose-halbtrocken-rosewein-2024/p100251680"
   },
   {
     "store": "lidl",
@@ -4982,10 +4978,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/ibero-de-paniza-carinena-dop-trocken-rotwein-2019/p100352763"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/vino-blanco-airen-espana-trocken-3-l-bag-in-box-weisswein-2025/p100316850"
   },
   {
     "store": "lidl",
@@ -5029,10 +5021,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/faber-castell-colour-grip-buntstifte-24er-kartonetui-IPN2901075/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/pritt-klebestift-43g-21307/"
   },
   {
@@ -5041,15 +5029,11 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/jaxon-pastell-oelkreide-12er-pack-21822/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/die-suche-PPN3197588/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/die-ehefrau-was-hat-sie-zu-verbergen-PPN3179983/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/das-kalendermaedchen-PPN3163389/"
   },
   {
     "store": "mueller",
@@ -5057,7 +5041,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/meeresdunkel-PPN3197305/"
+    "url": "https://www.mueller.de/p/der-verbotene-liebesbrief-PPN3141964/"
   },
   {
     "store": "mueller",
@@ -5065,7 +5049,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/zwischen-ende-und-anfang-PPN3197310/"
+    "url": "https://www.mueller.de/p/die-ehefrau-was-hat-sie-zu-verbergen-PPN3179983/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/die-vergessene-tochter-PPN3198019/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/die-loewenmutter-PPN3180640/"
   },
   {
     "store": "mueller",
@@ -5081,19 +5073,19 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/lancome-la-vie-est-belle-lelixir-very-cherry-eau-de-parfum-PPN3209359/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/escada-yum-me-sunny-butter-me-geschenkpackung-PPN3209190/"
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/ralph-lauren-ralphs-club-eau-de-parfum-PPN2756219/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/lattafa-give-me-gourmand-mallow-madness-eau-de-parfum-PPN3213612/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/prada-paradoxe-sweet-chemistry-eau-de-parfum-PPN3207937/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/lattafa-give-me-gourmand-whipped-pleasure-eau-de-parfum-PPN3213606/"
   },
   {
     "store": "mueller",
@@ -5117,7 +5109,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/christina-aguilera-definition-eau-de-parfum-5893838845/"
+    "url": "https://www.mueller.de/p/christina-aguilera-eau-de-parfum-natural-spray-78228601/"
   },
   {
     "store": "mueller",
@@ -5125,7 +5117,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/estee-lauder-day-wear-multi-protection-moisturizer-spf-15-2105579/"
+    "url": "https://www.mueller.de/p/clinique-even-bettertm-makeup-broad-spectrum-spf-15-5551554325/"
   },
   {
     "store": "mueller",
@@ -5133,15 +5125,23 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/clinique-even-bettertm-makeup-broad-spectrum-spf-15-5551554325/"
+    "url": "https://www.mueller.de/p/m-asam-magic-finish-make-up-summer-teint-lsf-30-IPN2706289/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/sans-soucis-daily-vitamins-granatapfel-cc-cream-anti-roetungen-lsf-20-2547954/"
+    "url": "https://www.mueller.de/p/clinique-even-better-clinicaltm-vitamin-makeup-spf-50-IPN3083589/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/sans-soucis-daily-vitamins-aprikose-dd-cream-light-lsf-25-2547961/"
+    "url": "https://www.mueller.de/p/m-asam-magic-finish-make-up-porcelain-teint-lsf-30-7157379434/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/gillette-venus-klingen-comfortglide-spa-breeze-system-big-pack-IPN3083618/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rexona-maximum-protection-deo-stick-briqht-bouquet-IPN2983996/"
   },
   {
     "store": "mueller",
@@ -5153,19 +5153,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/rexona-maximum-protection-deo-stick-briqht-bouquet-IPN2983996/"
+    "url": "https://www.mueller.de/p/nivea-reichhaltige-body-milk-IPN3024654/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/gillette-venus-klingen-comfortglide-spa-breeze-system-big-pack-IPN3083618/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/hawaiian-tropic-tropical-braeunungsoel-666839/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/gillette-venus-klingen-deluxe-smooth-sensitive-6918456474/"
+    "url": "https://www.mueller.de/p/axe-deospray-alaska-ohne-aluminium-666020/"
   },
   {
     "store": "mueller",
@@ -5185,11 +5177,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/coral-fluessigwaschmittel-magic-wash-sports-synthetics-21-wl-IPN3086897/"
+    "url": "https://www.mueller.de/p/ecover-universalwaschmittel-hibiskus-jasmin-nachfuellung-IPN3023871/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/ecover-universalwaschmittel-hibiskus-jasmin-nachfuellung-IPN3023871/"
+    "url": "https://www.mueller.de/p/babymoov-babynahrungszubereiter-nutribaby-PPN3171241/"
   },
   {
     "store": "mueller",
@@ -5197,11 +5189,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/mattel-games-uno-kartenspiel-gesellschaftsspiel-familienspiel-kinderspiel-125950/"
+    "url": "https://www.mueller.de/p/lego-editions-43020-offizieller-pokal-der-fifa-fussball-weltmeisterschaft-PPN3155337/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/zuru-bunch-o-balloons-wasserbomben-2675030/"
+    "url": "https://www.mueller.de/p/mattel-games-uno-kartenspiel-gesellschaftsspiel-familienspiel-kinderspiel-125950/"
   },
   {
     "store": "mueller",
@@ -5209,7 +5201,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/lego-editions-43020-offizieller-pokal-der-fifa-fussball-weltmeisterschaft-PPN3155337/"
+    "url": "https://www.mueller.de/p/jumbo-spiele-hitster-2819758/"
   },
   {
     "store": "mueller",
@@ -5221,6 +5213,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/schmidt-spiele-mensch-aergere-dich-nicht-9855/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/schmidt-spiele-kniffel-kids-877267/"
   },
   {
@@ -5229,19 +5225,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-mensch-aergere-dich-nicht-9855/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/pustefix-seifenblasen-nachfuellflasche-250-ml-168326/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-packesel-580780/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-metall-knobelei-xxl-970942/"
   },
   {
     "store": "mueller",
@@ -5249,11 +5233,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-metall-knobelei-9829/"
+    "url": "https://www.mueller.de/p/schmidt-spiele-solitaire-970941/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-solitaire-970941/"
+    "url": "https://www.mueller.de/p/schmidt-spiele-metall-knobelei-9829/"
   },
   {
     "store": "mueller",
@@ -5261,11 +5245,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-stadt-land-fluss-50714/"
+    "url": "https://www.mueller.de/p/schmidt-spiele-metall-knobelei-xxl-970942/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-tangram-534597/"
+    "url": "https://www.mueller.de/p/schmidt-spiele-packesel-580780/"
   },
   {
     "store": "mueller",
@@ -5273,11 +5257,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-benjamin-bluemchen-leiterspiel-2001760/"
+    "url": "https://www.mueller.de/p/schmidt-spiele-tangram-534597/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-mensch-aergere-dich-nicht-kids-176726/"
+    "url": "https://www.mueller.de/p/schmidt-spiele-stadt-land-fluss-50714/"
   },
   {
     "store": "mueller",
@@ -5285,7 +5269,15 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/schmidt-spiele-benjamin-bluemchen-leiterspiel-2001760/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/schmidt-spiele-die-maus-mit-koepfchen-378283/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/schmidt-spiele-mensch-aergere-dich-nicht-kids-176726/"
   },
   {
     "store": "mueller",
@@ -5333,6 +5325,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/super-mario-galaxy-1-super-mario-galaxy-2-nintendo-switch-PPN3151118/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/mario-kart-world-nintendo-switch-2-PPN3112128/"
   },
   {
@@ -5341,11 +5337,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/super-mario-galaxy-1-super-mario-galaxy-2-nintendo-switch-PPN3151118/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/super-mario-party-jamboree-nintendo-switch-IPN3031726/"
+    "url": "https://www.mueller.de/p/pokemon-legenden-z-a-nintendo-switch-2-PPN3134552/"
   },
   {
     "store": "mueller",
@@ -5353,7 +5345,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/pokemon-legenden-z-a-nintendo-switch-2-PPN3134552/"
+    "url": "https://www.mueller.de/p/ea-sports-fc-26-playstation-5-PPN3137527/"
   },
   {
     "store": "mueller",
@@ -5365,11 +5357,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/ea-sports-fc-26-playstation-5-PPN3137527/"
+    "url": "https://www.mueller.de/p/super-mario-party-jamboree-nintendo-switch-IPN3031726/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/grand-theft-auto-v-playstation-5-2815637/"
+    "url": "https://www.mueller.de/p/grand-theft-auto-v-premium-edition-playstation-4-2567772/"
   },
   {
     "store": "mueller",
@@ -5377,7 +5369,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/grand-theft-auto-v-premium-edition-playstation-4-2567772/"
+    "url": "https://www.mueller.de/p/grand-theft-auto-v-playstation-5-2815637/"
   },
   {
     "store": "mueller",
@@ -5397,10 +5389,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/primavera-rosenbluetenwasser-bio-IPN2874173/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/primavera-lavendel-fein-bio-5468131338/"
   },
   {
@@ -5409,11 +5397,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/primavera-teebaum-bio-891446/"
+    "url": "https://www.mueller.de/p/speick-original-seife-4311/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/speick-original-seife-4311/"
+    "url": "https://www.mueller.de/p/primavera-rosenbluetenwasser-bio-IPN2874173/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/primavera-teebaum-bio-891446/"
   },
   {
     "store": "mueller",
@@ -5421,15 +5413,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/grundig-haartrockner-ionic-hd7081-2683514/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/wmf-topfset-astoria-5-tlg-IPN2903177/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/shark-smoothstyle-warmluftbuerste-mit-glaettungskamm-ht212eu-PPN3172395/"
+    "url": "https://www.mueller.de/p/grundig-haartrockner-ionic-hd7081-2683514/"
   },
   {
     "store": "mueller",
@@ -5437,11 +5425,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/gourmetmaxx-eismaschine-PPN3137958/"
+    "url": "https://www.mueller.de/p/style-shine-haarglaetter-straight-air-styler-PPN3166082/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/style-shine-haarglaetter-straight-air-styler-PPN3166082/"
+    "url": "https://www.mueller.de/p/shark-smoothstyle-warmluftbuerste-mit-glaettungskamm-ht212eu-PPN3172395/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/grundig-haarglaetter-straight-curls-hs-7030-2683506/"
   },
   {
     "store": "mueller",
@@ -5453,19 +5445,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/ninja-heissluftfritteuse-af100eu-3-8l-IPN3065297/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/mepal-campus-lunchbox-brotdose-fairy-wonders-PPN3121001/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/gourmetmaxx-heissluftfritteuse-fryup-doppelkammer-10l-PPN3158988/"
+    "url": "https://www.mueller.de/p/loewenthal-eiswuerfelbereiter-PPN3173956/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/loewenthal-eiswuerfelbereiter-PPN3173956/"
+    "url": "https://www.mueller.de/p/mepal-bento-lunchbox-take-a-break-midi-IPN2941514/"
   },
   {
     "store": "mueller",
@@ -5477,19 +5465,19 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/wenko-vakuum-beutel-reise-set-6-teilig-2461490/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/guilia-home-aufbewahrungskorb-grau-klein-IPN2952342/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/kela-schubladenmatte-soletta-IPN3001551/"
+    "url": "https://www.mueller.de/p/kela-korbset-alvaro-3-tlg-6450379778/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/kela-korbset-alvaro-3-tlg-6450379778/"
+    "url": "https://www.mueller.de/p/rotho-korb-din-a5-country-6l-6414531394/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trendshop-unterbettkommode-IPN2911888/"
   },
   {
     "store": "mueller",
@@ -5509,11 +5497,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/purina-gourmet-a-la-carte-mit-huhn-garniert-mit-pasta-perlen-830349/"
+    "url": "https://www.mueller.de/p/purina-felix-katzennassfutter-doppelt-lecker-in-gelee-geschmacksvielfalt-vom-land-IPN2887721/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/purina-felix-katzennassfutter-doppelt-lecker-in-gelee-geschmacksvielfalt-vom-land-IPN2887721/"
+    "url": "https://www.mueller.de/p/purina-gourmet-a-la-carte-mit-huhn-garniert-mit-pasta-perlen-830349/"
   },
   {
     "store": "mueller",
@@ -5529,10 +5517,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/trixie-hunde-pfeife-aus-kunststoff-mass-6-cm-2741031/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/trixie-rustic-fettleder-halsband-heartbeat-braun-l-2742555/"
   },
   {
@@ -5541,11 +5525,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/trixie-baumwollgemisch-spieltau-37-cm-hunde-spielezug-2741229/"
+    "url": "https://www.mueller.de/p/trixie-hunde-pfeife-aus-kunststoff-mass-6-cm-2741031/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/beaphar-katzenhygiene-multi-frisch-vanille-melone-geruchsstopp-2801440/"
+    "url": "https://www.mueller.de/p/trixie-baumwollgemisch-spieltau-37-cm-hunde-spielezug-2741229/"
   },
   {
     "store": "mueller",
@@ -5566,6 +5550,10 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/trixie-latex-smiley-hantel-squeaker-19-cm-hunde-spielzeug-2741845/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/beaphar-katzenhygiene-multi-frisch-vanille-melone-geruchsstopp-2801440/"
   },
   {
     "store": "mueller",
@@ -5605,10 +5593,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/lana-grossa-sockenwolle-meilenweit-seta-borneo-4-fach-PPN3184472/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/super-preis-wolle-50g-6038294961/"
   },
   {
@@ -5621,23 +5605,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/super-perle-wolle-50g-6038294962/"
+    "url": "https://www.mueller.de/p/lana-grossa-basic-cotton-plus-5996506689/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/prym-saumvlies-mit-traegerpapier-zum-einbuegeln-30-mm-weiss-77168/"
+    "url": "https://www.mueller.de/p/lana-grossa-sockenwolle-meilenweit-speciale-4-fach-5996506683/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/prym-sicherheitsnadeln-st-27-38-50-mm-schwarz-73156/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/prym-sicherheitsnadeln-messing-19-23-27-mm-goldfarbig-73157/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/prym-oesen-und-scheiben-messing-11-0-mm-goldfarbig-405349/"
+    "url": "https://www.mueller.de/p/prym-sicherheitsnadeln-st-27-38-50-mm-silberfarbig-73155/"
   },
   {
     "store": "mueller",
@@ -5645,7 +5621,19 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/prym-elastic-gummi-12-mm-weiss-405367/"
+    "url": "https://www.mueller.de/p/prym-saumvlies-mit-traegerpapier-zum-einbuegeln-30-mm-weiss-77168/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/prym-massband-color-150-cm-73263/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/prym-saumvlies-mit-traegerpapier-zum-einbuegeln-38-mm-weiss-405394/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/prym-sicherheitsnadeln-st-27-38-50-mm-schwarz-73156/"
   },
   {
     "store": "mueller",
@@ -5665,11 +5653,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/how-to-catch-a-fake-cowboy-PPN3205339/"
+    "url": "https://www.mueller.de/p/dont-let-me-fall-PPN3205317/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/the-romance-rivalry-PPN3199432/"
+    "url": "https://www.mueller.de/p/how-to-catch-a-fake-cowboy-PPN3205339/"
   },
   {
     "store": "mueller",
@@ -5677,7 +5665,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/love-on-the-brain-das-irrationale-vorkommnis-der-liebe-PPN3142020/"
+    "url": "https://www.mueller.de/p/the-romance-rivalry-PPN3199432/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/hausapotheke-aetherische-oele-schnelle-hilfe-IPN3077177/"
   },
   {
     "store": "mueller",
@@ -5701,14 +5693,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/akupressur-PPN3096379/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/dethlefsen-balk-tee-baerenholunder-rhabarber-IPN2983198/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/gourmet-berner-sonnige-zeiten-fruechte-kraeutertee-mischung-2747954/"
   },
   {
@@ -5717,7 +5701,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/cha-cult-pyramidenbeutel-im-sachet-gruener-tee-IPN2983145/"
+    "url": "https://www.mueller.de/p/dethlefsen-balk-tee-baeren-ingwer-zitrone-IPN2983177/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/dethlefsen-balk-tee-baerenholunder-rhabarber-IPN2983198/"
   },
   {
     "store": "mueller",
@@ -5725,7 +5713,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/dethlefsen-balk-tee-baeren-ingwer-zitrone-IPN2983177/"
+    "url": "https://www.mueller.de/p/cha-cult-pyramidenbeutel-im-sachet-gruener-tee-IPN2983145/"
   },
   {
     "store": "mueller",
@@ -5741,15 +5729,15 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/puma-herren-boxer-everyday-basic-2er-pack-PPN3171655/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/levis-herren-unterhose-boxer-2er-pack-PPN3135475/"
   },
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/fila-herren-unterhose-boxer-2er-pack-PPN3153940/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/puma-herren-boxer-everyday-basic-2er-pack-PPN3171655/"
   },
   {
     "store": "mueller",
@@ -5865,7 +5853,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/duni-dunicel-tischdeckenrolle-118x500cm-PPN3121431/"
+    "url": "https://www.mueller.de/p/finess-servietten-33x33cm-PPN3168445/"
   },
   {
     "store": "mueller",
@@ -5873,27 +5861,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/duni-dunicel-tischlaeufer-tete-a-tete-IPN626959/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/finess-servietten-33x33cm-PPN3168445/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/bella-casa-servietten-bayernraute-33x33cm-IPN3072876/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/kela-tischset-stone-IPN2933542/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/cleanpac-servietten-33x33cm-PPN3159216/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/wenko-tischtuchklemmenn-4er-set-853799/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/duni-dunicel-tischlaeufer-tete-a-tete-IPN626959/"
   },
   {
     "store": "mueller",
@@ -5901,7 +5873,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/lego-ninjago-kais-sturmreiter-mech-fliegendes-motorrad-spielzeug-71830-IPN3060685/"
+    "url": "https://www.mueller.de/p/lego-technic-monster-jam-thunderroarus-spielzeug-monstertruck-42200-IPN3060790/"
   },
   {
     "store": "mueller",
@@ -5909,7 +5881,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/lego-ninjago-zanes-action-mech-ninja-spielzeug-mit-3-minifiguren-71827-IPN3060679/"
+    "url": "https://www.mueller.de/p/lego-ninjago-kais-sturmreiter-mech-fliegendes-motorrad-spielzeug-71830-IPN3060685/"
   },
   {
     "store": "mueller",
@@ -5917,7 +5889,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/lego-technic-monster-jam-thunderroarus-spielzeug-monstertruck-42200-IPN3060790/"
+    "url": "https://www.mueller.de/p/lego-ninjago-zanes-action-mech-ninja-spielzeug-mit-3-minifiguren-71827-IPN3060679/"
   },
   {
     "store": "mueller",
