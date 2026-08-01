@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T11:14:01.139Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T14:23:05.924Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -474,8 +474,8 @@
 
                                 
         Sonic Akku-Zahnbürste LCD",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.99,newP:34.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Aperitivo Rosato 15% Vol – Aperitivo Rosato 15% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Rosa delle Dame Trevenezie IGT trocken, Roséwein 2024 – Rosa delle Dame Trevenezie IGT trocken, Roséwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Aperitivo Rosato 15% Vol – Aperitivo Rosato 15% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Rosa delle Dame Trevenezie IGT trocken, Roséwein 2024 – Rosa delle Dame Trevenezie IGT trocken, Roséwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.89,newP:4.89,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Aperitivo Rosato 15% Vol – Aperitivo Rosato 15% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Grillzubehör mit Holzgriff – Grillzubehör mit Holzgriff",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Anzündkamin – Anzündkamin",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
@@ -1141,7 +1141,7 @@
   {store:"Müller",storeId:"mueller",name:"herlitz my.book Notizbuch Lady Dream Garden A5 liniert – herlitz my.book Notizbuch Lady Dream Garden A5 liniert",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.49,newP:12.49,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Xenoblade Chronicles - Nintendo Switch 2 Edition – Xenoblade Chronicles - Nintendo Switch 2 Edition",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:69.99,newP:69.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Nintendo Switch 2 Konsole + Pokémon Pokopia – Nintendo Switch 2 Konsole + Pokémon Pokopia",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:479,newP:479,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"Splatoon Raiders - Nintendo Switch 2 – Splatoon Raiders - Nintendo Switch 2",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:54.99,newP:54.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Splatoon Raiders - Nintendo Switch 2 – Splatoon Raiders - Nintendo Switch 2",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Grand Theft Auto VI (CIAB) - Playstation 5 – Grand Theft Auto VI (CIAB) - Playstation 5",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:79,newP:79,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Grand Theft Auto VI (CIAB) - Xbox Series X – Grand Theft Auto VI (CIAB) - Xbox Series X",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:79,newP:79,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Bettgeflüster (4K Ultra HD + Blu-ray) – Bettgeflüster (4K Ultra HD + Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
@@ -1897,12 +1897,11 @@
     
 
                                 
-        Espresso Concentrate Style Vanilla Flavour – Arabica, 100 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Nescafé
+        Espresso Concentrate Style Vanilla Flavour – Nescafé
     
 
                                 
-        Espresso Concentrate Style Vanilla Flavour – Arabica, 100 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
+        Espresso Concentrate Style Vanilla Flavour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Swiffer
     
 
@@ -1920,7 +1919,7 @@
     
 
                                 
-        Duftkissen Soft Cotton",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.89,newP:1.89,disc:0,unit:""},
+        Duftkissen Soft Cotton",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Nescafé
     
 
@@ -2596,7 +2595,7 @@
     
 
                                 
-        Isana Rasiere Perfect Smooth Hot Pink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+        Isana Rasiere Perfect Smooth Hot Pink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.79,newP:5.79,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
     
 
@@ -3097,12 +3096,11 @@
     
 
                                 
-        Espresso Concentrate Style Caramel Flavour – Arabica, 100 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Nescafé
+        Espresso Concentrate Style Caramel Flavour – Nescafé
     
 
                                 
-        Espresso Concentrate Style Caramel Flavour – Arabica, 100 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
+        Espresso Concentrate Style Caramel Flavour",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.29,newP:6.29,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Oxford
     
 
@@ -4011,9 +4009,9 @@
         Babyschale 'Tinca i-Size', Essential Grey",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:86.99,newP:86.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025 – Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025 – Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rosa dei Frati trocken, Roséwein 2025 – Rosa dei Frati trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.9,newP:12.9,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Winemaker´s Choice Lugana DOP trocken, Weißwein 2024 – Winemaker´s Choice Lugana DOP trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Winemaker´s Choice Lugana DOP trocken, Weißwein 2024 – Winemaker´s Choice Lugana DOP trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"I FRATI Lugana DOC trocken, Weißwein 2025 – I FRATI Lugana DOC trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.95,newP:13.95,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Grauburgunder Rheinhessen QbA trocken, Weißwein 2025 – Grauburgunder Rheinhessen QbA trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.59,newP:2.59,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Organic Vodka 40% Vol – Organic Vodka 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.9,newP:34.9,disc:0,unit:""},
@@ -4042,7 +4040,7 @@
   {store:"LIDL",storeId:"lidl",name:"Chardonnay South Eastern Australia trocken, Weißwein 2024 – Chardonnay South Eastern Australia trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.69,newP:2.69,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Silvaner Kabinett Bocksbeutel Franken QbA trocken, Weißwein 2024 – Silvaner Kabinett Bocksbeutel Franken QbA trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.79,newP:3.79,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Doppio Selone Primitivo Puglia IGT halbtrocken, Rotwein 2024 – Doppio Selone Primitivo Puglia IGT halbtrocken, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Primitivo Salento IGP trocken, Rotwein 2023 – Primitivo Salento IGP trocken, Rotwein 2023",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.89,newP:4.89,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Primitivo Salento IGP trocken, Rotwein 2023 – Primitivo Salento IGP trocken, Rotwein 2023",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Nemea Agiorgitiko POP lieblich, Rotwein 2024 – Nemea Agiorgitiko POP lieblich, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Plan De Dieu Côtes du Rhône Villages AOP trocken, Rotwein 2024 – Plan De Dieu Côtes du Rhône Villages AOP trocken, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Monte Plogar Gran Reserva Cariñena DO trocken, Rotwein 2019 – Monte Plogar Gran Reserva Cariñena DO trocken, Rotwein 2019",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -4192,15 +4190,7 @@
 
                                 
         Wäscheparfüm Goldene Orchidee",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Doonails
-    
-
-                                
-        Press ons Classic French Soft Gel – Doonails
-    
-
-                                
-        Press ons Classic French Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -4322,7 +4312,7 @@
   {store:"LIDL",storeId:"lidl",name:"Handgepäck-Rucksack – Handgepäck-Rucksack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Holzspielbogen – Holzspielbogen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Tempranillo Reserva DO trocken, Rotwein 2018 – Tempranillo Reserva DO trocken, Rotwein 2018",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Ibero de Paniza Cariñena DOP trocken, Rotwein 2019 – Ibero de Paniza Cariñena DOP trocken, Rotwein 2019",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Ibero de Paniza Cariñena DOP trocken, Rotwein 2019 – Ibero de Paniza Cariñena DOP trocken, Rotwein 2019",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"El Cortez XO Extra Ordinario halbtrocken, Rotwein – El Cortez XO Extra Ordinario halbtrocken, Rotwein",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Pinot Grigio delle Venezie DOC 3-l-Bag-in-Box trocken, Weißwein 2025 – Pinot Grigio delle Venezie DOC 3-l-Bag-in-Box trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rum XO 20th Anniversary mit 2 Gläsern, 40% Vol – Rum XO 20th Anniversary mit 2 Gläsern, 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49,newP:49,disc:0,unit:""},
@@ -4872,9 +4862,9 @@
   {store:"Müller",storeId:"mueller",name:"CleanPac Servietten 33x33cm – CleanPac Servietten 33x33cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.59,newP:1.59,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"kela Tischset Stone – kela Tischset Stone",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.59,newP:6.59,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"LEGO NINJAGO Zanes Action-Mech - Ninja Spielzeug mit 3 Minifiguren 71827 – LEGO NINJAGO Zanes Action-Mech - Ninja Spielzeug mit 3 Minifiguren 71827",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"LEGO Technic Monster Jam ThunderROARus, Spielzeug-Monstertruck 42200 – LEGO Technic Monster Jam ThunderROARus, Spielzeug-Monstertruck 42200",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:27.99,newP:27.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"LEGO Technic Monster Jam ThunderROARus, Spielzeug-Monstertruck 42200 – LEGO Technic Monster Jam ThunderROARus, Spielzeug-Monstertruck 42200",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"LEGO Friends Baumhaus, Set mit Spielzeughaus, Geschenk für Mädchen 42652 – LEGO Friends Baumhaus, Set mit Spielzeughaus, Geschenk für Mädchen 42652",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:69.95,newP:69.95,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"LEGO Technic Monster Jam DIGatron, Monstertruck für Kinder 42199 – LEGO Technic Monster Jam DIGatron, Monstertruck für Kinder 42199",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:27.99,newP:27.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"LEGO Technic Monster Jam DIGatron, Monstertruck für Kinder 42199 – LEGO Technic Monster Jam DIGatron, Monstertruck für Kinder 42199",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"LEGO NINJAGO Kais Sturmreiter-Mech - Fliegendes Motorrad Spielzeug 71830 – LEGO NINJAGO Kais Sturmreiter-Mech - Fliegendes Motorrad Spielzeug 71830",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Donkey Kong Country Returns HD - Nintendo Switch – Donkey Kong Country Returns HD - Nintendo Switch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:54.99,newP:54.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"LANCÔME La Vie est Belle Eau de Parfum Nachfüllbar – LANCÔME La Vie est Belle Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:171.95,newP:171.95,disc:0,unit:""},
@@ -5749,7 +5739,7 @@
     
 
                                 
-        Wäscheparfüm Orchidee Vanille XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+        Wäscheparfüm Orchidee Vanille XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lenor
     
 
@@ -5776,7 +5766,7 @@
     
 
                                 
-        Wäscheparfüm Unstoppables Fresh XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+        Wäscheparfüm Unstoppables Fresh XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"nerds
     
 
@@ -7240,3 +7230,138 @@
 
                                 
         Brausetablette Multivitamin",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.5,newP:0.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"FOR YOUR Beauty
+    
+
+                                
+        Nagelbürste doppelseitig – FOR YOUR Beauty
+    
+
+                                
+        Nagelbürste doppelseitig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Kräutertee Fenchel-Anis-Kümmel – enerBiO
+    
+
+                                
+        Kräutertee Fenchel-Anis-Kümmel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Kräutertee – enerBiO
+    
+
+                                
+        Kräutertee",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Kräutertee Basische Kräuter – enerBiO
+    
+
+                                
+        Kräutertee Basische Kräuter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Kräutertee Lavendel & Zitronenverbene – enerBiO
+    
+
+                                
+        Kräutertee Lavendel & Zitronenverbene",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Grüner Tee Jasmin – enerBiO
+    
+
+                                
+        Grüner Tee Jasmin",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Gewürztee Chai Schoko – enerBiO
+    
+
+                                
+        Gewürztee Chai Schoko",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Kräutertee Salbei – enerBiO
+    
+
+                                
+        Kräutertee Salbei",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.49,newP:1.49,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Rooibos Tee Vanille – enerBiO
+    
+
+                                
+        Rooibos Tee Vanille",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Schwarzer Tee Naturland – enerBiO
+    
+
+                                
+        Schwarzer Tee Naturland",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Gewürz-& Kräutertee Kurkuma Zauber – enerBiO
+    
+
+                                
+        Gewürz-& Kräutertee Kurkuma Zauber",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"enerBiO
+    
+
+                                
+        Früchtetee – enerBiO
+    
+
+                                
+        Früchtetee",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Herbal Essences
+    
+
+                                
+        Magisches Serum Fiji – Herbal Essences
+    
+
+                                
+        Magisches Serum Fiji",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Lenor
+    
+
+                                
+        Wäscheparfüm Blütentraum XL-Pack – Lenor
+    
+
+                                
+        Wäscheparfüm Blütentraum XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Catrice
+    
+
+                                
+        Seashell Stories Seashell Face & Body Brush C01 Oceans Treasure – Catrice
+    
+
+                                
+        Seashell Stories Seashell Face & Body Brush C01 Oceans Treasure",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2,newP:2,disc:0,unit:""},
