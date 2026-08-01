@@ -3297,10 +3297,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/gesundheit-oral-b-aufsteckbuersten-pro-crossaction/p/8006540860373"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-etienne-aigner-debut-by-night-edp-100-ml/p/4013671001036"
   },
   {
@@ -3398,6 +3394,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-reynolds-und-reynolds-ocean-infusion-edp-100-ml/p/4260609797886"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-reynolds-und-reynolds-midnight-oak-edp-100-ml/p/4260609797763"
   },
   {
     "store": "rossmann",
@@ -3617,10 +3617,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/gesundheit-ideenwelt-eincremehilfe/p/4068134180339"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-domol-quick-und-cool-feinwaschmittel-fresh-boost-20-wl/p/4068134184047"
   },
   {
@@ -3677,18 +3673,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-wasserspielzeug-tulpe/p/4068134176189"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-wasserspielzeug-schnecke/p/4068134176196"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-wasserspielzeug-tulpe/p/4068134176189"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-kraeutertee-pfefferminzblaetter/p/4068134181510"
   },
   {
@@ -3722,10 +3706,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-isana-kids-dusche-lemon-glitzer/p/4068134176462"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-4-maxi-40-stueck-8-14-kg/p/4068134192417"
   },
   {
     "store": "rossmann",
@@ -3774,10 +3754,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-magnetbauset-auto/p/4068134182654"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-8-xxxl-26-stueck-ab-17-kg/p/4068134192486"
   },
   {
     "store": "rossmann",
@@ -4058,6 +4034,18 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-estrid-starter-kit-fawn/p/7350113022318"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-genuss-plus-water-cubes-lime-mint/p/4068134164131"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-alnatura-bio-datteln-entsteint/p/4104420262850"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-altapharma-brausetablette-multivitamin/p/4068134212764"
   },
   {
     "store": "rossmann",
@@ -4409,10 +4397,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-reynolds-und-reynolds-midnight-oak-edp-100-ml/p/4260609797763"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-munchkin-trinkbecher-mit-trinkhalm-blau-296-ml/p/5019090900188"
   },
   {
@@ -4705,7 +4689,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-stechbeitel-holzschnitz-set/p100399889?shopLookId=900000265"
+    "url": "https://www.lidl.de/p/parkside-stechbeitel-holzschnitz-set/p100399889"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/parkside-stichsaege-pstd-350-b1/p100400299"
   },
   {
     "store": "lidl",
@@ -5125,15 +5113,15 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/estee-lauder-day-wear-multi-protection-moisturizer-spf-15-2105579/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/m-asam-magic-finish-make-up-summer-teint-lsf-30-IPN2706289/"
   },
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/clinique-even-better-clinicaltm-vitamin-makeup-spf-50-IPN3083589/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/m-asam-magic-finish-make-up-porcelain-teint-lsf-30-7157379434/"
   },
   {
     "store": "mueller",
@@ -5902,6 +5890,10 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/boss-bottled-eau-de-toilette-natural-spray-52390975/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lancome-idole-eau-de-parfum-nachfuellbar-6617698078/"
   },
   {
     "store": "mueller",
