@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T14:23:05.924Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T18:14:32.803Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -4896,7 +4896,7 @@
   {store:"ALDI Süd",storeId:"aldi_s",name:"Getrocknete Cranberries 200 g – Getrocknete Cranberries 200 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.95,newP:7.95,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Mozzarella, gerieben 250 g – Mozzarella, gerieben 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.56,newP:5.56,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Lasagneblätter 500 g – Lasagneblätter 500 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2,newP:2,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Salzbrezeln 250 g – Löslicher Kaffee Entkoffeiniert, 200 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.69,newP:0.69,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Salzbrezeln 250 g – Salzbrezeln 250 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.69,newP:0.69,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bacon 150 g – Bacon 150 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.27,newP:9.27,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Mayo Spezialitäten 250 ml, Trüffel – Mayo Spezialitäten 250 ml, Trüffel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.76,newP:4.76,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Mayo Spezialitäten 250 ml, Parmesan – Mayo Spezialitäten 250 ml, Parmesan",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.76,newP:4.76,disc:0,unit:""},
@@ -7365,3 +7365,12 @@
 
                                 
         Seashell Stories Seashell Face & Body Brush C01 Oceans Treasure",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2,newP:2,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"ISANA
+    
+
+                                
+        OMG Glattspray Reisegröße – ISANA
+    
+
+                                
+        OMG Glattspray Reisegröße",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
