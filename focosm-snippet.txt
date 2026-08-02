@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-01T22:02:55.755Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-02T03:27:21.788Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -2798,12 +2798,11 @@
     
 
                                 
-        Bio Smoothie Drops Himbeere & Heidelbeere mit Joghurt – Hafer, 23g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"GENUSS PLUS KIDS
+        Bio Smoothie Drops Himbeere & Heidelbeere mit Joghurt – GENUSS PLUS KIDS
     
 
                                 
-        Bio Smoothie Drops Himbeere & Heidelbeere mit Joghurt – Hafer, 23g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
+        Bio Smoothie Drops Himbeere & Heidelbeere mit Joghurt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"nerds
     
 
@@ -2898,11 +2897,7 @@
     
 
                                 
-        Kaffeekonzentrat Sweet Caramel – Jacobs
-    
-
-                                
-        Kaffeekonzentrat Sweet Caramel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+        Kaffeekonzentrat Sweet Caramel – Arabica, 100 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
     
 
@@ -3568,11 +3563,12 @@
     
 
                                 
-        Top Coat – Doonails
+        Top Coat – Optimierer, 260 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
                                 
-        Top Coat",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+        Top Coat – Optimierer, 260 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
     
 
@@ -3613,11 +3609,12 @@
     
 
                                 
-        DIY Wimpernband Volume 3, 14 mm – GirlGotLashes
+        DIY Wimpernband Volume 3, 14 mm – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"GirlGotLashes
     
 
                                 
-        DIY Wimpernband Volume 3, 14 mm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
+        DIY Wimpernband Volume 3, 14 mm – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"GirlGotLashes
     
 
@@ -3687,11 +3684,12 @@
     
 
                                 
-        DIY Wimpernband Volume 3, 8 mm – GirlGotLashes
+        DIY Wimpernband Volume 3, 8 mm – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"GirlGotLashes
     
 
                                 
-        DIY Wimpernband Volume 3, 8 mm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
+        DIY Wimpernband Volume 3, 8 mm – Applikator, 6g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.39,newP:10.39,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
     
 
@@ -3857,7 +3855,7 @@
 
                                 
         Auto-Kindersitz 'DUALFIX 2 R', cosmos black",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:238,newP:238,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.44,newP:15.44,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Munchkin
     
 
@@ -4007,8 +4005,8 @@
 
                                 
         Babyschale 'Tinca i-Size', Essential Grey",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:86.99,newP:86.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.98,newP:9.98,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.44,newP:15.44,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Baby & Spielzeug – Baby & Spielzeug",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.44,newP:15.44,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025 – Monalie Côtes de Provence rosé AOP trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rosa dei Frati trocken, Roséwein 2025 – Rosa dei Frati trocken, Roséwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.9,newP:12.9,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Winemaker´s Choice Lugana DOP trocken, Weißwein 2024 – Winemaker´s Choice Lugana DOP trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
@@ -4294,7 +4292,7 @@
   {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
     
 
@@ -5748,7 +5746,7 @@
     
 
                                 
-        Wäscheparfüm Light Frische Baumwollblüte XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+        Wäscheparfüm Light Frische Baumwollblüte XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lenor
     
 
@@ -5757,7 +5755,7 @@
     
 
                                 
-        Wäscheparfüm Aprilfrisch XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
+        Wäscheparfüm Aprilfrisch XL-Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lenor
     
 
@@ -6381,7 +6379,7 @@
   {store:"LIDL",storeId:"lidl",name:"Tischgrill »EDS SETG 2000 B1« – Tischgrill »EDS SETG 2000 B1«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:64.99,newP:64.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Wasserpistole »Thunder / Tornado / Battle« – Wasserpistole »Thunder / Tornado / Battle«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Schwarzwald Distilled Dry Gin 43% Vol – Schwarzwald Distilled Dry Gin 43% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.49,newP:8.49,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Flor de Sevilla Distilled Gin 41,3% Vol – Flor de Sevilla Distilled Gin 41,3% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Flor de Sevilla Distilled Gin 41,3% Vol – Flor de Sevilla Distilled Gin 41,3% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rangpur Lime Distilled Gin 41,3% Vol – Rangpur Lime Distilled Gin 41,3% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Mini-Kontaktgrill – Mini-Kontaktgrill",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Sandwichmaker – Sandwichmaker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
@@ -6396,7 +6394,7 @@
   {store:"LIDL",storeId:"lidl",name:"Campingzelt, 2 Personen – Campingzelt, 2 Personen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Selbstaufblasende Campingmatte / Luftzellen-Campingmatte mit Kopfkissen – Selbstaufblasende Campingmatte / Luftzellen-Campingmatte mit Kopfkissen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.99,newP:22.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"LED-Solarleuchten, 4 Stück – LED-Solarleuchten, 4 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Sitzkissen »Houston« – Sitzkissen »Houston«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Sitzkissen »Houston« – Sitzkissen »Houston«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Gartenbank »Sevilla« – Gartenbank »Sevilla«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:149,newP:149,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Klapphocker »Toronto« – Klapphocker »Toronto«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.99,newP:24.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Damen Sneaker – Damen Sneaker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
@@ -6430,9 +6428,9 @@
   {store:"LIDL",storeId:"lidl",name:"Herren Shorts – Herren Shorts",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Herren Piqué Poloshirt – Herren Piqué Poloshirt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Herren Sneaker – Herren Sneaker",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweathose – Kleinkinder Sweathose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweatpullover – Kleinkinder Sweatpullover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Kleinkinder T-Shirts, 3 Stück, aus reiner Baumwolle – Kleinkinder T-Shirts, 3 Stück, aus reiner Baumwolle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweathose – Kleinkinder Sweathose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweatpullover – Kleinkinder Sweatpullover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kleinkinder T-Shirts, 3 Stück, aus reiner Baumwolle – Kleinkinder T-Shirts, 3 Stück, aus reiner Baumwolle",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"& Cie Riesling & Weißburgunder Pfalz QbA trocken, Weißwein 2024 – & Cie Riesling & Weißburgunder Pfalz QbA trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Gewürztraminer Pfalz QbA trocken, Weißwein 2024 – Gewürztraminer Pfalz QbA trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.29,newP:5.29,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Gaudenzio Lagrein Trentino DOC trocken, Rotwein 2023 – Gaudenzio Lagrein Trentino DOC trocken, Rotwein 2023",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
@@ -7375,3 +7373,135 @@
 
                                 
         OMG Glattspray Reisegröße",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Pesto – Peperoni, 190 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Pesto – Parmigiano Reggiano, 190 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press On Love Paris Short Square Soft Gel – Doonails
+    
+
+                                
+        Press On Love Paris Short Square Soft Gel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Babyboomer Short Square – Doonails
+    
+
+                                
+        Press Ons Babyboomer Short Square",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Baby Blue Short Round – Doonails
+    
+
+                                
+        Press Ons Baby Blue Short Round",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Toffee Extra Short Square Soft Gel Press Ons – Doonails
+    
+
+                                
+        Toffee Extra Short Square Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Jetset Extra Short Square Soft Gel Press Ons – Doonails
+    
+
+                                
+        Jetset Extra Short Square Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Nude Marble Short Almond Soft Gel Press Ons – Doonails
+    
+
+                                
+        Nude Marble Short Almond Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
+    
+
+                                
+        UV Nagellack - Ticket To Anywhere – NEONAIL
+    
+
+                                
+        UV Nagellack - Ticket To Anywhere",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
+    
+
+                                
+        UV Nagellack - Blue Surfing – NEONAIL
+    
+
+                                
+        UV Nagellack - Blue Surfing",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"NEONAIL
+    
+
+                                
+        UV Gel Polish Stellar Pink – NEONAIL
+    
+
+                                
+        UV Gel Polish Stellar Pink",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"L’Oréal Paris
+    
+
+                                
+        Infaillible Skin Ink Foundcealer 260 Medium Warm – L’Oréal Paris
+    
+
+                                
+        Infaillible Skin Ink Foundcealer 260 Medium Warm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Freizeithemd mit Leinen – Herren Freizeithemd mit Leinen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Holzkohle-Komfortgrill – Holzkohle-Komfortgrill",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:89.99,newP:89.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kajak, 5-Luftkammern-System – Kajak, 5-Luftkammern-System",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Set »Houston«, 5-teilig - Ausziehtisch & 4 Klappsessel, hellgrau-meliert – Alu-Set »Houston«, 5-teilig - Ausziehtisch & 4 Klappsessel, hellgrau-meliert",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:189,newP:189,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Poloshirt mit Leinen – Herren Poloshirt mit Leinen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Tisch-Dekostange – Tisch-Dekostange",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kissen Doppelpack Super Soft – Kissen Doppelpack Super Soft",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Baby Schlafoverall, 2 Stück – Baby Schlafoverall, 2 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren T-Shirt »Park VII Trikot« mit Mesh-Einsätzen – Herren T-Shirt »Park VII Trikot« mit Mesh-Einsätzen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Zelt Nevada – Zelt Nevada",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:54.99,newP:54.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"TopCool®-Nackenstützkissen, 50 x 36 cm – TopCool®-Nackenstützkissen, 50 x 36 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kinder Jeansshorts in Krempeloptik – Kinder Jeansshorts in Krempeloptik",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Filterkartuschen Universal Ø8x9cm 2er Set – Filterkartuschen Universal Ø8x9cm 2er Set",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kubanischer Rum 15 Jahre 38% Vol – Kubanischer Rum 15 Jahre 38% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:27.95,newP:27.95,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Niedriglehner-Polsterauflage »Valencia / Miami« – Niedriglehner-Polsterauflage »Valencia / Miami«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Hose – Damen Hose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Piqué Poloshirt – Herren Piqué Poloshirt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Geflecht-Set »Valencia«, 7-teilig - Ausziehtisch & 6 Klappsessel – Geflecht-Set »Valencia«, 7-teilig - Ausziehtisch & 6 Klappsessel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:369,newP:369,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Relaxsessel-Polsterauflage »Valencia / Miami« – Relaxsessel-Polsterauflage »Valencia / Miami«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Gasgrill 6+1 – Gasgrill 6+1",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:149,newP:149,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Deko-Accessoires, goldfarbig – Deko-Accessoires, goldfarbig",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Alu-Klapptisch »Valencia«, 70 x 70 x 74 cm – Alu-Klapptisch »Valencia«, 70 x 70 x 74 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:59.99,newP:59.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Hochlehner-Polsterauflage »Valencia / Miami« – Hochlehner-Polsterauflage »Valencia / Miami«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Tischdecke – Tischdecke",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Hochlehner-Polsterauflage »Houston« – Hochlehner-Polsterauflage »Houston«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Culotte, in modischer Crinkle-Qualität – Damen Culotte, in modischer Crinkle-Qualität",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Chardonnay Hawke´s Bay trocken, Weißwein 2024 – Chardonnay Hawke´s Bay trocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Geflecht-Stapelstuhl »Valencia« – Geflecht-Stapelstuhl »Valencia«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:34.99,newP:34.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Geflecht-Klappsessel »Valencia«, 2 Stück – Geflecht-Klappsessel »Valencia«, 2 Stück",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:69.99,newP:69.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Musselin-Umstandshose – Damen Musselin-Umstandshose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Passamano Chardonnay Puglia IGP halbtrocken, Weißwein 2024 – Passamano Chardonnay Puglia IGP halbtrocken, Weißwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Pinot Grigio delle Venezie DOC trocken, Weißwein 2025 – Pinot Grigio delle Venezie DOC trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"20 V / Akku-Heckenschere »PHSA 20-Li D4«, ohne Akku und Ladegerät – 20 V / Akku-Heckenschere »PHSA 20-Li D4«, ohne Akku und Ladegerät",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"20 V Akku-Rasentrimmer »PRTA 20-Li D3«, ohne Akku und Ladegerät – 20 V Akku-Rasentrimmer »PRTA 20-Li D3«, ohne Akku und Ladegerät",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"40 V Akku-Rasenmäher »PARM 41 A1«, ohne Akkus – ohne Ladegerät – 40 V Akku-Rasenmäher »PARM 41 A1«, ohne Akkus – ohne Ladegerät",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.99,newP:99.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Frottier-Handtuch, 50 x 100 cm – Frottier-Handtuch, 50 x 100 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Frottier-Badetuch, 100 x 150 cm – Frottier-Badetuch, 100 x 150 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Frottier-Duschtuch, 70 x 140 cm – Frottier-Duschtuch, 70 x 140 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Rum Magrenan Cask 13 Jahre 43% Vol – Rum Magrenan Cask 13 Jahre 43% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
