@@ -3597,6 +3597,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-4-maxi-36-stueck-9-15-kg/p/4068134192424"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-doonails-press-ons-pedicure-show-white/p/4255912903277"
   },
   {
@@ -3761,10 +3765,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-stickerblock-capybara/p/4068134184917"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-akku-lounge-leuchten-4er-set/p/4068134177650"
   },
   {
@@ -3794,6 +3794,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-lernwecker-mint/p/4068134182838"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-groesse-8-xxxl-26-stueck-ab-17-kg/p/4068134192486"
   },
   {
     "store": "rossmann",
@@ -3973,10 +3977,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-herbal-essences-pflegespuelung-schwerelose-feuchtigkeit-fiji/p/8006530290005"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-baumwollkorb-creme/p/4068134176370"
   },
   {
@@ -4037,10 +4037,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-always-daily-slipeinlagen-fresh-normal-ohne-duft-gigapack-76/p/8006540846445"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/gesundheit-altapharma-brausetablette-multivitamin/p/4068134212764"
   },
   {
@@ -4054,6 +4050,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-alnatura-bio-datteln-entsteint/p/4104420262850"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-elf-cosmetics-soft-glam-cream-blush-cinna-mood/p/0609332822696"
   },
   {
     "store": "rossmann",
@@ -4537,15 +4537,15 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-kajak-5-luftkammern-system/p100347971"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-alu-set-houston-5-teilig-ausziehtisch-4-klappsessel-hellgrau-meliert/p800012167"
   },
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/esmara-men-herren-poloshirt-mit-leinen/p100405337"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/livarno-geflecht-stapelstuhl-valencia/p100400842"
   },
   {
     "store": "lidl",
