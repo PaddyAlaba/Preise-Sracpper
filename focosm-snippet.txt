@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-02T03:27:21.788Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-02T07:49:27.792Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -562,7 +562,7 @@
   {store:"LIDL",storeId:"lidl",name:"Vodka 40% Vol – Vodka 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Kentucky Straight Bourbon Whiskey 40% Vol – Kentucky Straight Bourbon Whiskey 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.49,newP:22.49,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Holzsandkasten, mit Dach und Eisdiele – Holzsandkasten, mit Dach und Eisdiele",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Tipi mit Rutsche, aus Echtholz – Tipi mit Rutsche, aus Echtholz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:129,newP:129,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Tipi mit Rutsche, aus Echtholz – Tipi mit Rutsche, aus Echtholz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:54.99,newP:54.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Trampolin »Houston«, mit Leiter – Trampolin »Houston«, mit Leiter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:121.25,newP:121.25,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Damen Hipster, 5 Stück, hoher Baumwollanteil – Damen Hipster, 5 Stück, hoher Baumwollanteil",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Damen Spaghettiträgerhemd, 2 Stück, tailliert geschnitten – Damen Spaghettiträgerhemd, 2 Stück, tailliert geschnitten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
@@ -5971,7 +5971,7 @@
     
 
                                 
-        Advanced Care Duschcreme Wohltuende Pflege Pfirsich & Reismilch",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:2.79,newP:2.79,disc:0,unit:""},
+        Advanced Care Duschcreme Wohltuende Pflege Pfirsich & Reismilch",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:3.69,newP:3.69,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
     
 
@@ -7505,3 +7505,39 @@
   {store:"LIDL",storeId:"lidl",name:"Frottier-Badetuch, 100 x 150 cm – Frottier-Badetuch, 100 x 150 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.99,newP:12.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Frottier-Duschtuch, 70 x 140 cm – Frottier-Duschtuch, 70 x 140 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Rum Magrenan Cask 13 Jahre 43% Vol – Rum Magrenan Cask 13 Jahre 43% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Herbal Essences
+    
+
+                                
+        Pflegespülung Schwerelose Feuchtigkeit Fiji – Herbal Essences
+    
+
+                                
+        Pflegespülung Schwerelose Feuchtigkeit Fiji",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"LED-Akku-Tischleuchte – LED-Akku-Tischleuchte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"LED-Akku-Tischleuchte, 2,6 W – LED-Akku-Tischleuchte, 2,6 W",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Sessel – Sessel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Standregal – Standregal",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Businesshemd, Regular Fit – Herren Businesshemd, Regular Fit",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"TopCool®-Kopfkissen, 80 x 80 cm – TopCool®-Kopfkissen, 80 x 80 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Holzkohlegrill »GAG 34 D1« mit Aktivbelüftung – Holzkohlegrill »GAG 34 D1« mit Aktivbelüftung",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Sweatdenim-Bermudas – Herren Sweatdenim-Bermudas",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Damen Tunikakleid – Damen Tunikakleid",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Niedriglehner-Polsterauflage »Houston« – Niedriglehner-Polsterauflage »Houston«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Cargo-Bermudas – Herren Cargo-Bermudas",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Peated Irish Single Malt Whiskey 40% Vol – Peated Irish Single Malt Whiskey 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Herzschlag der Liebe – Herzschlag der Liebe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Yves Saint Laurent Black Opium Pink Glaze Eau de Parfum Nachfüllbar – Yves Saint Laurent Black Opium Pink Glaze Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:111.95,newP:111.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Yves Saint Laurent La Nuit de l'Homme Eau de Parfum – Yves Saint Laurent La Nuit de l'Homme Eau de Parfum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:98.95,newP:98.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Clinique UV Solutions Brightening Tinted Sunscream SPF 50 – Clinique UV Solutions Brightening Tinted Sunscream SPF 50",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:36.45,newP:36.45,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Mixa Niacinamide Bright Pflegende Anti-Pigmentflecken Creme – Mixa Niacinamide Bright Pflegende Anti-Pigmentflecken Creme",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.95,newP:7.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"LEGO Technic 42226 BMW M4 GT3 EVO Rennwagen – LEGO Technic 42226 BMW M4 GT3 EVO Rennwagen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"LEGO Pokémon: SMART Play: Trainingshaus mit Pikachu All-in-1 Set 72164 – LEGO Pokémon: SMART Play: Trainingshaus mit Pikachu All-in-1 Set 72164",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:54.95,newP:54.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Primavera Mandelöl bio – Primavera Mandelöl bio",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12.72,newP:12.72,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"WENKO Vakuum Jumbo Cube XXL – WENKO Vakuum Jumbo Cube XXL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Lana Grossa Sockenwolle Meilenweit Uni 4-fach – Lana Grossa Sockenwolle Meilenweit Uni 4-fach",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Prym PROFESSIONAL Näh-/Haushaltsschere 6 1/2''16,5 cm – Prym PROFESSIONAL Näh-/Haushaltsschere 6 1/2''16,5 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:21.9,newP:21.9,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Wanna be my lover – Wanna be my lover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:18,newP:18,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Hold me in Summer. Eine berry kissed Romance – Hold me in Summer. Eine berry kissed Romance",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14,newP:14,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Selbst heilen mit Kräutern – Selbst heilen mit Kräutern",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:18,newP:18,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Ritzenhoff & Berker Tischset Haribo Seaworld 45x30cm – Ritzenhoff & Berker Tischset Haribo Seaworld 45x30cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
