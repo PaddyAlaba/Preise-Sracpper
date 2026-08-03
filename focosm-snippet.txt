@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-03T19:05:54.404Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-03T22:15:53.731Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -6507,7 +6507,7 @@
   {store:"Müller",storeId:"mueller",name:"PUMA Herren Boxershorts Everyday Basic 3er Pack – PUMA Herren Boxershorts Everyday Basic 3er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15,newP:15,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"SNOCKS Herren Boxershorts aus Bio-Baumwolle 2er Pack – SNOCKS Herren Boxershorts aus Bio-Baumwolle 2er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"CAMP DAVID Herren Unterhose Boxer 2er Pack – CAMP DAVID Herren Unterhose Boxer 2er Pack",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:12,newP:12,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Backformen mit Transporthaube, Backblech, Rosa – Backformen mit Transporthaube, Backblech, Rosa",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Backformen mit Transporthaube, Backblech, Rosa – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"ISANA MEN
     
 
@@ -7609,11 +7609,11 @@
 
                                 
         Soft Glam Cream Blush Cinna-Mood",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Pink Perfect Cyclamen – Pink Perfect Cyclamen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Pink Perfect Chrysanthemen-Trio Balkonkasten – Pink Perfect Chrysanthemen-Trio Balkonkasten",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Pink Perfect Chrysanthemen Trio – Pink Perfect Chrysanthemen Trio",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Pink Perfect Phlox Mix – Pink Perfect Phlox Mix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Frischhaltedosen Clip & Close, Rund – Frischhaltedosen Clip & Close, Rund",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Pink Perfect Cyclamen – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Pink Perfect Chrysanthemen-Trio Balkonkasten – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Pink Perfect Chrysanthemen Trio – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.99,newP:1.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Pink Perfect Phlox Mix – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Frischhaltedosen Clip & Close, Rund – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lavazza
     
 
@@ -8065,7 +8065,7 @@
 
                                 
         feuchtes Toilettenpapier Deluxe Sensitive Pflege",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.11,newP:1.11,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.06,newP:0.06,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.65,newP:2.65,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.06,newP:0.06,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.06,newP:0.06,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"ISANA
@@ -8139,7 +8139,7 @@
     
 
                                 
-        Antitranspirant Clear Gel Cool Wave",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+        Antitranspirant Clear Gel Cool Wave",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.79,newP:4.79,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
     
 
@@ -8202,7 +8202,7 @@
     
 
                                 
-        Antitranspirant Hydrating Gel Aloe Scent",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.55,newP:2.55,disc:0,unit:""},
+        Antitranspirant Hydrating Gel Aloe Scent",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.79,newP:4.79,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Jean&Len
     
 
@@ -8220,7 +8220,7 @@
     
 
                                 
-        Hydro Clean Mizellen-Waschgel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.29,newP:2.29,disc:0,unit:""},
+        Hydro Clean Mizellen-Waschgel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"GENUSS PLUS KIDS
     
 
@@ -8419,7 +8419,7 @@
 
                                 
         bare Focus Niacinamide Skin Tint Natural Light",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.19,newP:7.19,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"wet n wild
     
 
@@ -8699,7 +8699,7 @@
 
                                 
         Bare Focus Niacinamide Skin Tint Fair Beige",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.19,newP:7.19,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Teint – Teint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.5,newP:9.5,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Teint – Teint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:999.33,newP:999.33,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
     
 
@@ -9530,7 +9530,7 @@
   {store:"ALDI Süd",storeId:"aldi_s",name:"Zwetschgen im Henkelkorb, lose – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.46,newP:1.46,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Mini Wassermelone, lose – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.19,newP:1.19,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Gurke, Stück – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.77,newP:0.77,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Himbeeren 125 g – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.92,newP:15.92,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Himbeeren 125 g – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.92,newP:11.92,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Trauben hell/dunkel kernlos, lose – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bunter Salat mit Wurzelballen, Stück – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.99,newP:0.99,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Honigmelone, lose – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.39,newP:1.39,disc:0,unit:""},
@@ -9558,7 +9558,7 @@
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Hülsenfrüchte 500 g, Berglinsen – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.9,newP:2.9,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Leinsamen 500 g, Leinsamen geschrotet – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.1,newP:3.1,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Hähnchen-Innenfilet XXL 800 g – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.24,newP:11.24,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.06,newP:0.06,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.65,newP:2.65,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"alouette
     
 

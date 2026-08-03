@@ -3861,10 +3861,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-abib-pdrn-retinal-eye-patch-glow-jelly/p/8800280692283"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-wet-n-wild-bare-focus-niacinamide-skin-tint-fair/p/0077802167095"
   },
   {
@@ -4036,6 +4032,10 @@
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-3d-schrittzaehler-mit-armband-schwarz/p/4068134183125"
   },
   {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-herbal-essences-haarshampoo-fiji-schwerelose-feuchtigkeit/p/8006530290012"
+  },
+  {
     "store": "lidl",
     "url": "https://www.lidl.de/p/esmara-men-herren-freizeithemd-mit-leinen/p100405493"
   },
@@ -4161,6 +4161,22 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/high-peak-luftbett-cross-beam-extra-long-mit-integrierter-fusspumpe/p100236834"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-damen-tunikakleid/p100406034"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-men-herren-cargo-bermudas/p100405941"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/grillmeister-gasgrill-6-1/p100399615"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/romanetti-aperitivo-rosato-15-vol/p100291472"
   },
   {
@@ -4209,15 +4225,15 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-grillzubehoer-mit-holzgriff/p100399779?shopLookId=900000209"
+    "url": "https://www.lidl.de/p/grillmeister-grillzubehoer-mit-holzgriff/p100399779"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-anzuendkamin/p100399206?shopLookId=900000209"
+    "url": "https://www.lidl.de/p/grillmeister-anzuendkamin/p100399206"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-grillwagen/p100399368?shopLookId=900000209"
+    "url": "https://www.lidl.de/p/grillmeister-grillwagen/p100399368"
   },
   {
     "store": "lidl",
