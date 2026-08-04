@@ -3185,6 +3185,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-domol-geschirr-reiniger-tabs-all-in-one-orange-boost/p/4068134137692"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-diana-zur-loewen-perfume-mist-creamy-coconut/p/3760104918416"
   },
   {
@@ -3282,10 +3286,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-diana-zur-loewen-perfume-mist-juicy-spell/p/3760104916931"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-pflegedusche-cream-care/p/4068134191519"
   },
   {
     "store": "rossmann",
@@ -3589,6 +3589,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-pflegedusche-cream-care/p/4068134191519"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-nuss-nougat-creme/p/4068134211446"
   },
   {
@@ -3641,15 +3645,15 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-alouette-deluxe-feuchte-toilettentuecher-limited-edition/p/4305615915517"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-alouette-feuchte-toilettentuecher-sensitiv-deluxe/p/4305615550213"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-alouette-feuchte-toilettentuecher-kamille-deluxe/p/4305615550268"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-alouette-deluxe-feuchte-toilettentuecher-limited-edition/p/4305615915517"
+    "url": "https://www.rossmann.de/de/haushalt-alouette-feuchte-toilettentuecher-mit-sheabutter-duft-deluxe-50-st/p/4305615550299"
   },
   {
     "store": "rossmann",
@@ -3766,10 +3770,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-bruno-banani-deodorant-spray-spiced-eucalyptus/p/3616307512770"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-gourmet-soup-royale-ergaenzungsfuttermittel-fuer-ausgewachsene-katzen-rind/p/8445291848467"
   },
   {
     "store": "rossmann",
@@ -4145,15 +4145,19 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/eufab-fahrradtraeger-amber-iii/p100274750"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-kleinkinder-sweatpullover/p100399766"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/nike-herren-t-shirt-park-vii-trikot-mit-mesh-einsaetzen/p100377708"
+    "url": "https://www.lidl.de/p/livarno-tischdecke/p100401368"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/john-cotton-kissen-doppelpack-super-soft/p100389263"
+    "url": "https://www.lidl.de/p/lupilu-kleinkinder-t-shirts-3-stueck-aus-reiner-baumwolle/p100399795"
   },
   {
     "store": "lidl",
@@ -4161,35 +4165,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-damen-musselin-umstandshose/p100405703"
+    "url": "https://www.lidl.de/p/grillmeister-gasgrill-6-1/p100399615"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/greek-wine-cellars-moderne-alegorie-assyrtiko-pgi-trocken-weisswein-2025/p100346804"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-damen-jumpsuit-mit-leinen/p100374378"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/vega-cadur-brandy-de-jerez-solera-reserva-36-vol/p100289294"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-damen-hose/p100405488"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-kleinkinder-sweathose/p100399554"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/high-peak-zelt-nevada/p100385495"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/dunlopillo-4-jahreszeiten-bettdecke-life-airsteppung/p100248774"
+    "url": "https://www.lidl.de/p/esmara-men-herren-businesshemd-regular-fit/p100396060"
   },
   {
     "store": "lidl",
@@ -4201,19 +4181,31 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-kajak-5-luftkammern-system/p100347971"
+    "url": "https://www.lidl.de/p/crelando-sketchmarker-36-farben/p100378748"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grillmeister-holzkohlegrill-gag-34-d1-mit-aktivbelueftung/p100400183"
+    "url": "https://www.lidl.de/p/parkside-multifunktionsleiter-max-arbeitshoehe-3-52-m-aus-aluminium/p100389297"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-alu-gartentisch-valencia-150-x-90-x-74-cm/p100400705"
+    "url": "https://www.lidl.de/p/livarno-topcool-nackenstuetzkissen-50-x-36-cm/p100407209"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-relaxsessel-polsterauflage-valencia-miami/p100400690"
+    "url": "https://www.lidl.de/p/ghirlanda-grappa-prosecco-riserva-40-vol/p100334282"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/high-peak-zelt-nevada/p100385495"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/livarno-alu-klappsessel-houston-hellgrau-meliert-2-stueck/p100400712"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/guede-gartenwagen-set-ggw-250/p100372044"
   },
   {
     "store": "lidl",
@@ -4221,23 +4213,11 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/crivit-kajak-5-luftkammern-system/p100347971"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-home-alu-klappsessel-houston-weiss-2-stueck/p100385905"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/bestway-family-pool-3d-abenteuer-262-x-175-x-51-cm-eckig/p100352140"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/high-peak-luftbett-cross-beam-extra-long-mit-integrierter-fusspumpe/p100236834"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-damen-tunikakleid/p100406034"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-men-herren-cargo-bermudas/p100405941"
   },
   {
     "store": "lidl",
@@ -4269,6 +4249,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/three-sixty-vodka-original-1-5-l-37-5-vol/p100405224"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/jaegermeister-kraeuterlikoer-1-75-l-flasche-mit-partypumpe-35-vol/p100400256"
   },
   {
@@ -4282,10 +4266,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/don-papa-alon-rum-basis-40-vol/p100399450"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/botucal-mantuano-rum-mit-geschenkbox-und-glas-40-vol/p100356630"
   },
   {
     "store": "lidl",
@@ -4509,15 +4489,15 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-holzspielbogen/p100408155?shopLookId=900000471"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-spiel-kuechenzubehoer/p100394107?shopLookId=900000258"
   },
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-holz-kueche-3-fach-hoehenverstellbar-mit-bespielbarer-rueckseite/p100395556?shopLookId=900000258"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/lupilu-baby-strickjacke-mit-knopfleiste/p100399042?shopLookId=900000234"
   },
   {
     "store": "lidl",
@@ -4569,11 +4549,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/grauburgunder-baden-qba-trocken-weisswein-2025/p100384336"
+    "url": "https://www.lidl.de/p/cepa-lebrel-rioja-crianza-doca-trocken-rotwein-2021/p100197448"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/koenigliche-maedchentraube-dunatuli-ungarn-lieblich-weisswein-2025/p100210120"
+    "url": "https://www.lidl.de/p/grauburgunder-baden-qba-trocken-weisswein-2025/p100384336"
   },
   {
     "store": "lidl",
@@ -4581,19 +4561,27 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/vino-tinto-tempranillo-spanien-3-0-l-bag-in-box-trocken-rotwein-2023/p100359207"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/cepa-lebrel-rioja-crianza-doca-trocken-rotwein-2021/p100197448"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/vino-rosado-tempranillo-3-l-bag-in-box-trocken-rosewein-2025/p100336259"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/vega-roja-airen-verdejo-valdepenas-do-trocken-weisswein-2024/p100352761"
+    "url": "https://www.lidl.de/p/koenigliche-maedchentraube-dunatuli-ungarn-lieblich-weisswein-2025/p100210120"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/silvaner-kabinett-bocksbeutel-franken-qba-trocken-weisswein-2024/p100364696"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/ca-del-lago-winemaker-s-choice-lugana-dop-trocken-weisswein-2024/p100393262"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/rheinhessen-wine-lovers-traumpaar-weissburgunder-grauburgunder-trocken-weisswein-2024/p100355617"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/corte-alle-mura-chianti-riserva-docg-trocken-rotwein-2022/p100004770"
   },
   {
     "store": "lidl",
@@ -4601,7 +4589,31 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/ca-del-lago-lugana-dop-trocken-weisswein-2024/p100336210"
+    "url": "https://www.lidl.de/p/primitivo-di-manduria-doc-trocken-rotwein-2022/p100303580"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/monte-plogar-gran-reserva-carinena-do-trocken-rotwein-2019/p100354556"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/stellenbosch-handcrafted-cabernet-sauvignon-merlot-trocken-rotwein-2024/p100356922"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/mezquiriz-tempranillo-reserva-do-trocken-rotwein-2018/p100161490"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/ibero-de-paniza-carinena-dop-trocken-rotwein-2019/p100352763"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/giulio-pasotti-pinot-grigio-venetien-doc-trocken-weisswein-2025/p100384364"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/botucal-mantuano-rum-40-vol/p100356630"
   },
   {
     "store": "lidl",
@@ -4661,11 +4673,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/hammermuehle-bio-hafer-brezeln-IPN3000801/"
+    "url": "https://www.mueller.de/p/milupa-milchbrei-stracciatella-ab-dem-8-monat-2622349/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/milupa-milchbrei-stracciatella-ab-dem-8-monat-2622349/"
+    "url": "https://www.mueller.de/p/hammermuehle-bio-hafer-brezeln-IPN3000801/"
   },
   {
     "store": "mueller",
@@ -4729,10 +4741,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/die-suche-PPN3197588/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/zwischen-ende-und-anfang-PPN3197310/"
   },
   {
@@ -4741,7 +4749,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/der-verbotene-liebesbrief-PPN3141964/"
+    "url": "https://www.mueller.de/p/die-psychiaterin-wurde-ihr-der-job-zum-verhaengnis-PPN3205414/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/blood-du-sollst-bereuen-PPN3197606/"
   },
   {
     "store": "mueller",
@@ -4749,7 +4761,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/herzschlag-der-liebe-PPN3197387/"
+    "url": "https://www.mueller.de/p/00-laschet-PPN3197333/"
   },
   {
     "store": "mueller",
@@ -4793,15 +4805,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/kenzo-flower-by-kenzo-eau-de-parfum-6957597178/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/christina-aguilera-eau-de-parfum-natural-spray-78228601/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/lancome-la-vie-est-belle-lelixir-very-cherry-eau-de-parfum-PPN3211657/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/biotherm-eau-citrus-tonic-eau-de-toilette-PPN3177456/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/tom-ford-ombre-leather-eau-de-parfum-travel-spray-IPN2660939/"
   },
   {
     "store": "mueller",
@@ -4833,19 +4845,19 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/boss-bottled-eau-de-toilette-natural-spray-52390975/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/joop-homme-eau-de-toilette-53600921/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/calvin-klein-beauty-eau-de-parfum-50403517/"
+    "url": "https://www.mueller.de/p/biotherm-lait-corporel-koerpermilch-5617985826/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/jil-sander-sun-eau-de-toilette-natural-spray-49759343/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/boss-the-scent-eau-de-toilette-for-him-nachfuellbar-IPN3078238/"
+    "url": "https://www.mueller.de/p/calvin-klein-ck-one-eau-de-toilette-49370911/"
   },
   {
     "store": "mueller",
@@ -4885,11 +4897,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/ecover-universalwaschmittel-hibiskus-jasmin-nachfuellung-IPN3023871/"
+    "url": "https://www.mueller.de/p/oral-b-aufsteckbuersten-io-sanfte-reinigung-kids-spiderman-PPN3162953/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/babymoov-babynahrungszubereiter-nutribaby-PPN3171241/"
+    "url": "https://www.mueller.de/p/ecover-universalwaschmittel-hibiskus-jasmin-nachfuellung-IPN3023871/"
   },
   {
     "store": "mueller",
@@ -4925,6 +4937,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/schmidt-spiele-packesel-580780/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/schmidt-spiele-kniffel-kids-877267/"
   },
   {
@@ -4934,10 +4950,6 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/pustefix-seifenblasen-nachfuellflasche-250-ml-168326/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-packesel-580780/"
   },
   {
     "store": "mueller",
@@ -4965,15 +4977,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-mensch-aergere-dich-nicht-kids-176726/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/schmidt-spiele-bingo-993148/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/schmidt-spiele-benjamin-bluemchen-leiterspiel-2001760/"
   },
   {
     "store": "mueller",
@@ -4982,6 +4986,14 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/schmidt-spiele-kreativ-kiste-strickliesel-105039/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/schmidt-spiele-benjamin-bluemchen-leiterspiel-2001760/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/schmidt-spiele-mensch-aergere-dich-nicht-kids-176726/"
   },
   {
     "store": "mueller",
@@ -5185,15 +5197,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/trendshop-kleiderbeutel-l-IPN2911845/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/wenko-vakuum-jumbo-cube-xxl-2461499/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/kela-korbset-alvaro-3-tlg-6450379778/"
+    "url": "https://www.mueller.de/p/umbra-kosmetik-organizer-glam-PPN2918834/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/umbra-bellwood-lazy-susan-drehbarer-organizer-IPN2929075/"
   },
   {
     "store": "mueller",
@@ -5245,23 +5257,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/max-molly-smart-id-halsband-leopard-pink-l-IPN2990679/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/trixie-giftkoeder-schutznetz-schwarz-m-l-hundezubehoer-2742542/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/trixie-hunde-pfeife-aus-kunststoff-mass-6-cm-2741031/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/trixie-latex-smiley-hantel-squeaker-19-cm-hunde-spielzeug-2741845/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/trixie-junior-schnuller-hundespielzeug-2748147/"
   },
   {
     "store": "mueller",
@@ -5269,11 +5265,27 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/max-molly-smart-id-halsband-leopard-pink-l-IPN2990679/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-hunde-pfeife-aus-kunststoff-mass-6-cm-2741031/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/trixie-giftkoeder-schutznetz-schwarz-xs-s-hundezubehoer-2742808/"
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-latex-smiley-hantel-squeaker-19-cm-hunde-spielzeug-2741845/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/trixie-baumwollgemisch-spieltau-37-cm-hunde-spielezug-2741229/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-junior-schnuller-hundespielzeug-2748147/"
   },
   {
     "store": "mueller",
@@ -5321,11 +5333,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/lana-grossa-sockenwolle-meilenweit-merino-extrafine-luna-4-fach-PPN3097698/"
+    "url": "https://www.mueller.de/p/lana-grossa-sockenwolle-meilenweit-uni-4-fach-5996526644/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/lana-grossa-sockenwolle-meilenweit-uni-4-fach-5996526644/"
+    "url": "https://www.mueller.de/p/woolly-hugs-beilaufgarn-paillette-PPN3203220/"
   },
   {
     "store": "mueller",
@@ -5341,15 +5353,15 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/prym-super-elastic-7-mm-weiss-77154/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/prym-saumvlies-mit-traegerpapier-zum-einbuegeln-38-mm-weiss-405394/"
   },
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/prym-professional-naeh-haushaltsschere-6-1-216-5-cm-76697/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/prym-massband-color-150-cm-73263/"
   },
   {
     "store": "mueller",
@@ -5369,7 +5381,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/a-summer-full-of-lies-PPN3205350/"
+    "url": "https://www.mueller.de/p/weil-wir-es-uns-versprochen-haben-PPN3163543/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/the-romance-rivalry-PPN3199432/"
   },
   {
     "store": "mueller",
@@ -5381,10 +5397,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/hold-me-in-summer-eine-berry-kissed-romance-PPN3180613/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/heilpflanzen-IPN3080220/"
   },
   {
@@ -5393,11 +5405,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/hausapotheke-aetherische-oele-schnelle-hilfe-IPN3077177/"
+    "url": "https://www.mueller.de/p/die-neue-anti-krebs-ernaehrung-wie-sie-das-krebs-gen-stoppen-587187/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/die-neue-anti-krebs-ernaehrung-wie-sie-das-krebs-gen-stoppen-587187/"
+    "url": "https://www.mueller.de/p/ganz-einfach-schmerzfrei-130-uebungen-gegen-die-haeufigsten-beschwerden-und-schmerzen-IPN3023226/"
   },
   {
     "store": "mueller",
@@ -5405,7 +5417,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/selbst-heilen-mit-kraeutern-IPN2981949/"
+    "url": "https://www.mueller.de/p/hausapotheke-aetherische-oele-schnelle-hilfe-IPN3077177/"
   },
   {
     "store": "mueller",
@@ -5421,11 +5433,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/dethlefsen-balk-tee-baerenholunder-rhabarber-IPN2983198/"
+    "url": "https://www.mueller.de/p/cha-cult-pyramidenbeutel-im-sachet-gruener-tee-IPN2983145/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/cha-cult-pyramidenbeutel-im-sachet-gruener-tee-IPN2983145/"
+    "url": "https://www.mueller.de/p/dethlefsen-balk-tee-baerenholunder-rhabarber-IPN2983198/"
   },
   {
     "store": "mueller",
@@ -5569,10 +5581,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/wenko-tischtuchklemmenn-4er-set-853799/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/finess-servietten-33x33cm-PPN3168445/"
   },
   {
@@ -5610,10 +5618,6 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/pelikan-zeichenblock-a3-sortiert-20-blatt-100g-qm-29368/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/boss-bottled-eau-de-toilette-natural-spray-52390975/"
   },
   {
     "store": "mueller",

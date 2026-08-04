@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-04T03:14:48.965Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-04T07:42:05.326Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -4690,7 +4690,6 @@
   {store:"ALDI Süd",storeId:"aldi_s",name:"Espresso Bio-Fairtrade 1 kg – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:13.95,newP:13.95,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Kaffeepads 140 g – Feine Kleinkuchen, 175 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.07,newP:17.07,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Kaffeepads 140 g – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.07,newP:17.07,disc:0,unit:""},
-  {store:"ALDI Süd",storeId:"aldi_s",name:"Nuss-Nougat-Creme 400 g – Feine Kleinkuchen, 175 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.98,newP:4.98,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Nuss-Nougat-Creme 400 g – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.98,newP:4.98,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Nougat Bits 750 g – Feine Kleinkuchen, 175 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.72,newP:3.72,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Nougat Bits 750 g – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.72,newP:3.72,disc:0,unit:""},
@@ -9931,3 +9930,19 @@
   {store:"Müller",storeId:"mueller",name:"Der Teufel trägt Prada 2  (4K Ultra HD) (+ Blu-ray) – Der Teufel trägt Prada 2  (4K Ultra HD) (+ Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Der Teufel trägt Prada 2 – Der Teufel trägt Prada 2",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Der Teufel trägt Prada 2 – Der Teufel trägt Prada 2",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"EUFAB Fahrradträger Amber III – EUFAB Fahrradträger Amber III",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:199,newP:199,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Sketchmarker 36 Farben – Sketchmarker 36 Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Multifunktionsleiter, max. Arbeitshöhe 3,52 m, aus Aluminium – Multifunktionsleiter, max. Arbeitshöhe 3,52 m, aus Aluminium",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Grappa Prosecco Riserva 40% Vol – Grappa Prosecco Riserva 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Gartenwagen-Set »GGW 250« – Gartenwagen-Set »GGW 250«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Chianti Riserva DOCG trocken, Rotwein 2022 – Chianti Riserva DOCG trocken, Rotwein 2022",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Stellenbosch Handcrafted Cabernet Sauvignon Merlot trocken, Rotwein 2024 – Stellenbosch Handcrafted Cabernet Sauvignon Merlot trocken, Rotwein 2024",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.77,newP:7.77,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Pinot Grigio Venetien DOC trocken, Weißwein 2025 – Pinot Grigio Venetien DOC trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.19,newP:3.19,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Mantuano Rum 40% Vol – Mantuano Rum 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.99,newP:22.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"TOM FORD Ombré Leather Eau de Parfum Travel Spray – TOM FORD Ombré Leather Eau de Parfum Travel Spray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39,newP:39,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Calvin Klein ck one Eau de Toilette – Calvin Klein ck one Eau de Toilette",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:24.95,newP:24.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Oral-B Aufsteckbürsten iO Sanfte Reinigung Kids Spiderman – Oral-B Aufsteckbürsten iO Sanfte Reinigung Kids Spiderman",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.95,newP:17.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"umbra Kosmetik Organizer Glam – umbra Kosmetik Organizer Glam",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"umbra Bellwood Lazy Susan drehbarer Organizer – umbra Bellwood Lazy Susan drehbarer Organizer",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Woolly Hugs Beilaufgarn Paillette – Woolly Hugs Beilaufgarn Paillette",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.95,newP:6.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Ganz einfach schmerzfrei - 130 Übungen gegen die häufigsten Beschwerden und Schmerzen – Ganz einfach schmerzfrei - 130 Übungen gegen die häufigsten Beschwerden und Schmerzen",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
