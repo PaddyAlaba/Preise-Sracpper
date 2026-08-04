@@ -3197,6 +3197,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-schmuck-organizer/p/4068134178602"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-domol-geschirr-reiniger-tabs-all-in-one-orange-boost/p/4068134137692"
   },
   {
@@ -3294,10 +3298,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-genuss-plus-kids-bio-smoothie-drops-himbeere-und-heidelbeere-mit-joghurt/p/4068134191724"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-diana-zur-loewen-perfume-mist-juicy-spell/p/3760104916931"
   },
   {
     "store": "rossmann",
@@ -3601,6 +3601,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-diana-zur-loewen-perfume-mist-juicy-spell/p/3760104916931"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-isana-pflegedusche-cream-care/p/4068134191519"
   },
   {
@@ -3729,6 +3733,14 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-lunchbag-mit-kuehlfunktion-zitronenmotiv/p/4068134179098"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-lunchbag-mit-kuehlfunktion-streifenmotiv/p/4068134179104"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-ideenwelt-6in1-multischneider/p/4068134178275"
   },
   {
@@ -3818,10 +3830,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-2er-set-silikon-fusssohlenpolster/p/4068134185235"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-gourmet-soup-royale-ergaenzungsfuttermittel-fuer-ausgewachsene-katzen-lachs/p/8445291848702"
   },
   {
     "store": "rossmann",
@@ -3997,6 +4005,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/tier-gourmet-mousse-mit-hochseefisch/p/8445290984180"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/gesundheit-ideenwelt-haltungstrainer-gr-lxl/p/4068134185181"
   },
   {
@@ -4090,18 +4102,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/make-up-catrice-invisible-cover-cushion-foundation-060n-lsf30/p/4059729629777"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-abib-collagen-gel-mask-heartleaf-jelly/p/8809864752313"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-abib-collagen-gel-mask-jericho-rose-jelly/p/8809864762299"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-abib-collagen-gel-mask-sedum-jelly/p/8809864762275"
   },
   {
     "store": "lidl",
@@ -4285,10 +4285,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/three-sixty-vodka-original-1-5-l-37-5-vol/p100405224"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/jaegermeister-kraeuterlikoer-1-75-l-flasche-mit-partypumpe-35-vol/p100400256"
   },
   {
@@ -4302,6 +4298,10 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/don-papa-alon-rum-basis-40-vol/p100399450"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/botucal-mantuano-rum-40-vol/p100356630"
   },
   {
     "store": "lidl",
@@ -4477,10 +4477,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-bast-handtasche/p100406200?shopLookId=900000411"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/esmara-men-herren-sabots/p100407339?shopLookId=900000422"
   },
   {
@@ -4641,7 +4637,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/botucal-mantuano-rum-40-vol/p100356630"
+    "url": "https://www.lidl.de/p/giulio-pasotti-pinot-grigio-venetien-doc-trocken-weisswein-2025/p100384364"
   },
   {
     "store": "lidl",
@@ -4753,15 +4749,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/rabanne-phantom-in-red-elixier-eau-de-parfum-nachfuellbar-PPN3159989/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/prada-paradoxe-radical-essence-le-parfum-nachfuellbar-PPN3121773/"
   },
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/rabanne-fame-in-love-elixier-eau-de-parfum-nachfuellbar-PPN3160053/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rabanne-phantom-in-red-elixier-eau-de-parfum-nachfuellbar-PPN3159989/"
   },
   {
     "store": "mueller",
