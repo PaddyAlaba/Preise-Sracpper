@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-04T15:14:20.825Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-04T18:59:06.189Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -231,6 +231,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Werther’s Original / Riesen – Original Sahnebonbons, 245 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.79,newP:1.79,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Milch-Schnitte – Milch-Schnitte",brand:"",emoji:"🥛",cat:"Sonstiges",oldP:3.29,newP:3.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Deospray – Deospray",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"Duschgel – Duschgel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.75,newP:3.75,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Kinder Country – Kinder Country",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.29,newP:3.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Raffaello – Raffaello",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.39,newP:4.39,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Giotto – Giotto",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.65,newP:3.65,disc:0,unit:""},
@@ -407,6 +408,7 @@
   {store:"ALDI Nord",storeId:"aldi",name:"Basissauce – Helle Soße, 84 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.69,newP:1.69,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Celebrations – Celebrations",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.49,newP:4.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Nutella – Nutella",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+  {store:"ALDI Nord",storeId:"aldi",name:"nimm2 Lachgummi Veggie – nimm2 Lachgummi Veggie",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.29,newP:1.29,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Knabbermix – Knabbermix",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fisherman’s Friend Mint – Fisherman’s Friend Mint",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Fisherman’s Friend Cherry – Fisherman’s Friend Cherry",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.95,newP:0.95,disc:0,unit:""},
@@ -553,7 +555,7 @@
   {store:"LIDL",storeId:"lidl",name:"Sandwich-Set / Obst-Set / Fleisch-und-Fisch-Set / Gemüse-Set – Sandwich-Set / Obst-Set / Fleisch-und-Fisch-Set / Gemüse-Set",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite – Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.99,newP:49.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Sandwich-Set / Obst-Set / Fleisch-und-Fisch-Set / Gemüse-Set – Sandwich-Set / Obst-Set / Fleisch-und-Fisch-Set / Gemüse-Set",brand:"",emoji:"🥩",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweatpullover – Kleinkinder Sweatpullover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kleinkinder Sweatpullover – Kleinkinder Sweatpullover",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Spiel-Küchenzubehör – Spiel-Küchenzubehör",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite – Holz-Küche, 3-fach höhenverstellbar, mit bespielbarer Rückseite",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39.99,newP:39.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Baby Strickjacke, mit Knopfleiste – Baby Strickjacke, mit Knopfleiste",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
@@ -6667,7 +6669,7 @@
 
                                 
         Wäscheparfüm Aprilfrisch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.5,newP:4.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -8059,7 +8061,7 @@
         feuchtes Toilettenpapier Deluxe Sensitive Pflege",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.11,newP:1.11,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.65,newP:2.65,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.06,newP:0.06,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:33.27,newP:33.27,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:35.09,newP:35.09,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"ISANA
     
 
@@ -8411,7 +8413,7 @@
 
                                 
         bare Focus Niacinamide Skin Tint Natural Light",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.19,newP:7.19,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.5,newP:4.5,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"wet n wild
     
 
@@ -9499,8 +9501,8 @@
   {store:"Müller",storeId:"mueller",name:"Mercedes-Benz Club Black Eau de Toilette – Mercedes-Benz Club Black Eau de Toilette",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:73.95,newP:73.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"MARBERT Glow Up Liquid Barrier Serum – MARBERT Glow Up Liquid Barrier Serum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.95,newP:14.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Prada Paradoxe Radical Essence Le Parfum Nachfüllbar – Prada Paradoxe Radical Essence Le Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:69.95,newP:69.95,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"Rabanne Fame In Love Elixier Eau de Parfum Nachfüllbar – Rabanne Fame In Love Elixier Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:49.95,newP:49.95,disc:0,unit:""},
-  {store:"Müller",storeId:"mueller",name:"Rabanne Phantom In Red Elixier Eau de Parfum Nachfüllbar – Rabanne Phantom In Red Elixier Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:138.95,newP:138.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Rabanne Fame In Love Elixier Eau de Parfum Nachfüllbar – Rabanne Fame In Love Elixier Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:100.95,newP:100.95,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Rabanne Phantom In Red Elixier Eau de Parfum Nachfüllbar – Rabanne Phantom In Red Elixier Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:54.95,newP:54.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"BURBERRY Goddess Amber Vanilla Eau de Parfum Intense Nachfüllbar – BURBERRY Goddess Amber Vanilla Eau de Parfum Intense Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:124,newP:124,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"DIESEL Only Desire Eau de Parfum – DIESEL Only Desire Eau de Parfum",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:58.95,newP:58.95,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"LeGer Signt Velvet Eau de Parfum Intense – LeGer Signt Velvet Eau de Parfum Intense",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.95,newP:16.95,disc:0,unit:""},
@@ -9550,7 +9552,7 @@
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Hülsenfrüchte 500 g, Berglinsen – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.9,newP:2.9,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Bio-Leinsamen 500 g, Leinsamen geschrotet – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.1,newP:3.1,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Hähnchen-Innenfilet XXL 800 g – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.24,newP:11.24,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.65,newP:2.65,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:35.09,newP:35.09,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"alouette
     
 
@@ -9956,3 +9958,6 @@
   {store:"LIDL",storeId:"lidl",name:"Holz-Outdoorküche – Holz-Outdoorküche",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:39.99,newP:39.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Mario + Rabbids - Sparks of Hope (CIAB) - Nintendo Switch – Mario + Rabbids - Sparks of Hope (CIAB) - Nintendo Switch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Darkest Dungeon 2 - Nintendo Switch – Darkest Dungeon 2 - Nintendo Switch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"2-in-1-Staubsauger, kabelgebunden – 2-in-1-Staubsauger, kabelgebunden",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Outdoorteppich, 80 x 150 cm – Outdoorteppich, 80 x 150 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Garten-Hängesessel – Garten-Hängesessel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:169,newP:169,disc:0,unit:""},

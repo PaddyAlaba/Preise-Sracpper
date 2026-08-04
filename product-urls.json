@@ -3613,19 +3613,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-estrid-starter-kit-fawn/p/7350113022318"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-wilkinson-sword-intuition-quattro-rasierklingen/p/4027800097128"
   },
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-bite-away-flex-heat-stichheiler/p/4260624040868"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-mikrostrom-face-lifer/p/4068134183170"
   },
   {
     "store": "rossmann",
@@ -3681,6 +3673,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-toilettenhocker/p/4068134178954"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-sanduhren-2min-5min-10m-3er--set/p/4068134184665"
   },
   {
@@ -3706,6 +3702,14 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-akupressur-halbrolle/p/4068134185075"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-snackbox-eckig/p/4068134182982"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-snackbox-rund/p/4068134182975"
   },
   {
     "store": "rossmann",
@@ -4121,10 +4125,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-sonnenschirm/p100400352"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-home-led-akku-tischleuchte/p11084368"
   },
   {
@@ -4138,6 +4138,10 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-home-tisch-dekostange/p11087020"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/livarno-home-sessel/p100392658"
   },
   {
     "store": "lidl",
@@ -4161,7 +4165,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-kleinkinder-sweatpullover/p100399766"
+    "url": "https://www.lidl.de/p/lupilu-baby-schlafoverall-2-stueck/p100398436"
   },
   {
     "store": "lidl",
@@ -4205,6 +4209,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/livarno-geflecht-klappsessel-valencia-2-stueck/p100400849"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/pepperts-kinder-jeansshorts-in-krempeloptik/p100374182"
   },
   {
@@ -4214,10 +4222,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/parkside-multifunktionsleiter-max-arbeitshoehe-3-52-m-aus-aluminium/p100389297"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-topcool-nackenstuetzkissen-50-x-36-cm/p100407209"
   },
   {
     "store": "lidl",
@@ -4313,15 +4317,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-hand-dampfreiniger-sdr-1050-d2/p100399048?shopLookId=900000437"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-akku-handstaubsauger/p100407210?shopLookId=900000437"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-fleckenentfernungsgeraet/p100407254?shopLookId=900000437"
+    "url": "https://www.lidl.de/p/silvercrest-2-in-1-staubsauger-kabelgebunden/p100395712?shopLookId=900000247"
   },
   {
     "store": "lidl",
@@ -4457,11 +4453,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-duschvorhang-180-x-200cm/p100407804?shopLookId=900000466"
+    "url": "https://www.lidl.de/p/livarno-outdoorteppich-80-x-150-cm/p100401082?shopLookId=900000328"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-einhebel-waschtischarmatur/p100407970?shopLookId=900000466"
+    "url": "https://www.lidl.de/p/livarno-garten-haengesessel/p100404472?shopLookId=900000328"
   },
   {
     "store": "lidl",
@@ -4521,6 +4517,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/lupilu-kleinkinder-sweatpullover/p100399766?shopLookId=900000233"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-holzspielbogen/p100408155?shopLookId=900000471"
   },
   {
@@ -4545,7 +4545,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-holz-outdoorkueche/p100400057"
+    "url": "https://www.lidl.de/p/playtive-tipi-mit-rutsche-aus-echtholz/p100372872"
   },
   {
     "store": "lidl",
@@ -4638,10 +4638,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/ibero-de-paniza-carinena-dop-trocken-rotwein-2019/p100352763"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/giulio-pasotti-pinot-grigio-venetien-doc-trocken-weisswein-2025/p100384364"
   },
   {
     "store": "lidl",
@@ -4777,6 +4773,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/secret-du-sollst-mich-fuerchten-PPN3197596/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/die-loewenmutter-PPN3180640/"
   },
   {
@@ -4790,10 +4790,6 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/das-kalendermaedchen-PPN3163389/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/00-laschet-PPN3197333/"
   },
   {
     "store": "mueller",
@@ -5277,6 +5273,10 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-baumwollgemisch-spieltau-37-cm-hunde-spielezug-2741229/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/trixie-giftkoeder-schutznetz-schwarz-m-l-hundezubehoer-2742542/"
   },
   {
@@ -5306,10 +5306,6 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/trixie-latex-smiley-hantel-squeaker-19-cm-hunde-spielzeug-2741845/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/trixie-baumwollgemisch-spieltau-37-cm-hunde-spielezug-2741229/"
   },
   {
     "store": "mueller",
