@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-03T22:15:53.731Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-04T03:14:48.965Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -1585,7 +1585,7 @@
     
 
                                 
-        Katzenstreu Original 20 Liter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
+        Katzenstreu Original 20 Liter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Cat's Best
     
 
@@ -1594,7 +1594,7 @@
     
 
                                 
-        Katzenstreu Original 30 Liter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:21.99,newP:21.99,disc:0,unit:""},
+        Katzenstreu Original 30 Liter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:17.59,newP:17.59,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"facelle diskret
     
 
@@ -1657,7 +1657,7 @@
     
 
                                 
-        Wäscheparfüm Pfingstrose Hibiskusblüte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.79,newP:4.79,disc:0,unit:""},
+        Wäscheparfüm Pfingstrose Hibiskusblüte",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lenor
     
 
@@ -1666,7 +1666,7 @@
     
 
                                 
-        Wäscheparfüm Unstoppables Duft von Ariel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.99,newP:3.99,disc:0,unit:""},
+        Wäscheparfüm Unstoppables Duft von Ariel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"TENA
     
 
@@ -6667,15 +6667,7 @@
 
                                 
         Wäscheparfüm Aprilfrisch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.49,newP:3.49,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Doonails
-    
-
-                                
-        Soft Gel Press Ons Short Square Rose Red – Doonails
-    
-
-                                
-        Soft Gel Press Ons Short Square Rose Red",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7,newP:7,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -7550,7 +7542,7 @@
   {store:"LIDL",storeId:"lidl",name:"Herren Sweatdenim-Bermudas – Herren Sweatdenim-Bermudas",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Damen Tunikakleid – Damen Tunikakleid",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Niedriglehner-Polsterauflage »Houston« – Niedriglehner-Polsterauflage »Houston«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
-  {store:"LIDL",storeId:"lidl",name:"Herren Cargo-Bermudas – Herren Cargo-Bermudas",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Cargo-Bermudas – Herren Cargo-Bermudas",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Peated Irish Single Malt Whiskey 40% Vol – Peated Irish Single Malt Whiskey 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Herzschlag der Liebe – Herzschlag der Liebe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
   {store:"Müller",storeId:"mueller",name:"Yves Saint Laurent Black Opium Pink Glaze Eau de Parfum Nachfüllbar – Yves Saint Laurent Black Opium Pink Glaze Eau de Parfum Nachfüllbar",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:111.95,newP:111.95,disc:0,unit:""},
@@ -8067,7 +8059,7 @@
         feuchtes Toilettenpapier Deluxe Sensitive Pflege",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.11,newP:1.11,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.65,newP:2.65,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.06,newP:0.06,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.06,newP:0.06,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:33.27,newP:33.27,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"ISANA
     
 
@@ -9760,3 +9752,182 @@
 
                                 
         3D-Schrittzähler mit Armband schwarz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:6.99,newP:6.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons On Fire Short Round – Doonails
+    
+
+                                
+        Press Ons On Fire Short Round",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Marry Me Short Square Soft Gel Press Ons – Doonails
+    
+
+                                
+        Marry Me Short Square Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Cat's Best
+    
+
+                                
+        Smart Pellets 20 Liter – Cat's Best
+    
+
+                                
+        Smart Pellets 20 Liter",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Catrice
+    
+
+                                
+        Glow Blush Drops 020 Barely Rose – Catrice
+    
+
+                                
+        Glow Blush Drops 020 Barely Rose",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.59,newP:3.59,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Catrice
+    
+
+                                
+        Glow Blush Drops 010 Coral Touch – Catrice
+    
+
+                                
+        Glow Blush Drops 010 Coral Touch",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:3.59,newP:3.59,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Pelikan
+    
+
+                                
+        Tintenroller Pina Colada Edition – Pelikan
+    
+
+                                
+        Tintenroller Pina Colada Edition",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.99,newP:7.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Hallux Valgus Schlaufe – IDEENWELT
+    
+
+                                
+        Hallux Valgus Schlaufe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Finger- & Zehenschutz – IDEENWELT
+    
+
+                                
+        Finger- & Zehenschutz",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Daumenbandage – IDEENWELT
+    
+
+                                
+        Daumenbandage",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        2er Set Silikon Fußsohlenpolster – IDEENWELT
+    
+
+                                
+        2er Set Silikon Fußsohlenpolster",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"wet n wild
+    
+
+                                
+        bare Focus Niacinamide Skin Tint Cream Beige – wet n wild
+    
+
+                                
+        bare Focus Niacinamide Skin Tint Cream Beige",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.19,newP:7.19,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Daumenbandage – IDEENWELT
+    
+
+                                
+        Daumenbandage",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Fingerbandage – IDEENWELT
+    
+
+                                
+        Fingerbandage",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Hallux Valgus Schlaufe – IDEENWELT
+    
+
+                                
+        Hallux Valgus Schlaufe",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Catrice
+    
+
+                                
+        Invisible Cover Cushion Foundation 021W LSF30 – Catrice
+    
+
+                                
+        Invisible Cover Cushion Foundation 021W LSF30",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.16,newP:7.16,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Haltungstrainer Gr. L/XL – IDEENWELT
+    
+
+                                
+        Haltungstrainer Gr. L/XL",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Seamless Bustier Gr. L grau – IDEENWELT
+    
+
+                                
+        Seamless Bustier Gr. L grau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"IDEENWELT
+    
+
+                                
+        Seamless Bustier Gr. M grau – IDEENWELT
+    
+
+                                
+        Seamless Bustier Gr. M grau",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:8.99,newP:8.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"wet n wild
+    
+
+                                
+        Niacinamide Skin Tint Medium Beige – wet n wild
+    
+
+                                
+        Niacinamide Skin Tint Medium Beige",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.19,newP:7.19,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Slow Juicer »SSJBK 300 B3« – Slow Juicer »SSJBK 300 B3«",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:65.99,newP:65.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Sabots – Herren Sabots",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Musselin-Shorts – Herren Musselin-Shorts",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Herren Musselin-Freizeithemd – Herren Musselin-Freizeithemd",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:4.99,newP:4.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"LEGO NINJAGO 71864 Kais und Coles Kombi-Flitzer, Bauset mit 3 Minifiguren – LEGO NINJAGO 71864 Kais und Coles Kombi-Flitzer, Bauset mit 3 Minifiguren",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:19.99,newP:19.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Der Teufel trägt Prada 2  (4K Ultra HD) (+ Blu-ray) – Der Teufel trägt Prada 2  (4K Ultra HD) (+ Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Der Teufel trägt Prada 2 – Der Teufel trägt Prada 2",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Der Teufel trägt Prada 2 – Der Teufel trägt Prada 2",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:14.99,newP:14.99,disc:0,unit:""},
