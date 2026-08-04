@@ -1,1493 +1,5 @@
 [
   {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/berner-wuerstchen-6431.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/putensteaks-1001893.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/grill-und-pfannenkaese-1031737.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/rosati-spritz-alkoholfrei-1041428.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/rosati-spritz-1037886.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sonnenfluid-6353.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sonnenmilch-kids-1031374.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/grillholzkohle-briketts-2850.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/iso-light-1026148.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruechte-beeren-7008.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sprizz-nektarine-und-peach-1041426.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sprizz-himbeere-und-limette-1041519.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cashew-erdnuss-mix-3675.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vinho-verde-doc-1271.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/classic-mild-1031897.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gold-entkoffeiniert-1031896.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gold-1031895.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/antipasti-creme-1538.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/orangen-nektar-1013291.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaffeekapseln-espresso-1029424.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaffeekapseln-lungo-1029423.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/espresso-classico-1029584.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/caffe-crema-und-aroma-1029443.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/espresso-cremoso-1029445.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaffeepads-classic-1029446.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaffeepads-mild-1029447.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bio-fairtrade-caffe-crema-1029566.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mahlkaffee-classic-1029563.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaffeepads-crema-1029561.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaffeepads-decaf-1029560.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bio-kaffee-fairtrade-1029559.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/unser-bester-1029556.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gold-entkoffeiniert-1029545.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mahlkaffee-mild-1029442.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mahlkaffee-gold-1029440.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sonnenmilch-lsf-50-1022927.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sonnenmilch-lsf-30-1022742.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schinken-bacon-streifen-1010476.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/hot-dogs-1019258.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/wiener-wuerstchen-1021441.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/delikatess-schinkenwuerstchen-1037982.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/katenschinken-gewuerfelt-1038109.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/caffe-gustoso-1029575.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gourmet-rohschinken-gewuerfelt-1038110.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schnitzel-2711.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/geniesser-salami-4561.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/magnesium-calcium-3097.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/delikatess-streichwurst-1021593.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schokoriegel-3584.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gelateria-1039773.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cashews-3612.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bio-honig-1034090.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/caffe-crema-dolce-1029567.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/chocolat-amandes-noisettes-1022389.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gefluegelsalami-1010459.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/skyr-drink-1042630.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-fruchtjoghurt-1039023.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaesesnack-1039098.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/waffeln-260.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/milk-und-crisp-1039484.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mango-sticky-rice-1042994.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/pizza-ariosa-1038636.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruity-sticks-1039771.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sour-bites-1039764.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gefriergetrocknete-fruechte-1030327.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/elektrolyte-1037777.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-skyr-1040956.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bio-shot-1022262.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/stieleis-1039767.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vitaminwasser-4991.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-pudding-1042794.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/rohrreiniger-gel-1033042.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/allesreiniger-1033060.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/frischhaltefolie-1035882.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/scheuerschwaemme-1036296.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/duft-muellbeutel-1036089.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/haushaltstuecher-1036293.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/haarspray-haarlack-1037526.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fleischsalat-1038104.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schmand-1029912.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/aperitivo-spritz-1039622.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/professional-conditioner-1031798.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-pasta-1042559.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/caffe-crema-intenso-1042504.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fischfrikadelle-backfisch-1041924.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/weisse-riesenbohnen-1041630.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-salametti-1041389.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/protein-nuss-mix-1041174.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/laendertee-1041038.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/handseife-1040914.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/chicken-stripes-1040890.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sekt-00-prozent-1040883.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/blaetterteiggebaeck-1040827.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/prima-donna-1040530.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaesescheiben-mit-gewuerzen-1040529.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/helles-1040137.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/premium-eisbecher-1039774.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruchtgummi-1039638.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/joghurterzeugnis-1039619.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cabernet-sauvignon-pays-doc-igp-1039591.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-pudding-1038370.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/geschirrspueltabs-classic-1038302.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/geschirrspueltabs-all-in-one-1038301.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/geschirrspuelmittel-1038297.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/family-cappuccino-1038139.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/spray-conditioner-1037644.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bodycream-1037397.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/family-cappuccino-schoko-1037301.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/swirly-1036595.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/snack-bunnys-1036570.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/protein-coffee-1035091.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-erdnussriegel-1034928.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/milch-maeuse-eis-1034428.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/brausetabletten-1034330.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/magnesium-calcium-brausetabletten-1034328.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/reiniger-1033039.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cremissimo-1033022.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kartoffelchips-1001624.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/asiatisches-nudelgericht-1000644.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/knuspermuesli-klassik-98720000001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/natives-olivenoel-extra-860.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/rapsoel-801.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/dessert-vanillegeschmack-65160000001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kraeuterbutter-baguette-64810000001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/handcreme-urea-5-prozent-60860000001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vollwaschmittel-fluessig-5037.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mineralwasser-medium-mit-kohlensaeure-482.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/weinsauerkraut-4342.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/edel-bitter-schokolade-3962.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/premium-schokolade-edel-vollmilch-39570000001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mineralwasser-naturell-still-15l-365.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kalifornische-pistazien-geroestet-und-gesalzen-36090000002.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mineralwasser-classic-mit-kohlensaeure-15l-350.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vollwaschmittel-2542.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/essigreiniger-2535.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/jodiertes-speisesalz-2094.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vegane-bio-streichcreme-15190000001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/aufback-broetchen-krustenspitz-11590000001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sonnenspray-schutz-und-pflege-1040493.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/haarspray-fuer-ultra-starken-halt-10375260001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/backpapier-zuschnitte-1035964.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mizellenwasser-10303200001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/high-protein-riegel-brownie-geschmack-10258120001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bio-landbroetchen-kernig-10182360001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/handcreme-olive-10172220001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bio-tofu-geraeuchert-10087780001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/feuchtigkeitsfluid-energykick-10086520001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/wc-reiniger-zitrone-10062530001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/eco-spuelmittel-aloe-vera-duft-10062510001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/damenbinden-ultraduenn-normal-10050730001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/slipeinlagen-normal-10033780001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/wattestaebchen-1002006.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/knoppers-9386.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/rahm-spinat-9275.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/knoppers-riegel-9073.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/pom-baer-8937.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schlemmerfilet-a-la-bordelaise-8742.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/butterkeks-8665.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/roll-on-deo-8401.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/salatcreme-840.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/spuelung-shampoo-834.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/paradiescreme-8308.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/original-pudding-sosse-8068.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/eis-7857.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/backfisch-staebchen-fischstaebchen-7854.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/joghurt-mit-der-ecke-7824.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/frischkaesezubereitung-7589.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/medium-7308.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/stieleis-604.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vitalis-muesli-5986.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/deo-spray-5632.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/dusche-5607.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sahne-joghurt-5599.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/weizen-broetchen-5227.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/konfekt-5176.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/muesliriegel-5045.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/wuerfelzucker-503.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/puderzucker-502.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/raffinade-zucker-501.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/zahncreme-4908.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/creme-und-soft-4673.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/milchreis-4475.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fanta-sprite-mezzo-mix-4365.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/juicy-4182.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/light-zero-zero-koffein-4172.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/original-taste-4039.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/nutella-4012.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/merci-3967.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/nimm2-3926.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/party-spass-39060000001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/party-spass-3906.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/joy-mixx-3849.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/nimm2-lachgummi-3818.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-pingui-3723.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/werthers-original-riesen-3720.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/milch-schnitte-3715.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/deospray-3547.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/duschgel-3542.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-country-3519.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/raffaello-3513.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/giotto-3502.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/duplo-3399.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/finesse-3208.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-riegel-3124.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/yogurette-3041.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/nimm2-lachgummi-2464.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/feuchtfutter-2343.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/pils-2014.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/milchreis-1941.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/original-taste-zero-sugar-183.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/die-ofenfrische-salami-1797.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/ristorante-pizza-tonno-1789.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/ristorante-pizza-salame-1782.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/konfituere-extra-1602.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/body-milk-lotion-1349.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/piccolinis-salami-1285.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/blend-a-dent-super-haftcreme-1186.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/ultra-binden-1043612.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/antischuppenshampoo-1041396.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bonbons-1039726.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/toffee-sortiment-1039725.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/toffifee-1038522.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fanta-exotic-1038350.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/tic-tac-two-1038335.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schokoriegel-1038121.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/minis-1037984.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/energydrink-pink-edtion-sugarfree-1037930.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/tomato-ketchup-1037770.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/haferdrink-1037471.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cremissimo-vanille-1037311.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/power-gel-rohrfrei-1036565.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/waschpulver-1036511.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/matador-dark-mix-1036485.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/tropi-frutti-phantasia-1036484.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/color-rado-1036483.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/goldbaeren-1036482.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/weichspueler-1036363.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/weichspueler-aprilfrisch-1036362.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/extrar-professional-white-1035870.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vegane-pfannenartikel-1034765.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vegane-spicker-1034763.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/tauschzylinder-a-quick-connect-1034592.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/caps-tabs-1033973.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/feinwaschmittel-1033971.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/lust-auf-kuchen-1033569.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/felix-geschmacksvielfalt-in-gelee-1033243.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/original-zero-zucker-1033031.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/knoppers-goodies-1032982.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cerealien-1032934.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/magnum-stieleis-1032070.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cremissimo-1032048.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kiddies-big-box-1031992.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruchtbuttermilch-1031190.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kalinka-kefir-ayran-1030495.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/muellermilch-1030494.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruit-1030066.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/zahncreme-xxl-1028927.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fluessigwaschmittel-1028822.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/all-in-1-pods-1028821.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mundspuelung-1028383.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/extra-fresh-1027795.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/die-ofenfrische-vier-kaese-1026736.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/duschgel-1026571.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/zahncreme-1026229.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/energy-drink-sea-blue-edition-1026196.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/knoppers-riegel-1025905.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/nicnacs-xl-1025602.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/eisriegel-1025501.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaugummi-1025428.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bluetenzarte-haferflocken-1025364.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/erdnusslocken-1025363.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kids-family-mix-1024900.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/one-bifensis-trockenfutter-1024833.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/energy-drink-1024624.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/energy-drink-1024623.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruchtgummi-1024577.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bonbons-1023822.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schmelzkaesezubereitung-1022990.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/ristorante-pizza-pepperoni-salame-1022982.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/brunch-1022872.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/vegane-falafel-gemuesebaellchen-1022809.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/scheibenkaese-1022666.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaugummi-1022205.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/tortillas-1022091.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/chipsfrisch-1022089.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/chipsfrisch-1022088.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kraft-aktiv-duo-1021898.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/original-1021584.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/original-1021583.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/pico-balla-1021429.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fertiggericht-1020844.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/merci-lovelies-1020823.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/toffifee-white-chocolate-1020496.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/pringles-1019542.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/energydrink-white-edition-1019280.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gifflar-zimtschnecken-1018849.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/tic-tac-1018475.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/total-zahnpasta-1018086.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/nutella-biscuits-1017675.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sahne-heringsfilets-1017223.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/basissauce-1016608.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/aufsteckbuersten-1016415.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/paroli-1015331.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruechte-kraeutertee-1015288.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kroenung-1015157.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/hanuta-1014656.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/hoch-tief-zahnbuerste-1013867.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/alkoholfrei-weiss-1013583.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/golden-longs-1013389.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/pesto-10130820001.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/pesto-1013082.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/dicke-sauerlaender-bockwurst-1012693.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/junior-1012537.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/frischkaesezubereitung-1011877.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/filegro-ofen-backfisch-1011281.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaesescheiben-1011062.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-bueno-1010094.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mint-1009957.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-schokobons-1009937.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/haarspray-haarlack-1009774.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/grand-dessert-1009614.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/backmischung-1009386.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/handgeschirrspuelmittel-1009050.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/joghurt-mit-der-ecke-1008998.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bad-reichenhaller-alpen-jodsalz-1008634.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/bad-reichenhaller-alpen-salz-1008633.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fix-1008604.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fix-1008603.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fix-1008602.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/beilagensalat-1007854.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/basissauce-1007174.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/celebrations-1007139.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/nutella-1007037.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/nimm2-lachgummi-veggie-1006867.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/knabbermix-1006544.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fishermans-friend-mint-1006357.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fishermans-friend-cherry-1006356.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/salatkroenung-1006166.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/feinschmeckersauce-1006162.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/feinschmeckersuppe-1006159.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mr-tom-1006121.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schlemmersauce-1006097.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/monte-1006088.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/wahre-schaetze-shampoo-1005878.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-cards-1005860.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/original-1005847.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-joy-1005685.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-bueno-1005675.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/almzeit-bavaria-blu-1005530.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/schokoriegel-1005463.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/naturelle-1005297.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kinder-choco-fresh-1004949.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/energy-drink-classic-1004898.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kaugummis-1004517.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/shampoo-1004217.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gefluegel-fleischwurst-1004153.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/almighurt-1003944.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cremefine-1003557.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/eistee-1003482.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sekt-halbtrocken-1003367.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/sekt-trocken-1003366.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/kekse-1003088.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/anti-falten-experte-1003011.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/anti-transpirant-deospray-1002711.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/rolle-1002548.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/frischkaesespezialitaet-1002485.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/prinzenrolle-1001828.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/franzoesischer-weichkaese-1001526.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mini-1000865.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/energy-drink-sugarfree-1000521.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/backzutat-1000469.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/slipeinlagen-1000271.html"
-  },
-  {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/bbq-grillkaese-150-g-natur-000000000655809001"
   },
@@ -1633,6 +145,10 @@
   },
   {
     "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/no-brand-zwetschgen-im-henkelkorb-lose-000000000000229426"
+  },
+  {
+    "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/no-brand-mini-wassermelone-lose-000000000000229919"
   },
   {
@@ -1646,6 +162,14 @@
   {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/no-brand-trauben-hell-dunkel-kernlos-lose-000000000000230685"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/bestes-aus-der-region-bio-zucchini-500-g-000000000000270230"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/no-brand-trauben-hell-dunkel-kernlos-lose-000000000000450083"
   },
   {
     "store": "aldi_s",
@@ -1706,10 +230,6 @@
   {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/bbq-laugenbaguette-mit-kraeuterbutter-175-g-000000000000211300"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/golden-seafood-regenbogenforellen-1-035-kg-000000000000263361"
   },
   {
     "store": "aldi_s",
@@ -3241,11 +1761,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-isana-kids-dusche-lemon-glitzer/p/4068134176462"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-reise-duo-set-pearl/p/7350113022141"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-estrid-reise-duo-set-pearl/p/7350113022141"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-isana-kids-dusche-lemon-glitzer/p/4068134176462"
   },
   {
     "store": "rossmann",
@@ -4105,6 +2625,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/livarno-sonnenschirm/p100400352"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-home-led-akku-tischleuchte/p11084368"
   },
   {
@@ -4118,10 +2642,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-home-tisch-dekostange/p11087020"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-home-sessel/p100392658"
   },
   {
     "store": "lidl",
@@ -4173,6 +2693,22 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/nike-herren-t-shirt-park-vii-trikot-mit-mesh-einsaetzen/p100377708"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/john-cotton-kissen-doppelpack-super-soft/p100389263"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-damen-musselin-umstandshose/p100405703"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/lupilu-holz-wasserspieltische/p100401084"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-geflecht-klappsessel-valencia-2-stueck/p100400849"
   },
   {
@@ -4213,11 +2749,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-kajak-5-luftkammern-system/p100347971"
+    "url": "https://www.lidl.de/p/livarno-home-alu-klappsessel-houston-weiss-2-stueck/p100385905"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/livarno-home-alu-klappsessel-houston-weiss-2-stueck/p100385905"
+    "url": "https://www.lidl.de/p/livarno-relaxsessel-polsterauflage-valencia-miami/p100400690"
   },
   {
     "store": "lidl",
@@ -4253,6 +2789,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/bumbu-the-original-rum-basis-40-vol/p100325238"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/jaegermeister-kraeuterlikoer-1-75-l-flasche-mit-partypumpe-35-vol/p100400256"
   },
   {
@@ -4262,10 +2802,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/fireball-likoer-mit-zimt-und-whiskygeschmack-33-vol/p100216421"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/don-papa-alon-rum-basis-40-vol/p100399450"
   },
   {
     "store": "lidl",
@@ -4433,11 +2969,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-handgepaeck-rucksack/p100400314"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-koffer-hardcase-xl-90-l/p100399607"
+    "url": "https://www.lidl.de/p/esmara-koffer-hardcase-xl-90-l/p100399607?shopLookId=900000271"
   },
   {
     "store": "lidl",
@@ -4481,6 +3013,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-handgepaeck-rucksack/p100400314?shopLookId=900000271"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-baby-reisebett/p100399837"
   },
   {
@@ -4489,15 +3025,15 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/lupilu-holzspielbogen/p100408155?shopLookId=900000471"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-spiel-kuechenzubehoer/p100394107?shopLookId=900000258"
   },
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/lupilu-holz-kueche-3-fach-hoehenverstellbar-mit-bespielbarer-rueckseite/p100395556?shopLookId=900000258"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/lupilu-baby-strickjacke-mit-knopfleiste/p100399042?shopLookId=900000234"
   },
   {
     "store": "lidl",
@@ -4549,10 +3085,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/cepa-lebrel-rioja-crianza-doca-trocken-rotwein-2021/p100197448"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/grauburgunder-baden-qba-trocken-weisswein-2025/p100384336"
   },
   {
@@ -4570,6 +3102,10 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/silvaner-kabinett-bocksbeutel-franken-qba-trocken-weisswein-2024/p100364696"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/cepa-lebrel-rioja-crianza-doca-trocken-rotwein-2021/p100197448"
   },
   {
     "store": "lidl",
@@ -4609,7 +3145,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/giulio-pasotti-pinot-grigio-venetien-doc-trocken-weisswein-2025/p100384364"
+    "url": "https://www.lidl.de/p/don-papa-alon-rum-basis-40-vol/p100399450"
   },
   {
     "store": "lidl",
@@ -4624,8 +3160,8 @@
     "url": "https://www.lidl.de/p/planteray-barbados-rum-xo-20th-anniversary-40-vol/p100245052"
   },
   {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/old-st-croix-non-plus-ultra-black-edition-rum-basis-mit-geschenkbox-42-vol/p100398568"
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/gillette-mach3-rasierklingen-2410830/"
   },
   {
     "store": "mueller",
@@ -4681,10 +3217,6 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/gillette-mach3-rasierklingen-2410830/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/perwoll-renew-color-waschmittel-IPN2970689/"
   },
   {
@@ -4725,15 +3257,15 @@
   },
   {
     "store": "mueller",
+    "url": "https://www.mueller.de/p/rabanne-phantom-in-red-elixier-eau-de-parfum-nachfuellbar-PPN3159989/"
+  },
+  {
+    "store": "mueller",
     "url": "https://www.mueller.de/p/prada-paradoxe-radical-essence-le-parfum-nachfuellbar-PPN3121773/"
   },
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/rabanne-fame-in-love-elixier-eau-de-parfum-nachfuellbar-PPN3160053/"
-  },
-  {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/rabanne-phantom-in-red-elixier-eau-de-parfum-nachfuellbar-PPN3159989/"
   },
   {
     "store": "mueller",
