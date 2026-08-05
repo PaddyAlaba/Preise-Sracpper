@@ -1,4 +1,4 @@
-// Automatisch erzeugt aus markt-produkte.json am 2026-08-04T22:24:49.566Z
+// Automatisch erzeugt aus markt-produkte.json am 2026-08-05T03:12:10.618Z
 // Manuell in RAW_OFFERS (App.jsx) einfügen – Kategorie/Emoji ggf. anpassen.
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Alter Tiroler, 180 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
   {store:"ALDI Nord",storeId:"aldi",name:"Österreichische Käsespezialität – Tiroler Bergzirler, 200 g",brand:"",emoji:"🧀",cat:"Sonstiges",oldP:2.49,newP:2.49,disc:0,unit:""},
@@ -4754,6 +4754,7 @@
   {store:"ALDI Süd",storeId:"aldi_s",name:"RIVER Cola Classic 1,5 l – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.43,newP:0.43,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Cola Zero 330 ml – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.18,newP:1.18,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Cola 330 ml – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.18,newP:1.18,disc:0,unit:""},
+  {store:"ALDI Süd",storeId:"aldi_s",name:"Cola Light 1,25 l – Feine Kleinkuchen, 175 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.27,newP:1.27,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Cola Light 1,25 l – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.27,newP:1.27,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Cola Zero 1,25 l – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.27,newP:1.27,disc:0,unit:""},
   {store:"ALDI Süd",storeId:"aldi_s",name:"Cola Koffeinfrei 1,25 l – Gouda Scheiben, 400 g",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.27,newP:1.27,disc:0,unit:""},
@@ -7368,7 +7369,7 @@
     
 
                                 
-        Magisches Serum Fiji",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.99,newP:5.99,disc:0,unit:""},
+        Magisches Serum Fiji",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:5.49,newP:5.49,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Lenor
     
 
@@ -7443,7 +7444,7 @@
 
                                 
         Jetset Extra Short Square Soft Gel Press Ons",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:99.8,newP:99.8,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Make-up in allen Formen und Farben – Make-up in allen Formen und Farben",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1,newP:1,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Doonails
     
 
@@ -8062,7 +8063,7 @@
 
                                 
         feuchtes Toilettenpapier Deluxe Sensitive Pflege",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:1.11,newP:1.11,disc:0,unit:""},
-  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.65,newP:2.65,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.18,newP:7.18,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:0.06,newP:0.06,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"Haushalt – Haushalt",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:35.09,newP:35.09,disc:0,unit:""},
   {store:"Rossmann",storeId:"rossmann",name:"ISANA
@@ -9965,3 +9966,32 @@
   {store:"LIDL",storeId:"lidl",name:"2-in-1-Staubsauger, kabelgebunden – 2-in-1-Staubsauger, kabelgebunden",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Outdoorteppich, 80 x 150 cm – Outdoorteppich, 80 x 150 cm",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:2.99,newP:2.99,disc:0,unit:""},
   {store:"LIDL",storeId:"lidl",name:"Garten-Hängesessel – Garten-Hängesessel",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:169,newP:169,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"Doonails
+    
+
+                                
+        Press Ons Cute Cucumber Short Square – Doonails
+    
+
+                                
+        Press Ons Cute Cucumber Short Square",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:15.99,newP:15.99,disc:0,unit:""},
+  {store:"Rossmann",storeId:"rossmann",name:"wet n wild
+    
+
+                                
+        bare Focus Niacinamide Skin Tint Light Medium Sand – wet n wild
+    
+
+                                
+        bare Focus Niacinamide Skin Tint Light Medium Sand",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.19,newP:7.19,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Legacy Highland Single Malt Scotch Whisky 40% Vol – Legacy Highland Single Malt Scotch Whisky 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:16.99,newP:16.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Kräuterlikör 40% Vol – Kräuterlikör 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Pastis 40% Vol – Pastis 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:10.99,newP:10.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Thermogläser – Thermogläser",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:11.99,newP:11.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Primitivo Puglia IGT trocken 3-l-Bag-in-Box, Rotwein – Primitivo Puglia IGT trocken 3-l-Bag-in-Box, Rotwein",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:7.49,newP:7.49,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Riesling QbA 3-l-Bag-in-Box trocken, Weißwein 2025 – Riesling QbA 3-l-Bag-in-Box trocken, Weißwein 2025",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:9.99,newP:9.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Baroko (Rum-Basis) 40% Vol – Baroko (Rum-Basis) 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:29.99,newP:29.99,disc:0,unit:""},
+  {store:"LIDL",storeId:"lidl",name:"Rum Añejo 7 Jahre 40% Vol – Rum Añejo 7 Jahre 40% Vol",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:21.99,newP:21.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Budapest (4K-UHD+Blu-ray) – Budapest (4K-UHD+Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:32.99,newP:32.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Budapest (Blu-ray) – Budapest (Blu-ray)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:27.99,newP:27.99,disc:0,unit:""},
+  {store:"Müller",storeId:"mueller",name:"Budapest (DVD) – Budapest (DVD)",brand:"",emoji:"🛒",cat:"Sonstiges",oldP:22.99,newP:22.99,disc:0,unit:""},
