@@ -1,180 +1,80 @@
-# .github/workflows/scrape.yml
-# ─────────────────────────────────────────────────────────────────────
-# Führt den Markt-Scraper (alle in stores.config.js konfigurierten
-# Märkte) automatisch nach Zeitplan aus (kostenlos über GitHub Actions)
-# und speichert das Ergebnis direkt im Repository. FoCoSm kann die Datei
-# danach per fetch() von raw.githubusercontent.com laden – siehe
-# README.md, Abschnitt "In FoCoSm einbinden".
-#
-# WANN ES LÄUFT:
-#   - automatisch jeden Tag um 5:00 Uhr UTC (siehe "cron" unten)
-#   - zusätzlich jederzeit manuell über den "Run workflow"-Button im
-#     GitHub-Reiter "Actions" (wegen "workflow_dispatch")
-#
-# WICHTIG: Bei einem PRIVATEN Repository verbraucht jeder Lauf einen Teil
-# deiner kostenlosen 2.000 Minuten/Monat. Bei einem ÖFFENTLICHEN Repository
-# ist die Nutzung unbegrenzt kostenlos. Für dieses Projekt (öffentliche
-# Angebotsdaten, keine geheimen Inhalte) spricht nichts gegen "public".
-# ─────────────────────────────────────────────────────────────────────
-name: Markt-Preise auslesen (alle Ketten)
+name: Preise scrapen
 
+# Läuft zeitgesteuert + manuell auslösbar.
+# WICHTIG: Läuft auf ubuntu-latest (Linux) – verbraucht in einem ÖFFENTLICHEN
+# Repo keine kostenpflichtigen Actions-Minuten.
 on:
   schedule:
-    # ⚠️ VORÜBERGEHEND auf alle 4 Stunden gestellt, damit der Produkt-Katalog
-    # (aktuell 138 Produkte, 50 pro Lauf) noch heute vollständig einmal
-    # ausgelesen wird. Sobald das erledigt ist, bitte auf den normalen
-    # Tagesrhythmus zurückstellen – Supermarkt-Preise ändern sich nicht
-    # mehrmals täglich, und häufigere Läufe wären unnötige Serverlast.
-    # Zum Zurückstellen: Zeile unten durch die auskommentierte Zeile darunter
-    # ersetzen (oder einfach die Uhrzeit nach Bedarf anpassen).
-    - cron: "0 */4 * * *"   # alle 4 Stunden (0:00, 4:00, 8:00, 12:00, 16:00, 20:00 UTC)
-    # - cron: "0 5 * * *"   # ← NORMALER Rhythmus: täglich 5:00 Uhr UTC (6:00/7:00 Uhr deutscher Zeit)
-  workflow_dispatch:        # erlaubt manuellen Start über die GitHub-Oberfläche
+    # 2× täglich (06:00 und 18:00 UTC). Cron ist immer UTC!
+    # Supermarktpreise ändern sich nicht öfter – öfter wäre unnötige Last.
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:      # erlaubt manuelles Starten per Knopf im Actions-Tab
+    inputs:
+      only_stores:
+        description: "Nur bestimmte Märkte (kommagetrennt, z.B. aldi,kaufland). Leer = alle konfigurierten."
+        required: false
+        default: ""
 
-# Verhindert, dass sich zwei Läufe überschneiden (z.B. geplanter Lauf +
-# gleichzeitiger manueller Start). Ein neuer Lauf wartet, bis der vorherige
-# fertig ist, statt parallel zu laufen – das ist die Hauptursache für den
-# "! [rejected] main -> main"-Push-Fehler.
+# Verhindert, dass sich zwei Läufe überschneiden.
 concurrency:
-  group: markt-preise-scraper
+  group: scrape
   cancel-in-progress: false
 
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 220
-    permissions:
-      contents: write   # nötig, damit der Job die Ergebnis-Datei zurück committen darf
+    timeout-minutes: 30      # Sicherheitsnetz gegen Endlosläufe
 
     steps:
       - name: Repository auschecken
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
-      - name: Node.js einrichten
-        uses: actions/setup-node@v6
+      - name: Node einrichten
+        uses: actions/setup-node@v4
         with:
           node-version: "20"
 
       - name: Abhängigkeiten installieren
-        run: npm install
+        working-directory: aldi-scraper
+        run: npm ci || npm install
 
       - name: Playwright-Browser installieren
+        working-directory: aldi-scraper
         run: npx playwright install --with-deps chromium
 
-      - name: Produkt-URLs entdecken (Kategorieseiten durchsuchen)
-        run: node discover-products.js
-        continue-on-error: true  # falls keine Kategorieseiten konfiguriert sind, soll das den Lauf nicht abbrechen
-        timeout-minutes: 28       # bei bis zu 150 Seiten braucht die Entdeckung deutlich mehr Zeit als vorher
-
       - name: Scraper ausführen
+        working-directory: aldi-scraper
+        env:
+          SCRAPE_ONLY_STORES: ${{ github.event.inputs.only_stores }}
+          SCRAPE_DELAY_MS: "3000"
+          SCRAPE_JITTER_MS: "1500"
+          SCRAPE_MAX_RETRIES: "3"
+          SCRAPE_MAX_PER_STORE: "40"
         run: node scrape-markets.js
-        timeout-minutes: 90       # realistische Kalkulation für 300 Produkte (siehe scrape-markets.js) – nicht der absolute Worst-Case
-
-      - name: Echte Prospekt-Angebote von den Übersichtsseiten lesen
-        run: node scrape-offer-pages.js
-        continue-on-error: true  # neue, noch nicht final geschärfte Selektoren – soll den restlichen Lauf nicht abbrechen
-        timeout-minutes: 45       # erhöht: jetzt 64 einzelne GLOBUS-Markthallen zusätzlich zu den anderen Märkten (siehe globus-locations.js)
-
-      # ── Müller-Sonderweg: Prospekt liegt als PDF vor, nicht als normale
-      # HTML-Seite (siehe README, Abschnitt "Müller-PDF-Prospekt"). Eigener,
-      # unabhängiger Pfad mit Python + pdfplumber statt Playwright/HTML.
-      - name: Müller-Prospekt-PDF-Adresse finden
-        run: node find-mueller-pdf-url.js
-        continue-on-error: true
-        timeout-minutes: 5
-
-      - name: Python einrichten (nur für Müller-PDF-Auswertung)
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Python-Abhängigkeiten installieren (nur Müller-PDF)
-        run: pip install --break-system-packages pdfplumber requests
-        continue-on-error: true
-
-      - name: Müller-Prospekt-PDF auswerten
-        run: python3 parse-mueller-flyer.py
-        continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung – siehe README
-        timeout-minutes: 10
-
-      # ── LIDL-Sonderweg: Blätterkatalog lädt intern eine echte PDF-Datei
-      # über eine Schwarz-Konzern-eigene API nach (Netzwerk-Anfrage an
-      # "endpoints.leaflets.schwarz", Feld "pdfUrl" in der Antwort) – vom
-      # Nutzer selbst im Browser-Inspektor gefunden. Python-Umgebung ist
-      # durch den Müller-Schritt oben schon eingerichtet.
-      - name: LIDL-Prospekt-PDF-Adresse finden (Netzwerk-Abhören)
-        run: node find-schwarz-leaflet-pdf.js
-        continue-on-error: true
-        timeout-minutes: 5
-
-      - name: LIDL-Prospekt-PDF auswerten
-        run: python3 parse-lidl-flyer.py
-        continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung UND ungetestetes Layout – siehe README
-        timeout-minutes: 10
 
       - name: In FoCoSm-Format umwandeln
-        run: node convert-to-focosm.js
+        working-directory: aldi-scraper
+        run: node convert-to-focosm.js || echo "convert übersprungen"
 
-      - name: Ergebnisse committen
+      - name: Ergebnis committen (falls geändert)
+        working-directory: aldi-scraper
         run: |
-          git config user.name "github-actions[bot]"
+          git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add markt-produkte.json focosm-snippet.txt product-urls.json prospekt-angebote.json mueller-prospekt-angebote.json lidl-prospekt-angebote.json
-          # Nur committen, wenn sich tatsächlich etwas geändert hat
-          git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
-          # Sicherheitsnetz: falls zwischenzeitlich (z.B. durch eine manuelle
-          # Bearbeitung im Browser) etwas anderes gepusht wurde, zuerst
-          # nachziehen (rebase) und dann erneut versuchen – bis zu 3 Versuche.
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push && break
-            echo "Push fehlgeschlagen, Versuch $i/3 – erneuter Anlauf nach kurzer Pause…"
-            sleep 5
-          done
-
-      # ─────────────────────────────────────────────────────────────────
-      # Dieses Repository bleibt PRIVAT (Code/Selektoren nicht öffentlich).
-      # Nur die Ergebnis-Datei wird zusätzlich in ein zweites, ÖFFENTLICHES
-      # Mini-Repository veröffentlicht, damit FoCoSm sie ohne Anmeldung per
-      # fetch() laden kann (raw.githubusercontent.com funktioniert nur bei
-      # öffentlichen Repos). Der Zugriffs-Token bleibt dabei server-seitig
-      # in GitHub Actions – er taucht nie im Browser/Code der App auf.
-      #
-      # EINMALIGE EINRICHTUNG (siehe README.md, Abschnitt "Private bleiben"):
-      #   1. Neues, LEERES, ÖFFENTLICHES Repository anlegen (z.B. "focosm-preise-daten")
-      #   2. Fine-grained Personal Access Token erstellen, NUR mit Zugriff auf
-      #      dieses eine neue Repository, Berechtigung "Contents: Read and write"
-      #   3. Diesen Token hier im PRIVATEN Repo als Secret hinterlegen:
-      #      Settings → Secrets and variables → Actions → New repository secret
-      #      Name: PUBLIC_REPO_TOKEN
-      #   4. Unten "DEIN-NUTZERNAME/focosm-preise-daten" durch deinen echten
-      #      Repository-Pfad ersetzen
-      # ─────────────────────────────────────────────────────────────────
-      - name: Ergebnis-Datei ins öffentliche Mini-Repo veröffentlichen
-        continue-on-error: true  # bricht den restlichen Lauf nicht ab, falls die Einrichtung noch fehlt/fehlerhaft ist
-        env:
-          PUBLIC_REPO_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN }}
-        run: |
-          # Prüfung bewusst HIER im Skript statt in einer YAML-"if:"-Bedingung:
-          # GitHub Actions erlaubt "secrets" nicht direkt in "if:"-Ausdrücken
-          # (Sicherheitseinschränkung) – das führt sonst zu "Unrecognized
-          # named-value: 'secrets'".
-          if [ -z "$PUBLIC_REPO_TOKEN" ]; then
-            echo "ℹ️  PUBLIC_REPO_TOKEN ist nicht gesetzt – Veröffentlichung ins öffentliche Mini-Repo wird übersprungen."
-            exit 0
+          if [ -n "$(git status --porcelain markt-produkte.json focosm-snippet.txt 2>/dev/null)" ]; then
+            git add markt-produkte.json focosm-snippet.txt 2>/dev/null || git add markt-produkte.json
+            git commit -m "chore: Preisdaten aktualisiert ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git push
+            echo "✅ Neue Preisdaten committet."
+          else
+            echo "ℹ️ Keine Änderungen – nichts zu committen."
           fi
-          # ⚠️ Repository-Pfad unten anpassen!
-          PUBLIC_REPO="PaddyAlaba/focosm-preise-daten"
-          git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/${PUBLIC_REPO}.git" public-mirror
-          cp markt-produkte.json public-mirror/markt-produkte.json
-          cp prospekt-angebote.json public-mirror/prospekt-angebote.json 2>/dev/null || true
-          cp mueller-prospekt-angebote.json public-mirror/mueller-prospekt-angebote.json 2>/dev/null || true
-          cp lidl-prospekt-angebote.json public-mirror/lidl-prospekt-angebote.json 2>/dev/null || true
-          cd public-mirror
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add markt-produkte.json
-          git add prospekt-angebote.json 2>/dev/null || true
-          git add mueller-prospekt-angebote.json 2>/dev/null || true
-          git add lidl-prospekt-angebote.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
-          git push
+
+      - name: Ergebnis als Artefakt sichern
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: markt-produkte
+          path: aldi-scraper/markt-produkte.json
+          retention-days: 7
+          if-no-files-found: ignore
