@@ -1,5 +1,1505 @@
 [
   {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/salat-menue-classic-1032942.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/salat-menue-vielfalt-1032941.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cremiger-quark-genuss-5078.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gyoza-dumplings-1023449.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/eierspaetzle-schupfnudeln-6697.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mediterrane-kaesecreme-1044893.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/frische-sandwiches-6607.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/wraps-759.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruehstuecksbackwaren-3515.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/salatdressing-6688.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/flammkuchenteig-1006359.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/wiener-wuerstchen-6752.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/wiener-wuerstchen-xxl-3980.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/dauerwurst-6707.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/zwiebel-mettwurst-6739.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mini-wuerstchen-7450.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gourmet-rohschinken-gewuerfelt-1038110.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/katenschinken-gewuerfelt-1038109.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/streich-minis-1020333.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gefluegel-wiener-1011469.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cashewkerne-8594.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nuss-variation-8595.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/walnusskerne-3614.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/macadamia-3613.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cashew-erdnuss-mix-3675.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cola-zero-light-475.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/erdnussflips-3652.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nuss-frucht-mischung-3615.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cashews-3612.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cola-classic-354.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/limonade-351.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kesselchips-2730.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/limonade-zero-238.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/apfelspritzer-1026156.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vegane-fruchtgummis-1025121.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cashew-cranberry-mix-1022917.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nuesse-1021484.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/hurricorn-1021170.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/premium-nuss-mix-1011026.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/studentenfutter-1009961.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cola-classic-zero-1005313.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cola-zero-1009436.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/linsenchips-1006529.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cola-mix-cola-mix-zero-1005170.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/snackmandeln-1003326.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schoko-waffelroellchen-9371.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schoko-butterkeks-3517.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/reiswaffeln-2715.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kokos-toertchen-3680.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/doppelkeks-3518.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/jaffa-cake-3507.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schoko-und-keks-sticks-1005372.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/butterkeks-3489.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schoko-waffeln-9393.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/hamburger-8695.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/feine-butterwaffeln-7135.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gebaeck-waffelmischung-1003149.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/orangensaft-1013299.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schokoriegel-3584.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/taschentuecher-in-der-box-1000331.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/toilettenpapier-1024118.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/toilettenpapier-1024120.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kuechenrollen-1011650.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gulasch-8690.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/rinderhackfleisch-8688.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/minutensteaks-8682.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gyros-8669.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/landleberwurst-8633.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schweinehackfleisch-8123.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/hummus-7159.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/rinderhackfleisch-7069.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/marinierte-nackensteaks-6792.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/brotaufstrich-6682.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fettreduziertes-rinderhackfleisch-6411.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/rindersaftschinken-3823.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/taschentuecher-2770.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/milk-und-crisp-1039484.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/rinderhackfleisch-1037297.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/salatcup-1036571.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/paprika-schinkengeschnetzeltes-1035771.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/toilettenpapier-1024119.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schweinekoteletts-1022122.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schinkengulasch-xxl-1016582.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nackensteaks-1016495.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/minutensteaks-xxl-1016314.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/orangen-nektar-1013291.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/black-angus-burger-1012665.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/prosciutto-crudo-1007021.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gemischtes-hackfleisch-xxl-1003525.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/olivenoel-4369.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/caffe-crema-intenso-1042504.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mango-sticky-rice-1042994.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/high-protein-pasta-1042559.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kakaopulver-3372.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/riesling-alkoholfrei-1045166.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/all-in-1-extra-xxl-1044644.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/high-protein-fertiggericht-1044426.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/high-protein-skyr-1044345.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/sardinen-1044044.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cool-snack-1043996.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kaesesauce-1043884.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/lil-rouge-pomegranate-1043732.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/high-protein-kaffeegetraenk-1043241.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/joghurt-und-crispy-muesli-1042996.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/high-protein-koerniger-frischkaese-1042984.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/apfelrotkohl-1042827.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/barbarie-entenkeule-1042724.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/protein-riegel-1042582.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/zahnbuersten-classic-1042570.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/spuelmaschinenpfleger-1042539.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/protein-soda-1042339.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/air-fryer-pizza-1042153.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/veganer-burger-1041398.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/chicken-stripes-1040890.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/caffe-entkoffeiniert-1040123.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruchtgummi-1039638.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/high-protein-knuspermuesli-1038566.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/eau-de-parfum-herren-1037641.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/suesse-creme-1033913.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mini-reiswaffeln-1032591.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/scheurebe-rheinhessen-qba-1021612.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/wienerle-1018931.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/smoothie-plus-1016449.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/milchmaeuse-pudding-1010790.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/ahornsirup-1002177.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/premium-schokolade-edel-vollmilch-39570000001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nuss-nougat-creme-2951.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/knuspermuesli-klassik-98720000001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/natives-olivenoel-extra-860.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/rapsoel-801.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/buttergemuese-6817.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/dessert-vanillegeschmack-65160000001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kraeuterbutter-baguette-64810000001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mineralwasser-medium-mit-kohlensaeure-482.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/edel-bitter-schokolade-3962.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mineralwasser-naturell-still-15l-365.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kalifornische-pistazien-geroestet-und-gesalzen-36090000002.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vollwaschmittel-2542.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/essigreiniger-2535.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/3-in-1-shower-und-shampoo-sport-defense-23290000001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/jodiertes-speisesalz-2094.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vegane-bio-streichcreme-15190000001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/aufback-broetchen-krustenspitz-11590000001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/veganer-burger-american-style-10413980001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/geschirrspueltabs-all-in-one-1038301.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/haarspray-fuer-ultra-starken-halt-10375260001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/backpapier-zuschnitte-1035964.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/sahnepudding-vanille-10304700001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/duschgel-zitrone-10297640001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/high-protein-riegel-brownie-geschmack-10258120001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bio-landbroetchen-kernig-10182360001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/handcreme-olive-10172220001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bio-tofu-geraeuchert-10087780001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/wc-reiniger-zitrone-10062530001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/eco-spuelmittel-aloe-vera-duft-10062510001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/damenbinden-ultraduenn-normal-10050730001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/herren-rasierer-1003392.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/slipeinlagen-normal-10033780001.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/wattestaebchen-1002006.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/knoppers-9386.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/rahm-spinat-9275.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/knoppers-riegel-9073.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/pom-baer-8937.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schlemmerfilet-a-la-bordelaise-8742.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/butterkeks-8665.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/roll-on-deo-8401.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/salatcreme-840.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/spuelung-shampoo-834.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/paradiescreme-8308.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-pudding-sosse-8068.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/eis-7857.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/backfisch-staebchen-fischstaebchen-7854.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/joghurt-mit-der-ecke-7824.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/frischkaesezubereitung-7589.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/medium-7308.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vitalis-muesli-5986.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/deo-spray-5632.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/dusche-5607.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/sahne-joghurt-5599.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/weizen-broetchen-5227.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/konfekt-5176.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/muesliriegel-5045.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/wuerfelzucker-503.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/puderzucker-502.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/raffinade-zucker-501.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/zahncreme-4908.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/soft-creme-4673.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/milchreis-4475.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fanta-sprite-mezzo-mix-4365.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/juicy-4182.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/light-zero-zero-koffein-4172.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-taste-4039.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nutella-4012.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/merci-3967.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nimm2-3926.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/party-spass-3906.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/joy-mixx-3849.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nimm2-lachgummi-3818.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-pingui-3723.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/werthers-original-riesen-3720.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/milch-schnitte-3715.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kuesschen-3562.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/deospray-3547.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/duschgel-3542.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-country-3519.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/raffaello-3513.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/duplo-3399.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/finesse-3208.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-riegel-3124.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/yogurette-3041.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nimm2-lachgummi-2464.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/feuchtfutter-2343.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/steinofen-pizza-salami-2282.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/pils-2014.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/milchreis-1941.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/coca-cola-183.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/die-ofenfrische-salami-1797.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/ristorante-pizza-tonno-1789.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/ristorante-pizza-salame-1782.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/konfituere-extra-1602.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/body-milk-lotion-1349.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/piccolinis-salami-1285.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/blend-a-dent-super-haftcreme-1186.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-peach-1045084.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mandeldrink-1044128.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/ultra-binden-1043612.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/celebrations-1043076.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/high-protein-pudding-1042794.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/antischuppenshampoo-1041396.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bonbons-1039726.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/toffee-sortiment-1039725.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/toffifee-1038522.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fanta-exotic-1038350.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tic-tac-two-1038335.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schokoriegel-1038121.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/minis-1037984.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energydrink-sugarfree-1037930.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tomato-ketchup-1037770.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/haferdrink-1037471.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cremissimo-vanille-1037311.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/power-gel-rohrfrei-1036565.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/waschpulver-1036511.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/matador-dark-mix-1036485.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tropi-frutti-phantasia-1036484.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/color-rado-1036483.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/goldbaeren-1036482.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/weichspueler-1036363.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/weichspueler-aprilfrisch-1036362.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/extrar-professional-white-1035870.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vegane-pfannenartikel-1034765.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vegane-spicker-1034763.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tauschzylinder-a-quick-connect-1034592.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/caps-tabs-1033973.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/feinwaschmittel-1033971.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/lust-auf-kuchen-1033569.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kaffee-sticks-1033283.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/felix-geschmacksvielfalt-in-gelee-1033243.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-zero-zucker-1033031.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/knoppers-goodies-1032982.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cerealien-1032934.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/magnum-stieleis-1032070.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cremissimo-1032048.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kiddies-big-box-1031992.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kalinka-kefir-ayran-1030495.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/muellermilch-1030494.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruit-1030066.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/zahncreme-xxl-1028927.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fluessigwaschmittel-1028822.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/all-in-1-pods-1028821.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mundspuelung-1028383.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/extra-fresh-1027795.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/die-ofenfrische-vier-kaese-1026736.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/duschgel-1026571.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/zahncreme-1026229.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-sea-blue-edition-1026196.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/knoppers-riegel-1025905.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nicnacs-xl-1025602.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/eisriegel-1025501.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kaugummi-1025428.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bluetenzarte-haferflocken-1025364.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/erdnusslocken-1025363.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kids-family-mix-1024900.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/one-bifensis-trockenfutter-1024833.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-1024624.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-1024623.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruchtgummi-1024577.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bonbons-1023822.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schmelzkaesezubereitung-1022990.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/brunch-10228720003.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/brunch-1022872.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/vegane-falafel-gemuesebaellchen-1022809.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/scheibenkaese-1022666.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kaugummi-1022205.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tortillas-1022091.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/chipsfrisch-1022089.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/chipsfrisch-1022088.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kraft-aktiv-duo-1021898.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-1021584.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-1021583.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/pico-balla-1021429.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fertiggericht-1020844.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/merci-lovelies-1020823.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/toffifee-white-chocolate-1020496.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/pringles-1019542.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energydrink-white-edition-1019280.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gifflar-zimtschnecken-1018849.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/tic-tac-1018475.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fluorid-zahncreme-1018207.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/total-zahnpasta-1018086.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nutella-biscuits-1017675.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/sahne-heringsfilets-1017223.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/basissauce-1016608.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/aufsteckbuersten-1016415.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fruechte-kraeutertee-1015288.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kroenung-1015157.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/hanuta-1014656.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/hoch-tief-zahnbuerste-1013867.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/laendertee-1013693.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/alkoholfrei-weiss-1013583.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/golden-longs-1013389.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/pesto-1013082.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/junior-1012537.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/frischkaesezubereitung-1011877.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/filegro-ofen-backfisch-1011281.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-bueno-1010094.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mint-1009957.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-schokobons-1009937.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/haarspray-haarlack-1009774.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/grand-dessert-1009614.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/backmischung-1009386.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/handgeschirrspuelmittel-1009050.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bad-reichenhaller-alpen-jodsalz-1008634.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/bad-reichenhaller-alpen-salz-1008633.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fix-1008604.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fix-1008603.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fix-1008602.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/basissauce-1007174.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nutella-1007037.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/nimm2-lachgummi-veggie-1006867.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/knabbermix-1006544.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fishermans-friend-mint-1006357.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/fishermans-friend-cherry-1006356.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/salatkroenung-1006166.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/feinschmeckersauce-1006162.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/feinschmeckersuppe-1006159.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mr-tom-1006121.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/monte-1006088.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/wahre-schaetze-fructis-1005878.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-cards-1005860.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/original-1005847.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-joy-1005685.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-bueno-1005675.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/almzeit-bavaria-blu-1005530.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/schokoriegel-1005463.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/naturelle-1005297.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kinder-choco-fresh-1004949.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-classic-1004898.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kaugummis-1004517.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/shampoo-1004217.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/gefluegel-fleischwurst-1004153.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/almighurt-1003944.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cremefine-1003557.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/eistee-1003482.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/sekt-halbtrocken-1003367.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/sekt-trocken-1003366.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/kekse-1003088.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/anti-falten-experte-1003011.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/anti-transpirant-deospray-1002711.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/rolle-1002548.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/frischkaesespezialitaet-1002485.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/prinzenrolle-1001828.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/franzoesischer-weichkaese-1001526.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/mini-1000865.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/energy-drink-sugarfree-1000521.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/slipeinlagen-1000271.html"
+  },
+  {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/wonnemeyer-dressing-250-ml-french-000000000202681001"
   },
@@ -121,6 +1621,14 @@
   },
   {
     "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/no-brand-aepfel-aldiamo-lose-000000000000520895"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/aldi-aepfel-fein-saeuerlich-sorte-elstar-1-kg-000000000000778061"
+  },
+  {
+    "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/natur-lieblinge-trauben-hell-kernlos-500-g-000000000000228798"
   },
   {
@@ -130,6 +1638,22 @@
   {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/natur-lieblinge-mandarinen-kernarm-750-g-000000000000230773"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/bio-naturland-bio-naturland-orangen-1-kg-000000000000482262"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/natur-lieblinge-rosenkohl-750-g-000000000000523203"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/bio-naturland-bio-naturland-hokkaido-lose-000000000000523858"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/bio-naturland-bio-naturland-pastinaken-400-g-000000000000619533"
   },
   {
     "store": "aldi_s",
@@ -145,11 +1669,27 @@
   },
   {
     "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/bestes-aus-der-region-feldsalat-150-g-000000000000230424"
+  },
+  {
+    "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/no-brand-zespri-kiwi-sungold-stueck-000000000000230597"
   },
   {
     "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/no-brand-mango-stueck-000000000000457125"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/nur-nur-natur-bio-speisekartoffeln-festkochend-1-5-kg-000000000000606061"
+  },
+  {
+    "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/bbq-rinder-cevapcici-400-g-000000000000736078"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/no-brand-kuerbis-mix-lose-000000000000774986"
   },
   {
     "store": "aldi_s",
@@ -198,46 +1738,6 @@
   {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/wintertraum-braune-lebkuchen-200-g-000000000000194426"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/wintertraum-butter-mandel-stollen-750-g-000000000000194613"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/rio-d-oro-orangendirektsaft-1-l-000000000000280132"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/farmer-naturals-feinste-nuss-variation-200-g-000000000000296287"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/wintertraum-dominosteine-250-g-zartbitter-000000000000318798"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/milsani-schlagsahne-200-g-000000000000555154"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/asia-green-garden-kokosnussmilch-400-ml-000000000191455001"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/asia-green-garden-kokosnussmilch-400-ml-fettreduziert-000000000191455002"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/wintertraum-baumkuchenspitzen-150-g-jamaica-rum-000000000194053002"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/wintertraum-baumkuchenspitzen-150-g-irish-cream-000000000194053003"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/wintertraum-baumkuchenspitzen-150-g-amaretto-000000000194053004"
   },
   {
     "store": "aldi_s",
@@ -294,6 +1794,10 @@
   {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/milsani-speisequark-magerstufe-250-g-000000000000548387"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/milsani-schlagsahne-200-g-000000000000555154"
   },
   {
     "store": "aldi_s",
@@ -505,6 +2009,14 @@
   },
   {
     "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/asia-green-garden-kokosnussmilch-400-ml-000000000191455001"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/asia-green-garden-kokosnussmilch-400-ml-fettreduziert-000000000191455002"
+  },
+  {
+    "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/asia-green-garden-asia-suppen-400-ml-bihunsuppe-000000000191757003"
   },
   {
@@ -629,6 +2141,14 @@
   },
   {
     "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/golden-toast-toastbrot-500-g-butter-000000000187382001"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/golden-toast-toastbrot-500-g-vollkorn-000000000187382002"
+  },
+  {
+    "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/goldaehren-bagels-340-g-klassik-000000000187472001"
   },
   {
@@ -677,6 +2197,10 @@
   },
   {
     "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/no-brand-eifeler-weizenmischbrot-400-g-000000000000187306"
+  },
+  {
+    "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/goldaehren-paderborner-500-g-000000000000187352"
   },
   {
@@ -709,27 +2233,15 @@
   },
   {
     "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/no-brand-original-eifeler-dreikornschnitte-400-g-000000000000187724"
+  },
+  {
+    "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/meine-backwelt-sonnenblumenkruestchen-000000000000187816"
   },
   {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/baeckerei-bolten-kleiner-bolten-500-g-000000000000188029"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/goldaehren-laugenbrezen-868-g-000000000000191430"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/goldaehren-laugenstangen-0-8-kg-000000000000191431"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/conditorei-coppenrath-wiese-unsere-goldstuecke-450-g-weizenbroetchen-000000000000191513"
-  },
-  {
-    "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/conditorei-coppenrath-wiese-unsere-goldstuecke-420-g-dinkelbroetchen-000000000000191892"
   },
   {
     "store": "aldi_s",
@@ -858,6 +2370,14 @@
   {
     "store": "aldi_s",
     "url": "https://www.aldi-sued.de/produkt/meine-backwelt-laugenbrezel-000000000000187488"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/goldaehren-laugenbrezen-868-g-000000000000191430"
+  },
+  {
+    "store": "aldi_s",
+    "url": "https://www.aldi-sued.de/produkt/goldaehren-laugenstangen-0-8-kg-000000000000191431"
   },
   {
     "store": "aldi_s",
@@ -1177,7 +2697,7 @@
   },
   {
     "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-pute-minifilet-xxl-1-kg-000000000000499432"
+    "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-puten-minifilets-xxl-1-kg-000000000000499432"
   },
   {
     "store": "aldi_s",
@@ -1201,7 +2721,7 @@
   },
   {
     "store": "aldi_s",
-    "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-brustfilet-1-5-kg-000000000000212439"
+    "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-brustfilet-teilstuecke-1-5-kg-000000000000212439"
   },
   {
     "store": "aldi_s",
@@ -1645,15 +3165,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-wc-frisch-selbst-aktiv-wc-reiniger-gel-ozeanfrische/p/4015200038414"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-wc-frisch-selbst-aktiv-wc-reiniger-gel-bluetenfrische/p/4015200038438"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-christmas-buttercups-mandel-zimt/p/4068134137289"
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-schwebende-led-kerzen-10er-set/p/4068134197740"
   },
   {
     "store": "rossmann",
@@ -1661,11 +3173,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-duschgel-vanilla-pecan-praline/p/4006000317779"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-feuchttuecher-extra-sensitiv-weihnachtsmann-und-co-kg/p/4068134215260"
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-christmas-buttercups-mandel-zimt/p/4068134137289"
   },
   {
     "store": "rossmann",
@@ -1673,7 +3181,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-gebrannte-nussmischung-mandeln-und-cashews/p/4068134223944"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-duschgel-vanilla-pecan-praline/p/4006000317779"
   },
   {
     "store": "rossmann",
@@ -1681,7 +3189,19 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/adventskalender-kosmos-exit---das-spiel-das-versteckte-level-adventskalender-2026/p/4002051687366"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-haribo-maoam-the-grinch/p/4001686018644"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-feuchttuecher-extra-sensitiv-weihnachtsmann-und-co-kg/p/4068134215260"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-duschgel-merry-kiss-mas/p/4068134232588"
   },
   {
     "store": "rossmann",
@@ -1689,19 +3209,19 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/adventskalender-catrice-adventskalender-house-of-gold-2026-exklusive-beauty-ueberraschungen/p/4059729626677"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-isana-3in1-men-duschgel-alpine-getaway/p/4068134217998"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-febreze-duftdepot-muelleimererfrischer-starterkit-zitrusfrische/p/8006530366373"
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-popcorn-pumpkin-spice/p/4068134137005"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-popcorn-pumpkin-spice/p/4068134137005"
+    "url": "https://www.rossmann.de/de/adventskalender-catrice-adventskalender-house-of-gold-2026-exklusive-beauty-ueberraschungen/p/4059729626677"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-febreze-duftdepot-muelleimererfrischer-starterkit-zitrusfrische/p/8006530366373"
   },
   {
     "store": "rossmann",
@@ -1713,6 +3233,10 @@
   },
   {
     "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-akku-pilzleuchte-burgundy/p/4068134197245"
+  },
+  {
+    "store": "rossmann",
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-akku-pilzleuchte-gruen/p/4068134197252"
   },
   {
@@ -1721,15 +3245,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-akku-pilzleuchte-burgundy/p/4068134197245"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-schwebende-led-kerzen-10er-set/p/4068134197740"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-duschgel-merry-kiss-mas/p/4068134232588"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-have-a-wonderwool-day/p/4068134231376"
   },
   {
     "store": "rossmann",
@@ -1737,15 +3253,23 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-duschgel-dark-chocolate-cookie/p/4006000317731"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-tuchmaske-cinnamood/p/4068134212979"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-cups-typ-toffee-spekulatius/p/4068134232007"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-weihnachtsstern-weiss/p/4068134201034"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-led-weihnachtsstern-rot/p/4068134201041"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-led-weihnachtsstern-weiss/p/4068134201034"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-linis-bites-bio-pralinis-white-raspberry-cake/p/4260717843482"
   },
   {
     "store": "rossmann",
@@ -1769,11 +3293,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-feuchttuecher-aqua-soft-touch-18x48-stueck/p/8006530139977"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-feuchttuecher-aqua-soft-touch/p/8006530142113"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-feuchttuecher-aqua-soft-touch/p/8006530142113"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-feuchttuecher-aqua-soft-touch-18x48-stueck/p/8006530139977"
   },
   {
     "store": "rossmann",
@@ -1829,15 +3353,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-boucle-kuschelsocken-mit-glitzer-braun-gr-3538/p/4068134202314"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-boucle-kuschelsocken-mit-glitzer-beige-3538/p/4068134202307"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-boucle-kuschelsocken-mit-glitzer-braun-gr-3942/p/4068134202338"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-boucle-kuschelsocken-mit-glitzer-beige-3942/p/4068134202321"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-ideenwelt-boucle-kuschelsocken-mit-glitzer-braun-gr-3538/p/4068134202314"
   },
   {
     "store": "rossmann",
@@ -1881,475 +3405,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-ofenhandschuhe-2er-set-allover-design-beigegruen/p/4068134201942"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-kuechenschuerze-mit-rueschen/p/4068134201911"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-kuechenschuerze-streifen-design-gruenbeige/p/4068134201904"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-lounge-strickhose-gr-s/p/4068134201980"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-lounge-strickhose-gr-m/p/4068134202000"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-lounge-strickhose-gr-l/p/4068134202017"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-lucky-lou-lifestage-adult-tasty-mix-box-multipack/p/4260688854616"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-jazwares-squishmallows-40cm---meghan-die-rosa-fledermaus/p/0196566412354"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-vtech-leapmove/p/3417766187048"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-playgro-badebuch-planschende-freunde/p/9321104869654"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-hape-kipplaster/p/6943478047747"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-rose-gr-m/p/7612367085588"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-rose-gr-xxl/p/7612367085625"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-rose-gr-s/p/7612367085564"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-rose-gr-l/p/7612367085649"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-schwarz-grxxl/p/7612367085366"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-schwarz-gr-l/p/7612367081801"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-schwarz-gr-xl/p/7612367081825"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-eichhorn-baby-pure-spielbogen/p/4003046006308"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-weiss-gr-xxl/p/7612367085403"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-weiss-gr-l/p/7612367081962"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-weiss-gr-xl/p/7612367081986"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-tommee-tippee-perfectprep-babyflaschen-zubereiter/p/5010415267740"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-tommee-tippee-entwoehnungs-set-fuer-kleinkinder/p/5010415466297"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-chai-gr-m/p/7612367081863"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-chai-gr-l/p/7612367081887"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-chai-gr-xl/p/7612367081900"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-fisher-price-dj-huepfi/p/0194735092802"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-chai-gr-xxl/p/7612367085380"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-medela-keep-cool-ultra-bra-still-bh-chai-gr-s/p/7612367081849"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-shelma-fleisch-in-sosse-mit-lachs/p/8710558900197"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-shelma-fleisch-in-sosse-reich-an-huhn/p/8710558900272"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-shelma-fleisch-in-sosse-reich-an-truthahn/p/8710558900296"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-shelma-fleisch-in-sosse-reich-an-rind/p/8710558900258"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-bali-curls-rosemary-thickening-shampoo/p/4262391991152"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-calisi-beauty-brow-flow-liquid-gel-clear/p/6290360087498"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-ardell-gel-nail-strips-first-kiss/p/0074764379054"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-ardell-nail-addict-gel-nail-strips-heartbreaker/p/0074764379542"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-ardell-nail-addict-gel-nail-strips-cupids-bow/p/0074764379511"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-shelma-fleisch-in-sosse-megabox/p/8595606409262"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/gesundheit-oral-b-zahnpasta-3d-white-clinical-suesse-minze/p/8006530041058"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-tommee-tippee-tragbarer-flaschenwaermer-fuer-unterwegs/p/5010415237705"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babywelt-schmusetuch-esel-emil/p/2001234022804"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/adventskalender-kosmos-exit---das-spiel-das-versteckte-level-adventskalender-2026/p/4002051687366"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-mandel-tonka-creme/p/4068134223883"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-face-vitamin-c-glow-gel/p/0000042514183"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-badesalz-cinnamood/p/4068134206183"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-backmischung-zimtschnecken-pumpkin-spice/p/4068134223906"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-have-a-wonderwool-day/p/4068134231376"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-hafer-crunchy-bites-pumpkin-spice/p/4068134137012"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-kinderwagen-licht-2er-set/p/4068134197870"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-weihnachtsstern-weiss/p/4068134201034"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-led-weihnachtsstern-rot/p/4068134201041"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-led-weihnachtsstern-weiss/p/4068134201034"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-seeberger-gefriergetrocknete-maracujas/p/4008258336007"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-duschgel-cherry-amour/p/4068134232564"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-pumpkin-spice-crunchy/p/4068134136992"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-linis-bites-bio-pralinis-hazelnut-cream-cake/p/4260717843499"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-pants-gr-8-xxxl-19-kg-14-stueck/p/4068134211439"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-above-the-clouds/p/4068134204608"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-long4lashes-lash-und-brow-booster-duo-set/p/5900116127712"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-haribo-fruchtgummi-wichtelbande/p/4001686006443"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/adventskalender-freche-freunde-bio-freche-freunde-adventskalender-2026/p/4262367686730"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-dash-colorwaschmittel-caps-color-frische-60-wl/p/4012400504909"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-sanfte-lotionstuecher-mit-bio-kokosoel/p/4068134191458"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-nucao-bio-crunchy-himbeeren-in-spekulatius/p/4262378229100"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/gesundheit-oral-b-elektrische-zahnbuerste-io-series-9-eclipse-gold-special-edition/p/8006530494168"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-aermellaetzchen/p/4068134196033"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-haribo-perl-kugeln/p/4001686806272"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-swirl-hydrogel-augenpads-nordic-sky/p/4068134234667"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-dreieckstuch-hellbraun/p/4068134202215"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-warm-mandarine/p/4068134212511"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-nussmus-pumpkin-spice/p/4068134223920"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-soft-cashmere/p/4068134212535"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-lichtervorhang/p/4068134201089"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-febreze-duftdepot-muelleimererfrischer-nachfueller-reine-frische-duo/p/8006530366502"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-febreze-duftdepot-muelleimererfrischer-nachfueller-zitrusfrische-duo/p/8006530366403"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-men-deospray-fresh/p/4068134196194"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-schokoladentafel-mandel-und-zimt/p/4068134223845"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-sitzauflagen-tasche/p/4068134194503"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-vanillekipferl-creme/p/4068134219282"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/gesundheit-oral-b-io-series-6-elektrische-zahnbuerste-black-lava-geschenk-edition/p/8006530487115"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-zimt-balls/p/4068134219138"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-saure-sternchen/p/4068134125095"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-lenor-weichspueler-konzentrat-jasminbluete-weisse-zeder-71wl/p/8006530210409"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-lenor-weichspueler-konzentrat-orangenbluete-und-verbene-grosspackung-71wl/p/8006530210003"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-lenor-weichspueler-konzentrat-frisches-erwachen-grosspackung-71wl/p/8006530209649"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-lenor-weichspueler-konzentrat-kuestenblumen-und-zypresse-grosspackung-71wl/p/8006530209588"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-extra-sensitiv-reinigungstuecher-gesicht-und-haende-4-x-25-stueck/p/4068134215253"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-akku-pilzleuchte-gruen/p/4068134197252"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-face-niacinamid-mattifying-cream/p/0000042514190"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-mandeln-in-lebkuchen-schokolade/p/4068134223968"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-isana-hydrogel-augenpads-zuckerstange-limited-edition/p/4068134162410"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-face-panthenol-barrier-cream/p/0000042514206"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-winter-moment-pflegedusche/p/4006000219172"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-weisse-schokolade-mit-zimt/p/4068134219244"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/tier-felix-so-gut-wie-es-aussieht-geschmacksvielfalt-vom-land-in-gelee-40-x-85g/p/7613287475374"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-dresdner-essenz-deins-badeschaum-cozy-cashmere-cuddle/p/4017512223205"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-maybelline-new-york-fit-me-loose-setting-puder-02-pink/p/3600531716714"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-tetesept-schaumbad-cold-out-calm-in/p/4008491130653"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-extra-sensitiv-reinigungstuecher-gesicht-und-haende/p/4068134215246"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-maronen-pesto/p/4068134137227"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-alnatura-bio-bunte-winternudeln/p/4104420241374"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-04-berry-au-lait/p/4059729628824"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-05-latte-tude/p/4059729628831"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-06-cherry-on-top/p/4059729628848"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-03-cream-of-the-crop/p/4059729622013"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-badewannenkugelbahn-47-tlg/p/4068134196712"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-high-protein-ball-pumpkin-spice/p/4068134223951"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-anti-transpirant-spray-invisible-5in1/p/4068134196149"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-kamin/p/4068134197887"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-maybelline-new-york-fit-me-loose-setting-puder-01-translucent/p/3600531716707"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-rival-de-loop-whisper-haze-burgundy-expansion-look-mascara/p/4068134195203"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-essence-milky-glazed-hydro-gel-eye-patches/p/4059729617828"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-tuerstopper-dackel/p/4068134189325"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-tuerstopper-dackel/p/4068134189325"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-tuerstopper-faultier/p/4068134189332"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-eisregen-lichterkette/p/4068134201072"
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-solar-lichternetz/p/4068134201119"
   },
   {
     "store": "rossmann",
@@ -2365,23 +3421,299 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-liquid-primer/p/4059729618313"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-tommee-tippee-perfectprep-babyflaschen-zubereiter/p/5010415267740"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glass-skin-spray/p/4059729618320"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-fisher-price-dj-huepfi/p/0194735092802"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-tassenkuchen-schoko/p/4068134219121"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-reer-zusatzkamera-80520-babycam-pro-hd-move/p/4013283805213"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-bliss-balls-gebrante-mandel/p/4068134219091"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babywelt-schmusetuch-esel-emil/p/2001234022804"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-popcornmaschine/p/4068134197313"
+    "url": "https://www.rossmann.de/de/lebensmittel-holiroots-bio-suesskartoffel-cracker-mit-schwarzem-sesam/p/4270004200164"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-sagrotan-desinfektion-waesche-hygienespueler-blumenduft-40-wl/p/4251758444134"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-sagrotan-desinfektion-waesche-hygienespueler-himmelfrische-40wl/p/4251758444097"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-loreal-paris-volume-million-lashes-panorama-mascara-black-doppelpack/p/2001234022415"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-hypoallergenic-stick-eyeshadow-03-brownie/p/5902082588818"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-hypoallergenic-stick-eyeshadow-04-nutmeg/p/5902082588825"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-hypoallergenic-stick-eyeshadow-05-olive/p/5902082588832"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-hypoallergenic-stick-eyeshadow-06-steel/p/5902082588849"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-cerave-hautbilderneuerndes-retinol-serum/p/3337875829007"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-oral-b-io-kids-6-elektrische-zahnbuerste-spideraufsteckbuersten-2er-pack-ab-6-jahre/p/2001234025805"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-oral-b-elektrische-zahnbuerste-pro-kids-frozen--aufsteckbuersten-die-eiskoenigin-4er-ab-3-jahren/p/2001234025256"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-oral-b-aufsteckbuersten-io-sanfte-reinigung-10er-set/p/8006530156943"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-reer-babycam-pro-hd-move/p/4013283805206"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-cybex-gold-babytrage-mairaclick-denim-blue/p/4058511195001"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-cybex-gold-mairaclick-babytrage-lavastone-black/p/4058511194882"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-cybex-mairatie-babytrage-denim-blue/p/4058511195308"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-cybex-mairatie-babytrage-manhatten-grey/p/4058511195247"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-cybex-mairatie-babytrage-lavastone-black/p/4058511195186"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-cerave-sa-glaettende-reinigung-gel/p/3337875795456"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-odol-med3-vorteilsset-juniorzahn-zahnpasta/p/2001234018456"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-hypoallergenic-stick-eyeshadow-01-rose/p/5902082588795"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-oral-b-aufsteckbuersten-io-sanfte-reinigung-schwarz-10er-set/p/8006530157001"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-doppelherz-aktiv-omega-3-1400-kapseln-grosspackung/p/2001234022514"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-bauck-muehle-bio-knusper-zimt-balls/p/4015637019161"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-hypoallergenic-stick-eyeshadow-02-berry/p/5902082588801"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-david-rio-flamingo-vanilla-chai-entkoffeiniert/p/0658564973379"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-tuchmaske-cinnamood/p/4068134212979"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-duschgel-dark-chocolate-cookie/p/4006000317731"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-face-vitamin-c-glow-gel/p/0000042514183"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-duschgel-cherry-amour/p/4068134232564"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-isana-hydrogel-augenpads-zuckerstange-limited-edition/p/4068134162410"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-above-the-clouds/p/4068134204608"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-backmischung-zimtschnecken-pumpkin-spice/p/4068134223906"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-oral-b-elektrische-zahnbuerste-io-series-9-eclipse-gold-special-edition/p/8006530494168"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-warm-mandarine/p/4068134212511"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-soft-cashmere/p/4068134212535"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-lichtervorhang/p/4068134201089"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-hafer-crunchy-bites-pumpkin-spice/p/4068134137012"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-swirl-hydrogel-augenpads-nordic-sky/p/4068134234667"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-linis-bites-bio-pralinis-hazelnut-cream-cake/p/4260717843499"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-kinderwagen-licht-2er-set/p/4068134197870"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-pumpkin-spice-crunchy/p/4068134136992"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-long4lashes-lash-und-brow-booster-duo-set/p/5900116127712"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-seeberger-gefriergetrocknete-maracujas/p/4008258336007"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-haribo-fruchtgummi-wichtelbande/p/4001686006443"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-pants-gr-8-xxxl-19-kg-14-stueck/p/4068134211439"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-vanillekipferl-creme/p/4068134219282"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-saure-sternchen/p/4068134125095"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-lounge-strickhose-gr-s/p/4068134201980"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-lounge-strickhose-gr-m/p/4068134202000"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-lounge-strickhose-gr-l/p/4068134202017"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-dash-colorwaschmittel-caps-color-frische-60-wl/p/4012400504909"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-sanfte-lotionstuecher-mit-bio-kokosoel/p/4068134191458"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-winter-moment-pflegedusche/p/4006000219172"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-weihnachtsstern-lichterkette/p/4068134201058"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-haribo-perl-kugeln/p/4001686806272"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-sauerteig-starter-set/p/4068134197542"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-men-deospray-fresh/p/4068134196194"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-aermellaetzchen/p/4068134196033"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-nivea-face-niacinamid-mattifying-cream/p/0000042514190"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-handcreme-cinnamood/p/4068134212962"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-oral-b-io-series-6-elektrische-zahnbuerste-black-lava-geschenk-edition/p/8006530487115"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-nucao-bio-crunchy-himbeeren-in-spekulatius/p/4262378229100"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-nussmus-pumpkin-spice/p/4068134223920"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-extra-sensitiv-reinigungstuecher-gesicht-und-haende-4-x-25-stueck/p/4068134215253"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-lenor-weichspueler-konzentrat-jasminbluete-weisse-zeder-71wl/p/8006530210409"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-lenor-weichspueler-konzentrat-light-jasminbluete-grosspackung-71wl/p/8006530209403"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-lenor-weichspueler-konzentrat-light-frische-baumwollbluete-grosspackung-71wl/p/8006530209762"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-lenor-weichspueler-konzentrat-kuestenblumen-und-zypresse-grosspackung-71wl/p/8006530209588"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-weisse-schokolade-mit-zimt/p/4068134219244"
   },
   {
     "store": "rossmann",
@@ -2397,7 +3729,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-weihnachtsstern-lichterkette/p/4068134201058"
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-sitzauflagen-tasche/p/4068134194503"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-febreze-duftdepot-muelleimererfrischer-nachfueller-reine-frische-duo/p/8006530366502"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-febreze-duftdepot-muelleimererfrischer-nachfueller-zitrusfrische-duo/p/8006530366403"
   },
   {
     "store": "rossmann",
@@ -2405,47 +3745,27 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-akku-unterbauleuchten-2er-set/p/4068134197276"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-dresdner-essenz-deins-badeschaum-cozy-cashmere-cuddle/p/4017512223205"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-chili-con-kuerbis/p/4068134223869"
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-usb-heizpad-beige/p/4068134201140"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-dresdner-essenz-deins-badeschaum-cuddly-snow-cloud/p/4017512223304"
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-mandeln-in-lebkuchen-schokolade/p/4068134223968"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-coconut-latte/p/4068134212528"
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-schokoladentafel-mandel-und-zimt/p/4068134223845"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-nuernberger-lebkuchen/p/4068134125149"
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-eisregen-lichterkette/p/4068134201072"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-xxl-tasse-500-ml-maeuse/p/4068134201270"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-xxl-tasse-500-ml-tanne-im-auto/p/4068134201287"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-xxl-tasse-500-ml-lebkuchenhaus/p/4068134201294"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/gesundheit-oral-b-io-series-3-elektrische-zahnbuerste-matt-black-geschenk-edition/p/8006530487047"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-essence-silky-blur-flawless-setting-spray/p/4059729628770"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-ferrero-duplo-knusperperlen/p/8000500453414"
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-akku-pilzleuchte-gruen/p/4068134197252"
   },
   {
     "store": "rossmann",
@@ -2457,27 +3777,139 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-anti-transpirant-extra-dry/p/4068134196187"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-essence-milky-glazed-hydro-gel-eye-patches/p/4059729617828"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-dr-althea-345-relief-cream-mist/p/8809447256115"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-coconut-latte/p/4068134212528"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-soft-balls-haselnuss-orange/p/4068134137296"
+    "url": "https://www.rossmann.de/de/make-up-maybelline-new-york-fit-me-loose-setting-puder-02-pink/p/3600531716714"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-solar-lichternetz/p/4068134201119"
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-extra-sensitiv-reinigungstuecher-gesicht-und-haende/p/4068134215246"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-saatenbrotmischung-ballaststark-pflaume/p/4068134223852"
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-tassenkuchen-schoko/p/4068134219121"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-haribo-fruchtgummi-frohe-weihnachten/p/4001686804513"
+    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-03-cream-of-the-crop/p/4059729622013"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-01-sheeriously-creamy/p/4059729621993"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-05-latte-tude/p/4059729628831"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-06-cherry-on-top/p/4059729628848"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-popcornmaschine/p/4068134197313"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-mini-waffeleisen-beige/p/4068134197283"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-mini-waffeleisen-beige/p/4068134197283"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-mini-waffeleisen-bordeaux/p/4068134197290"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-alnatura-bio-bunte-winternudeln/p/4104420241374"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-maybelline-new-york-fit-me-loose-setting-puder-01-translucent/p/3600531716707"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-bliss-balls-gebrante-mandel/p/4068134219091"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-anti-transpirant-spray-invisible-5in1/p/4068134196149"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-rival-de-loop-whisper-haze-burgundy-expansion-look-mascara/p/4068134195203"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-high-protein-ball-pumpkin-spice/p/4068134223951"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-maronen-pesto/p/4068134137227"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-led-kamin/p/4068134197887"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-handseife-feige-schokolade/p/4068134215741"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-liquid-primer/p/4059729618313"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glass-skin-spray/p/4059729618320"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-dresdner-essenz-deins-badeschaum-cuddly-snow-cloud/p/4017512223304"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-badewannenkugelbahn-47-tlg/p/4068134196712"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-batiste-trockenshampoo-fresh-vanilla/p/5010724010839"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-akku-unterbauleuchten-2er-set/p/4068134197276"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-enerbio-chili-con-kuerbis/p/4068134223869"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-mini-waffeleisen-bordeaux/p/4068134197290"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-sofaablage/p/4068134197924"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-tuerstopper-dackel/p/4068134189325"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-tuerstopper-dackel/p/4068134189325"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-tuerstopper-faultier/p/4068134189332"
   },
   {
     "store": "rossmann",
@@ -2492,24 +3924,60 @@
     "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-langarmshirt-gerippt-gr-m/p/4068134203380"
   },
   {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-monsieur-cuisine-compact-smcc-1100-a1-schwarz/p100397213"
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-selfie-project-hydrocolloid-pimple-bats/p/5907955096650"
   },
   {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-premium-espressomaschine-semst-1500-a1/p100395742"
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/gesundheit-oral-b-io-series-3-elektrische-zahnbuerste-matt-black-geschenk-edition/p/8006530487047"
   },
   {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-geschirrset-24-teilig/p100395229"
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-ferrero-duplo-knusperperlen/p/8000500453414"
   },
   {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-kitchen-tools-kaffeemaschine-brew-buddy-1700-w/p100377972"
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/ideenwelt-ideenwelt-lounge-strickhose-gr-xl/p/4068134202024"
   },
   {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-schnellkochtopf-o-22-cm/p100395543"
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-magnetisches-metallregal/p/4068134197689"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-isana-anti-transpirant-extra-dry/p/4068134196187"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/pflege-und-duft-alpecin-grey-attack-plus-coffein-color-shampoo/p/4008666274960"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-02-strawberry-whip/p/4059729622006"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-essence-milky-glazed-glossy-lip-balm-04-berry-au-lait/p/4059729628824"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-frosch-sensitiv-waschmittel-aloe-vera-25wl/p/4001499974359"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-frosch-universal-waschmittel-25-wl/p/4001499974335"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-frosch-voll-waschmittel-citrus-25wl/p/4001499974366"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-frosch-color-waschmittel-granatapfel-25wl/p/4001499974342"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-langschlitztoaster/p/4068134197306"
   },
   {
     "store": "lidl",
@@ -2521,11 +3989,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-kompakt-fleischwolf-inkl-spritzgebaeckaufsatz/p100395152"
+    "url": "https://www.lidl.de/p/heissluftfritteusen-silikonform/p100406078"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/heissluftfritteusen-silikonform/p100406078"
+    "url": "https://www.lidl.de/p/silvercrest-kompakt-fleischwolf-inkl-spritzgebaeckaufsatz/p100395152"
   },
   {
     "store": "lidl",
@@ -2541,11 +4009,27 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-geschirr-set-porto-24-teilig/p100405453"
+    "url": "https://www.lidl.de/p/silvercrest-premium-espressomaschine-semst-1500-a1/p100395742"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/silvercrest-monsieur-cuisine-compact-smcc-1100-a1-schwarz/p100397213"
   },
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/silvercrest-elektrische-kaffeemuehle-skme-180-c2/p100395461"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/silvercrest-geschirrset-24-teilig/p100395229"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/silvercrest-spritzschutz-set-heissluftfritteusen-silikonform/p100406971"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/silvercrest-brotdosen-set-5-teilig/p100408820"
   },
   {
     "store": "lidl",
@@ -2561,15 +4045,15 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-vorratsdosen-set-8-stk/p100399589"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/silvercrest-kitchen-tools-heissluftfritteuse-mit-grillfunktion-shfg-2460-a1-2-5-l/p100382226"
   },
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/silvercrest-kuechenhelfer-set-4-teilig/p100397292"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/silvercrest-schnellkochtopf-o-22-cm/p100395543"
   },
   {
     "store": "lidl",
@@ -2593,11 +4077,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-dreh-organizer/p100397660"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-kaffeemaschine-kunststoff-skmk-1000-a1/p100390994"
+    "url": "https://www.lidl.de/p/silvercrest-elektrischer-messerschaerfer/p100397971"
   },
   {
     "store": "lidl",
@@ -2625,6 +4105,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/silvercrest-elektrischer-dosenoeffner-sdoe-4-a1/p100404417"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/jagdstolz-kraeuterlikoer-35-vol/p100186917"
   },
   {
@@ -2641,15 +4125,15 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/rheinhessen-wine-lovers-traumpaar-weissburgunder-grauburgunder-trocken-weisswein-2025/p100355617"
+    "url": "https://www.lidl.de/p/monalie-cotes-de-provence-rose-aop-trocken-rosewein-2025/p100314480"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/vino-rosado-tempranillo-3-l-bag-in-box-trocken-rosewein-2025/p100336259"
   },
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/grauburgunder-rheinhessen-qba-trocken-weisswein-2025/p100384304"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/giulio-pasotti-pinot-grigio-delle-venezie-doc-3-l-bag-in-box-trocken-weisswein-2025/p100389306"
   },
   {
     "store": "lidl",
@@ -2665,11 +4149,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/deluxe-gesalzener-karamell-sahnelikoer-17-vol/p100355244"
+    "url": "https://www.lidl.de/p/abrachan-blended-malt-scotch-whisky-18-jahre-double-cask-matured-45-vol/p100334418"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/rachmaninoff-vodka-5-fach-destilliert-40-vol/p100359092"
+    "url": "https://www.lidl.de/p/deluxe-gesalzener-karamell-sahnelikoer-17-vol/p100355244"
   },
   {
     "store": "lidl",
@@ -2681,10 +4165,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-geschirr-set-18-teilig/p100413328?shopLookId=900000617"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/silvercrest-edelstahl-trinkflasche-1l/p100407963"
   },
   {
@@ -2693,11 +4173,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-edelstahl-besteck-set-20-teilig/p100410007"
+    "url": "https://www.lidl.de/p/silvercrest-glasschuessel-set-5-tlg/p100397686"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/silvercrest-untersetzer-set-2-teilig-6-teilig-3-teilig/p100405634"
+    "url": "https://www.lidl.de/p/silvercrest-edelstahl-besteck-set-20-teilig/p100410007"
   },
   {
     "store": "lidl",
@@ -2721,10 +4201,6 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-schwerlastregal/p100399629"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/crivit-herren-funktionsshirt-damen-funktionsshirt/p100412687?shopLookId=900000650"
   },
   {
@@ -2745,6 +4221,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/crivit-herren-skijacke/p100412674?shopLookId=900000649"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/crivit-damen-herren-funktionsunterhemd/p100412666?shopLookId=900000649"
   },
   {
@@ -2753,15 +4233,15 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/zoofari-katzenhoehle-hai-mit-ohren/p100408402?shopLookId=900000503"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/zoofari-kratzbaum/p100408403?shopLookId=900000503"
-  },
-  {
-    "store": "lidl",
     "url": "https://www.lidl.de/p/crivit-damen-trekkingstiefel/p100409774?shopLookId=900000623"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/crivit-damen-thermo-funktionstights/p100412263?shopLookId=900000623"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/crivit-aluminium-trekkingstoecke/p100398399?shopLookId=900000623"
   },
   {
     "store": "lidl",
@@ -2770,10 +4250,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/crivit-herren-winter-funktionsstruempfe/p100412735"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-herren-skijacke/p100412674"
   },
   {
     "store": "lidl",
@@ -2789,11 +4265,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/hoehle-der-loewen-wirbelsaeulentrainer/p100413947"
+    "url": "https://www.lidl.de/p/crivit-damen-sweatjacke/p100409784"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/crivit-damen-sweatjacke/p100409784"
+    "url": "https://www.lidl.de/p/nike-damen-funktionsthight-pro/p100390016"
   },
   {
     "store": "lidl",
@@ -2814,6 +4290,10 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/livarno-led-tannengirlande-5-m/p100411400?shopLookId=900000613"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/livarno-led-badleuchte/p100394896?shopLookId=900000025"
   },
   {
     "store": "lidl",
@@ -2841,15 +4321,15 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-men-herren-premium-lammfellhausschuhe/p100410693"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/esmara-men-herren-cargo-joggers/p100411197"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/esmara-men-herren-pyjama/p100411575"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-men-herren-grobstrick-troyer/p100411997"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/esmara-men-herren-pyjama/p100409895"
   },
   {
     "store": "lidl",
@@ -2905,7 +4385,7 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/bosch-kaffeevollautomat-verocup-tie20109-mit-milchaufschaeumer/p100366676"
+    "url": "https://www.lidl.de/p/melitta-kaffeevollautomat-ci-touch-630-112/p100400468"
   },
   {
     "store": "lidl",
@@ -2913,11 +4393,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/6-x-0-75-l-flasche-weinpaket-ca-del-lago-winemaker-s-choice-lugana-dop-trocken-weisswein/p800014280"
+    "url": "https://www.lidl.de/p/6-x-0-75-l-flasche-weinpaket-plan-de-dieu-cotes-du-rhone-villages-aop-trocken-rotwein/p800011888"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/6-x-0-75-l-flasche-weinpaket-plan-de-dieu-cotes-du-rhone-villages-aop-trocken-rotwein/p800011888"
+    "url": "https://www.lidl.de/p/6-x-0-75-l-flasche-weinpaket-ca-del-lago-winemaker-s-choice-lugana-dop-trocken-weisswein/p800014280"
   },
   {
     "store": "lidl",
@@ -2925,19 +4405,11 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/vino-rosado-tempranillo-3-l-bag-in-box-trocken-rosewein-2025/p100336259"
+    "url": "https://www.lidl.de/p/rheinhessen-wine-lovers-traumpaar-weissburgunder-grauburgunder-trocken-weisswein-2025/p100355617"
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/deidesheimer-weinmanufaktur-forster-mariengarten-riesling-pfalz-qba-trocken-weisswein-2024/p100299776"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/silvaner-kabinett-bocksbeutel-franken-qba-trocken-weisswein-2025/p100364696"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/6-x-0-75-l-weinpaket-sansibar-deluxe-prosecco-treviso-doc-brut-schaumwein/p800009739"
+    "url": "https://www.lidl.de/p/cepa-lebrel-rioja-crianza-doca-trocken-rotwein-2021/p100197448"
   },
   {
     "store": "lidl",
@@ -2945,11 +4417,15 @@
   },
   {
     "store": "lidl",
-    "url": "https://www.lidl.de/p/cepa-lebrel-rioja-crianza-doca-trocken-rotwein-2021/p100197448"
+    "url": "https://www.lidl.de/p/deidesheimer-weinmanufaktur-forster-mariengarten-riesling-pfalz-qba-trocken-weisswein-2024/p100299776"
   },
   {
-    "store": "mueller",
-    "url": "https://www.mueller.de/p/gibts-das-auch-mit-liebe-PPN3163494/"
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/6-x-0-75-l-weinpaket-sansibar-deluxe-prosecco-treviso-doc-brut-schaumwein/p800009739"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/alma-mora-select-reserve-malbec-argentinien-trocken-rotwein-2024/p100360529"
   },
   {
     "store": "mueller",
@@ -2957,11 +4433,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/die-ehefrau-was-hat-sie-zu-verbergen-PPN3179983/"
+    "url": "https://www.mueller.de/p/gibts-das-auch-mit-liebe-PPN3163494/"
   },
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/die-suche-PPN3197588/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/die-ehefrau-was-hat-sie-zu-verbergen-PPN3179983/"
   },
   {
     "store": "mueller",
@@ -3025,11 +4505,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/kaiser-verschiebbares-herdbackblech-delicious-405694/"
+    "url": "https://www.mueller.de/p/leonardo-glas-puccini-sekt-741602/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/leonardo-glas-puccini-sekt-741602/"
+    "url": "https://www.mueller.de/p/kaiser-verschiebbares-herdbackblech-delicious-405694/"
   },
   {
     "store": "mueller",
@@ -3037,11 +4517,11 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/peleg-halterung-fuer-rasierer-mr-razor-2351770/"
+    "url": "https://www.mueller.de/p/trendshop-vorratsglas-bambusdeckel-kreise-1l-IPN3008716/"
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/trendshop-vorratsglas-bambusdeckel-kreise-1l-IPN3008716/"
+    "url": "https://www.mueller.de/p/peleg-halterung-fuer-rasierer-mr-razor-2351770/"
   },
   {
     "store": "mueller",
@@ -3097,7 +4577,7 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/jean-paul-gaultier-classique-eau-de-toilette-5371039977/"
+    "url": "https://www.mueller.de/p/versace-crystal-noir-eau-de-parfum-5877398587/"
   },
   {
     "store": "mueller",
@@ -3109,15 +4589,15 @@
   },
   {
     "store": "mueller",
-    "url": "https://www.mueller.de/p/neonail-touch-of-magic-adventskalender-PPN3220861/"
-  },
-  {
-    "store": "mueller",
     "url": "https://www.mueller.de/p/m-asam-adventskalender-asambeauty-PPN3218991/"
   },
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/m-asam-magic-finish-adventskalender-PPN3218978/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/neonail-touch-of-magic-adventskalender-PPN3220861/"
   },
   {
     "store": "mueller",
@@ -3138,5 +4618,577 @@
   {
     "store": "mueller",
     "url": "https://www.mueller.de/p/ipuro-raumduft-cortina-lights-PPN3224304/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/bacardi-rum-carta-blanca-halloween-edition-2026-PPN3219957/?itemId=3219957"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/gillette-fusion-one-rasierer-elektrisch-trimmer-PPN3175572/?itemId=3175572"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/medicube-age-r-booster-pro-x2-PPN3229172/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/fa-pflegende-duschcreme-mystic-moments-250ml-197780/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/fa-men-2in1-koerper-haar-duschgel-dark-passion-250ml-34790/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/fa-duschcreme-soft-coconut-milk-2724646/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/fa-duschcreme-blueberry-joghurt-2757812/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/dove-men-care-duschgel-clean-comfort-5856372339/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/fa-duschgel-fresh-sport-2735378/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/oclean-elektrische-zahnbuerste-flow-s-PPN3154832/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/mister-size-kondome-s-49mm-2800885/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lenor-unstoppables-waescheparfuem-fresh-sensations-PPN3107164/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/durex-kondome-intense-IPN2888465/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/babymoov-luftbefeuchter-hygro-plus-PPN3172168/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ogx-hitzeschutzspray-flexible-control-shine-argan-oil-of-morroco-PPN3133666/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/wiking-077655-1-32-kotte-tanksattelauflieger-garant-tsa-30-000-weissalu-IPN2878048/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/wiking-077657-1-32-krampe-rollbandwagen-sb-ii-30-1070-rot-IPN2878051/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/wiking-077653-1-32-man-tgs-18-510-4x4-bl-2-achs-zugmaschine-rot-IPN2878040/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/carrera-evolution-vw-bus-t2b-jaegermeister-PPN3186347/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/wiking-077650-1-32-man-tgs-18-510-4x4-bl-2-achs-zugm-ackerdiesel-IPN2878033/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/carrera-evolution-mclaren-720s-gt3-enduro-motorsport-no-77-british-gt-2024-PPN3186342/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/minecraft-nintendo-switch-2-PPN3224519/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/masters-of-the-universe-steelbook-4k-uhd-blu-ray-PPN3218823/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/masters-of-the-universe-PPN3218821/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/masters-of-the-universe-4k-uhd-blu-ray-PPN3218822/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/kraken-erwachen-der-tiefe-PPN3234550/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/masters-of-the-universe-PPN3218820/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/steckerlfischfiasko-PPN3228261/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/until-dawn-2tm-standard-edition-playstation-5-PPN3231944/?itemId=3231944"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ea-sports-fc-27-playstation-4-PPN3221832/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ea-sports-fc-27-xbox-series-x-PPN3221839/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/onimusha-way-of-the-sword-playstation-5-PPN3208840/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lets-sing-2026-2-mikrofone-playstation-5-PPN3153093/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lets-sing-2026-nintendo-switch-PPN3153092/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ea-sports-fc-27-playstation-5-PPN3220109/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/korres-smart-yoghurttm-probiotisches-superserum-2813626/?itemId=2813626"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/nuxe-super-serum-10-advanced-PPN3218805/?itemId=3218805"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/michael-droste-laux-basisches-edelsteinbad-366490790/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ahava-cleanse-balancing-toner-640913/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ahava-cleanse-purifying-mud-mask-sachet-2066592/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ahava-body-essential-hydration-mineral-body-lotion-382496364/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ahava-bodylotion-sea-kissed-PPN3143460/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/speick-original-deo-stick-4846/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/dr-grandel-adventskalender-PPN3213461/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/loccitane-en-provence-adventskalender-PPN3221896/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/terra-naturi-winter-fruit-glow-geschenkpackung-PPN3185964/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/terra-naturi-cozy-hands-geschenkpackung-PPN3185966/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/sante-nature-glow-glossing-PPN3228903/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/sante-lip-melt-PPN3223902/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/cleanmaxx-mikrofaser-reinigungstuecher-PPN3196983/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rbv-birkmann-vollbackform-lamm-IPN2979217/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/bodum-teebereiter-assam-1l-IPN2341442/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/cleanmaxx-akku-auto-handstaubsauger-IPN3077836/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/p-os-paw-patrol-trinkflasche-nina-330ml-PPN3189600/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/medisana-infrarot-fieberthermometer-ftn-PPN3184216/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/le-creuset-runder-braeter-signature-20cm-PPN936822/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/le-creuset-ovaler-braeter-signature-29cm-IPN430390/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/silit-topfset-achat-4-tlg-2343718/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/kitchenaid-kuechenmaschine-5ksm175ps-PPN2624521/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/wmf-topfset-brilliant-5-tlg-PPN2601442/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rotho-lisora-aufbewahrungsbox-mit-deckel-xl-PPN3217241/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/keeeper-aufbewahrungsbox-minions-kevin-10l-PPN3196875/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rotho-lisora-aufbewahrungsbox-mit-deckel-m-PPN3216952/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rotho-lisora-korb-xs-PPN3216839/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rotho-lisora-korb-l-PPN3216858/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/keeeper-aufbewahrungsbox-minions-bob-6l-PPN3196873/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/miamor-katzensnack-trinkfein-vitaldrink-mit-huhn-2386491/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rinti-hundenassfutter-kennerfleisch-gefluegelherzen-2057936/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rinti-hundenassfutter-kennerfleisch-huhn-2057924/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rinti-hundenassfutter-kennerfleisch-wild-2195669/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rinti-hundenassfutter-kennerfleisch-senior-huhn-2734954/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/rinti-hundenassfutter-kennerfleisch-schinken-2057611/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-giftkoeder-schutznetz-schwarz-hundezubehoer-2742808/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/hunter-hunde-dressurhalsung-freestyle-2753318/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/beaphar-katzenstreu-multi-frisch-vanille-melone-2801440/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-latex-smiley-hantel-squeaker-19-cm-hunde-spielzeug-2741845/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-hundespielzeug-dentafun-mintfresh-baseball-gummi-7cm-2742695/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-baumwollgemisch-spieltau-37-cm-hunde-spielezug-2741229/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-hunde-pfeife-aus-kunststoff-mass-6-cm-2741031/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/beaphar-hundepflege-bio-traenenfrei-lotion-2800871/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-hundespielzeug-junior-schnuller-2748147/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/trixie-rustic-fettleder-halsband-heartbeat-braun-2742549/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/move-up-damen-feinstrumpfhose-transparent-line-15-den-5736187164/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/move-up-damen-feinstrumpfhose-seidenglanz-line-20-den-5736187162/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/move-up-damen-feinstrumpfhose-city-line-20-den-5736049429/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/move-up-damen-feinstrumpfhose-micro-look-60-den-6348935538/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/move-up-damen-feinstrumpfhose-satin-dream-20-den-5736187171/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/move-up-damen-strumpfhose-baumwolle-6352567133/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/woolly-hugs-sockenwolle-weltrekord-4-fach-PPN3196924/?itemId=3196925"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/iron-flame-flammengekuesst-PPN3211961/?itemId=3211961"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/heated-rivalry-PPN3195192/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/warm-me-in-winter-eine-sugar-glazed-romance-PPN3218614/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/bewitchingly-hers-PPN3218630/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/nightweaver-PPN3174723/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/new-memories-PPN3218460/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/seven-ways-to-tell-a-lie-PPN3119711/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/10-minuten-yoga-gegen-alltagswehwehchen-IPN3023000/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/mynotes-papeterie-notizbuch-a5-sei-bei-dir-PPN3138674/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/akupressur-PPN3096379/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/das-high-protein-kochbuch-IPN2883325/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/gluecklich-und-zufrieden-IPN3023290/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/yoga-fuer-mehr-energie-und-ruhe-PPN3169287/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/dethlefsen-balk-tee-baeren-ingwer-zitrone-IPN2983177/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/kultbohne-kaffee-bohnen-espresso-the-barista-2478871/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/cha-cult-pyramidenbeutel-im-sachet-rotbuschteemischung-IPN2983163/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/dethlefsen-balk-tee-baerenholunder-rhabarber-IPN2983198/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/home-by-berner-teebox-beste-laune-alles-gute-IPN2946493/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/cha-cult-pyramidenbeutel-im-sachet-gruener-tee-IPN2983145/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/kleinstadt-roastery-roasted-allrounder-no-09-IPN3061163/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/gourmet-berner-sonnige-zeiten-fruechte-kraeutertee-mischung-2747954/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/snocks-unisex-socken-leo-crew-2er-pack-PPN3194391/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/biberna-jersey-spannbetttuch-90-100x200cm-IPN3064437/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/castell-jersey-spannbetttuch-100x200cm-PPN3201001/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/puma-herren-boxer-everyday-basic-2er-pack-PPN3171655/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lotto-herren-boxershorts-comfort-3er-pack-PPN3191245/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/dais-periodenunterwaesche-night-boxer-PPN3194233/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/puma-damen-bh-animal-print-PPN3174908/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/puma-damen-string-animal-print-2er-pack-PPN3174938/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/fila-damen-unterhose-string-elastisch-mit-logo-3er-pack-PPN3187740/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/snuggs-periodenunterwaesche-teen-schwarz-PPN3205550/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/dais-periodenunterwaesche-cheeky-PPN3194238/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/happy-socks-herren-boxershorts-super-dad-2er-pack-PPN3194533/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/happy-socks-herren-boxershorts-cherry-3er-pack-PPN3219646/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/happy-socks-herren-boxershorts-kisses-3er-pack-PPN3219662/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/bella-casa-servietten-33x33cm-PPN3168460/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/bella-casa-servietten-24x24cm-PPN3168117/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/ti-flair-servietten-simonetta-33x33cm-IPN3071686/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/kela-tischset-45x30cm-IPN3015642/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/bella-casa-servietten-bayernraute-33x33cm-IPN3072876/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/kela-tischset-kimara-6235758142/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lego-ninjago-zanes-action-mech-ninja-spielzeug-mit-3-minifiguren-71827-IPN3060679/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lego-friends-baumhaus-set-mit-spielzeughaus-geschenk-fuer-maedchen-42652-IPN3060835/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lego-technic-monster-jam-thunderroarus-spielzeug-monstertruck-42200-IPN3060790/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lego-technic-monster-jam-digatron-monstertruck-fuer-kinder-42199-IPN3060787/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/lego-ninjago-kais-sturmreiter-mech-fliegendes-motorrad-spielzeug-71830-IPN3060685/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/donkey-kong-country-returns-hd-nintendo-switch-IPN3031730/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/braun-elektrorasierer-series-7-72-c7200s-PPN3221082/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/prada-paradigme-eau-de-parfum-PPN3121785/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/monster-high-x-wednesday-sammelpuppe-bianca-barclay-PPN3111152/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/cellularline-table-stand-universal-fuer-smartphones-und-tablets-white-IPN2908684/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/playmobil-71841-magic-unicorns-sammeleinhorn-himmelsrose-mit-fee-PPN3104802/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/monster-high-dawn-of-the-dance-draculaura-puppe-mit-kleid-und-zubehoer-PPN3200789/"
+  },
+  {
+    "store": "mueller",
+    "url": "https://www.mueller.de/p/monster-high-dawn-of-the-dance-lagoona-blue-puppe-mit-kleid-zubehoer-und-puppenstaender-PPN3200767/"
   }
 ]
