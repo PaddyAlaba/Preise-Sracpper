@@ -24,7 +24,7 @@ const STORES = require("./stores.config.js");
 const { sicherSchreiben } = require("./schreiben.js");
 const { parseOfferPrice, euro } = require("./preis.js");
 const { katalog, globusAdressen } = require("./katalog.js");
-const { directProduct, productFromJsonLd, fullTitle } = require("./marktdaten.js");
+const { fetchHtml, dmUrls, directProduct, productFromJsonLd, fullTitle } = require("./marktdaten.js");
 
 const intEnv = (n, d) => { const v = parseInt(process.env[n], 10); return Number.isFinite(v) ? v : d; };
 const CONFIG = {
@@ -36,7 +36,7 @@ const CONFIG = {
   urlFile: "product-urls.json",
   maxAgeDays: 45, // Preise, die so lange nicht bestätigt wurden, fliegen raus
 };
-const DIRECT = new Set(["lidl", "globus"]);
+const DIRECT = new Set(["lidl", "globus", "dm"]);
 // Diese Märkte liefert katalog.js vollständig – einzelne Produktseiten sind dort überflüssig
 const BY_CATALOG = new Set(["aldi"]);
 const BLOCK_LIMIT = 8; // so viele Fehlschläge in Folge → Markt für diesen Lauf überspringen
@@ -138,7 +138,9 @@ async function main() {
   if (!CONFIG.only.length) for (const r of await katalog()) results.set(keyOf(r.url), mergeResult(results.get(keyOf(r.url)), r));
   // 2) Übrige Märkte Produkt für Produkt
   const globus = !CONFIG.only.length || CONFIG.only.includes("globus") ? await globusAdressen().catch(() => []) : [];
-  const urls = [...globus.map(url => ({ store: "globus", url })), ...readJson(CONFIG.urlFile).filter(p => !BY_CATALOG.has(p.store))];
+  const dm = !CONFIG.only.length || CONFIG.only.includes("dm") ? await fetchHtml("https://www.dm.de/product-sitemap.xml").then(dmUrls).catch(e => { console.log(`✗ [dm] Sitemap: ${e.message}`); return []; }) : [];
+  if (dm.length) console.log(`🔎 [dm] ${dm.length} dmBio-Adressen gefunden`);
+  const urls = [...globus.map(url => ({ store: "globus", url })), ...dm.map(url => ({ store: "dm", url })), ...readJson(CONFIG.urlFile).filter(p => !BY_CATALOG.has(p.store))];
   const batch = planBatch(urls, existing.filter(r => !BY_CATALOG.has(Object.keys(STORES).find(k => STORES[k].storeId === r.storeId))), CONFIG);
   console.log(`📋 ${urls.length} Adressen, ${existing.length} Produkte im Katalog, dieser Lauf: bis zu ${batch.length} (max. ${CONFIG.budgetMin} Min.)`);
   const save = () => { const l = finalize(results); sicherSchreiben(CONFIG.outFile, `[\n${l.map(x => JSON.stringify(x)).join(",\n")}\n]\n`); return l; };

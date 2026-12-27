@@ -353,6 +353,32 @@ function toOffer(store, storeId, i) {
   };
 }
 
+/* ── denns BioMarkt: Angebotsdaten der eigenen Website (robots.txt erlaubt alles) ── */
+const DENNS_URL = "https://www.biomarkt.de/page-data/angebote/page-data.json", dez = t => num(String(t ?? "").trim().replace(/\.(?=\d{3})/g, "").replace(",", "."));
+function dennsItems(json) {
+  const nodes = json?.result?.data?.noLimitOffers?.nodes, out = [];
+  for (const o of Array.isArray(nodes) ? nodes : []) {
+    const price = dez(o?.price), app = dez(o?.priceApp), old = dez(o?.priceb), day = v => (/^\d{4}-\d\d-\d\d$/.test(v || "") ? v : null);
+    if (!price || o.hidden || (o.land && o.land !== "de") || !clean(o.title)) continue; // „20 % auf …" ohne Preis ist kein Artikelangebot
+    let pack = clean(o.subtitle).replace(/^je\s+/i, "");
+    // „0" oder leer: Der Grundpreis verrät die Menge („5,49 €, 1 kg = 54,90" → 100 g)
+    if (!/[1-9]/.test(pack)) { const g = String(o.pricec || "").match(/^1 (kg|l) ?= ?([\d,]+)$/), n = g ? Math.round(price / dez(g[2]) * 1000) : 0; pack = n >= 10 ? `${n} ${g[1] === "kg" ? "g" : "ml"}` : /pack/i.test(pack) ? "" : pack; }
+    const frozen = /^\*{3}/.test(o.title), name = clean(o.title).replace(/^\*+\s*/, "").replace(/(\p{Ll})- (?=\p{Lu})/gu, "$1-").replace(/\b(\p{L}+)-(?=\p{Ll})/gu, "$1");
+    out.push({ id: String(o.itemno || o._id || ""), title: `${fullTitle(o.brand, name, pack)}${frozen ? " (tiefgekühlt)" : ""}`, price, oldPrice: old && old > price ? old : null, cardPrice: app && app < price ? app : null, cardLabel: app && app < price ? "App" : null,
+      validFrom: day(o.validfrom), validUntil: day(o.validto), image: /^https:\/\//.test(o.image || "") ? o.image : o.offerImage?.image?.asset?.url || null, url: "https://www.biomarkt.de/angebote/" });
+  }
+  return out;
+}
+
+/* ── dm: Normalpreise von dmBio. Adressen aus der Produkt-Sitemap, Preis aus den Daten der Produktseite.
+   Die Produktsuche ist per robots.txt gesperrt und wird nicht benutzt. ── */
+const dmUrls = xml => [...new Set([...xml.matchAll(/<loc>\s*(https:\/\/www\.dm\.de\/p\/d\/\d+\/dmbio-[^<\s]+)/g)].map(m => m[1]))];
+function dmProduct(d) {
+  const price = dez(clean(d?.price?.price?.current?.value).replace(/\s*€$/, "")), area = d?.breadcrumbs?.[0], title = clean(d?.title?.headline || d?.title || String(d?.a11yLabel || "").split(";")[0]);
+  if (!price || !title) return null;
+  return { title: fullTitle(d.brand?.name, title, ""), price: euro(price), oldPrice: null, discountPercent: null, image: d.images?.[0]?.src || null, variants: [], storage: null, cat: area === "Baby & Kind" ? "Baby & Kind" : "Lebensmittel" };
+}
+
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 /** Alle direkt lesbaren Angebote. Ein Fehler bei einem Markt stoppt den anderen nicht. */
 async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml, previous = [], today = isoDay(Date.now() / 1000), kauflandFilialen = [], kauflandCache = null, pennyRegionen = [] } = {}) {
@@ -378,6 +404,7 @@ async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml
     ["Kaufland", "kaufland", () => kauflandOffers(get, { filialen: kauflandFilialen, cache: kauflandCache, delayMs, log })],
     ["ALDI Süd", "aldi_s", () => aldiSuedOffers(get, today, delayMs, log)],
     ["Norma", "norma", () => normaOffers(get, delayMs)],
+    ["denns BioMarkt", "denns", async () => dennsItems(JSON.parse(await get(DENNS_URL)))],
     ["PENNY", "penny", () => pennyOffers(get, previous, delayMs, log, pennyRegionen)],
   ]) {
     try { log(`✅ [${name}] ${add(name, id, await load())}`); } catch (e) { log(`✗ [${name}] ${e.message}`); }
@@ -393,6 +420,7 @@ function packText(t) {
 }
 /** Produktseite ohne Browser lesen (ALDI Nord, LIDL). null = keine Daten → Browser versuchen. */
 async function directProduct(storeKey, url, get = fetchHtml) {
+  if (storeKey === "dm") { const id = url.match(/\/p\/d\/(\d+)\//)?.[1]; if (!id) return null; const r = dmProduct(JSON.parse(await get(`https://shopping.services.dmtech.com/product/detail/DE/dan/${id}`))); if (!r) throw new Error("kein eindeutiger Preis"); return r; }
   const html = await get(url), ld = productFromJsonLd(html);
   if (storeKey === "aldi") {
     const id = url.match(/-(\d+)\.html/)?.[1], i = aldiNordItems(html).find(x => x.id === id || x.url === url);
@@ -407,4 +435,4 @@ async function directProduct(storeKey, url, get = fetchHtml) {
   return { title: fullTitle(ld.brand, ld.name, ""), price: euro(ld.price), oldPrice: null, discountPercent: null, image: ld.image, variants: [], storage: null };
 }
 
-module.exports = { productFromJsonLd, aldiNordItems, lidlCampaignLinks, lidlTiles, kauflandItems, kauflandOffers, pennyAlleRegionen, pennyItems, pennyPrices, applyPenny, flyerWeek, aldiSuedItems, normaPages, normaItems, directOffers, directProduct, packText, fullTitle, fetchHtml };
+module.exports = { dennsItems, dmUrls, dmProduct, productFromJsonLd, aldiNordItems, lidlCampaignLinks, lidlTiles, kauflandItems, kauflandOffers, pennyAlleRegionen, pennyItems, pennyPrices, applyPenny, flyerWeek, aldiSuedItems, normaPages, normaItems, directOffers, directProduct, packText, fullTitle, fetchHtml };

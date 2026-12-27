@@ -122,7 +122,7 @@ module.exports = {
     name: "dm-drogerie markt",
     storeId: "dm",
     domain: "dm.de",
-    status: "unverified",
+    status: "verified", // 27.12.2026: dmBio-Normalpreise aus den Produktseiten (marktdaten.js), Adressen aus der Sitemap
     type: "product-page",
     selectors: {
       price: [".price", "[data-dmid='price']", ".product-price"],
