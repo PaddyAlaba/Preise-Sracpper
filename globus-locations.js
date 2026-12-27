@@ -67,6 +67,5 @@ const GLOBUS_FILIALEN = { // slug: [Breite, Länge, Name]
   "zell": [50.0284, 7.1936, "Zell"],
   "zwickau": [50.7071, 12.4961, "Zwickau"],
 };
-const GLOBUS_LOCATIONS = Object.keys(GLOBUS_FILIALEN);
 
-module.exports = { GLOBUS_LOCATIONS, GLOBUS_FILIALEN };
+module.exports = { GLOBUS_FILIALEN };

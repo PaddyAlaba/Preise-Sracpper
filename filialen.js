@@ -3,7 +3,7 @@
  * Die App sucht aus filialen.json die nächste Filiale zum eingegebenen Standort. Der Standort
  * selbst verlässt das Handy nicht.
  *   liste:  [Breite, Länge, Name, Nummer/Slug, Bit]   nurIn (am Angebot): Bitfeld als Base64
- *   kaufland: Bit = Filiale · penny: Bit = Verkaufsregion · globus: Angebot trägt den Slug in „branch"
+ *   kaufland: Bit = Filiale · penny: Bit = Verkaufsregion · globus: nur Link zum Prospekt der Markthalle
  */
 const { GLOBUS_FILIALEN } = require("./globus-locations.js");
 
@@ -58,7 +58,7 @@ async function alleFilialen(get, vorher) {
   return {
     stand: new Date().toISOString().slice(0, 10),
     kaufland: { liste: require("./kaufland-filialen.json").map((f, n) => [...f, n]) },
-    globus: { liste: Object.entries(GLOBUS_FILIALEN).map(([slug, [a, b, name]]) => [a, b, name, slug]) },
+    globus: { prospekt: "https://www.globus.de/{key}/aktuelles-prospekt.php", liste: Object.entries(GLOBUS_FILIALEN).map(([slug, [a, b, name]]) => [a, b, name, slug]) },
     ...(penny ? { penny } : {}),
   };
 }

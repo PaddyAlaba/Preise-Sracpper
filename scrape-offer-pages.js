@@ -34,7 +34,6 @@ const { chromium } = require("playwright");
 const fs = require("fs");
 const STORES = require("./stores.config.js");
 const { acceptCookieConsent } = require("./cookie-consent.js");
-const { GLOBUS_LOCATIONS } = require("./globus-locations.js");
 const { parseOfferPrice, euro } = require("./preis.js");
 const { directOffers, fetchHtml } = require("./marktdaten.js");
 const { alleFilialen } = require("./filialen.js");
@@ -81,13 +80,10 @@ const OFFER_PAGES = [
   { store: "aldi_s",    url: "https://www.aldi-sued.de/" }, // ✅ verifiziert (25.07.2026): Startseite zeigt bereits Produkte mit "Spare X%"-Kennzeichnung + durchgestrichenem alten Preis direkt im Text
   // "penny" bewusst NICHT enthalten: shop.penny.de verbietet automatisierten
   // Zugriff über robots.txt (bestätigt 25.07.2026) – wird respektiert.
-  // GLOBUS zeigt filial-spezifische Angebote (anders als die meisten anderen
-  // Märkte) – daher wird JEDE der 64 offiziellen Markthallen einzeln
-  // abgefragt, statt nur einer allgemeinen Seite. Liste siehe globus-locations.js.
-  ...GLOBUS_LOCATIONS.map(slug => ({
-    store: "globus",
-    url: `https://www.globus.de/${slug}/aktuelles-prospekt.php`,
-  })),
+  // GLOBUS bewusst NICHT enthalten: Das Prospekt jeder Markthalle liegt auf ofbt.globus.de, und deren
+  // robots.txt schließt Automaten aus. Die frühere Abfrage der Filialseiten fand deshalb nichts; Treffer gab es
+  // nur auf Seiten ohne eigenen Markt (Essen, Chemnitz …). Die App verlinkt stattdessen das Prospekt der
+  // nächsten Markthalle (filialen.json), Normalpreise kommen aus dem Katalog.
 ];
 
 const DELAY_MS = 3000;

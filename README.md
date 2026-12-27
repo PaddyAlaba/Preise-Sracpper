@@ -423,10 +423,10 @@ vermutest (z. B. Kaufland, dm, Rossmann), und arbeite dich von dort aus vor.
 Die App fragt nach dem Standort und sucht daraus die nächste Filiale. Der Standort bleibt auf dem Handy; dieses Werkzeug liefert nur die Listen.
 
 - `filialen.json`: Filialen mit Koordinaten für Kaufland (789), GLOBUS (60) und PENNY (rund 2.130 Märkte in 44 Regionen).
-- Im Angebot steht `nurIn` (Bitfeld, siehe `filialen.js`) bzw. bei GLOBUS `branch`. Fehlt beides, gilt das Angebot überall.
+- Im Angebot steht `nurIn` (Bitfeld, siehe `filialen.js`). Fehlt es, gilt das Angebot überall.
 - **Kaufland:** Jede Filiale liefert eine Liste ihrer Artikelnummern. Die volle Seite wird nur für wenige Filialen gelesen. Weicht ein Preis ab (`preisRegional`), gilt der Preis der nächsten gelesenen Filiale. Das ist eine Näherung.
 - **PENNY:** Jede Verkaufsregion hat eine eigene Seite `/angebote/<Region>`.
-- **GLOBUS:** 60 statt 64 Märkte. Die Adressen für Chemnitz, Essen, Wesel und Hamburg-Lurup gehören zu keinem Markt aus der Marktauswahl; Essen und Wesel zeigen die Seite eines anderen Markts.
+- **GLOBUS:** keine Angebote. Die Prospekte der Markthallen liegen auf `ofbt.globus.de`, dessen robots.txt Automaten ausschließt. Die App verlinkt das Prospekt der nächsten Markthalle. Normalpreise stehen im Katalog; in einer Stichprobe waren sie in allen Märkten gleich.
 - **Norma, ALDI, LIDL und die übrigen Ketten:** Hier wird nur die allgemeine Angebotsseite gelesen. Norma hat regionale Angebote, deren Filialwahl ist noch nicht gelöst.
 - `kaufland-filialen.json` ist eine feste Liste (Stand 27.12.2026). Neue Filialen immer **ans Ende** anfügen, sonst passen die Bitfelder nicht mehr.
 - `preisverlauf.json`: je Produkt ein Punkt pro Preisänderung (`verlauf.js`), höchstens 100. Die App lädt die Datei nur, wenn der Preisverlauf eingeschaltet ist.
