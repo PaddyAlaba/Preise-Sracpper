@@ -408,7 +408,10 @@ async function scrapeOfferPage(page, storeKey, url, stats, plz = null) {
 }
 
 async function main() {
-  const direct = await directOffers();
+  let previous = []; try { previous = JSON.parse(fs.readFileSync("prospekt-angebote.json", "utf-8")); } catch { /* erster Lauf */ }
+  const direct = await directOffers({ previous: Array.isArray(previous) ? previous : [] });
+  // Märkte, die direkt gelesen wurden, nicht noch einmal über den Browser (sonst doppelt)
+  const have = new Set(direct.map(o => o.storeId));
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({
     userAgent:
@@ -421,6 +424,7 @@ async function main() {
   const allResults = [...direct];
   const stats = { pagesVisited: 0 };
   for (const { store, url, plz } of OFFER_PAGES) {
+    if (have.has(STORES[store]?.storeId)) continue;
     const results = await scrapeOfferPage(page, store, url, stats, plz);
     allResults.push(...results);
     await sleep(DELAY_MS);

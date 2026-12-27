@@ -1,8 +1,8 @@
 /**
  * marktdaten.js
  * ─────────────────────────────────────────────────────────────────────
- * Liest Produkte und Angebote aus den DATEN, die ALDI Nord und LIDL in
- * ihren Seiten selbst mitliefern (schema.org-Produktdaten bzw. eingebettetes
+ * Liest Produkte und Angebote aus den DATEN, die ALDI Nord, ALDI Süd, LIDL,
+ * Kaufland und PENNY in ihren Seiten selbst mitliefern (schema.org-Produktdaten bzw. eingebettetes
  * JSON), statt Preise aus dem sichtbaren Text zu erraten.
  * Geprüft am 27.12.2026 mit echten Seiten.
  * ─────────────────────────────────────────────────────────────────────
@@ -128,6 +128,141 @@ function lidlTiles(html) {
   return [...items.values()];
 }
 
+/* ── Kaufland: Angebotsübersicht mit eingebetteten Daten ──────────── */
+const KAUFLAND_URL = "https://filiale.kaufland.de/angebote/uebersicht.html";
+const amount = t => { const m = String(t ?? "").replace(/(\d)-(\d\d)(?!\d)/, "$1.$2").match(/\d+(?:[.,]\d{1,2})?/); return m ? num(m[0].replace(",", ".")) : null; };
+// JSON-Objekt ab einer Position ausschneiden (dahinter folgt weiterer Skripttext)
+function jsonAt(text, from) {
+  let depth = 0, str = false;
+  for (let i = from; i < text.length; i++) {
+    const c = text[i];
+    if (str) { if (c === "\\") i++; else if (c === '"') str = false; continue; }
+    if (c === '"') str = true;
+    else if (c === "{") depth++;
+    else if (c === "}" && --depth === 0) { try { return JSON.parse(text.slice(from, i + 1)); } catch { return null; } }
+  }
+  return null;
+}
+function kauflandItems(html) {
+  const items = new Map();
+  for (const m of html.matchAll(/window\.SSR\[[^\]]+\]\s*=\s*(?=\{)/g)) {
+    const cycles = jsonAt(html, m.index + m[0].length)?.props?.offerData?.cycles;
+    for (const o of (cycles || []).flatMap(c => c.categories || []).flatMap(c => c.offers || [])) {
+      const normal = num(o.price), card = amount(o.loyaltyFormattedPrice), price = normal || card;
+      const name = clean(o.subtitle || o.title), key = `${o.klNr}|${o.salesFrom}|${price}`;
+      if (!price || !name || items.has(key)) continue;
+      const old = amount(normal ? o.formattedOldPrice : o.loyaltyFormattedOldPrice);
+      // „4 Stück" zum Preis von 3 €: Menge gehört in den Namen, sonst sähe es nach Stückpreis aus
+      const bundle = clean([].concat(o.bbyMessage || [])[0]);
+      const unit = clean(o.unit).replace(/^je\b\s*/i, "");
+      items.set(key, {
+        id: String(o.klNr || ""), title: fullTitle(o.subtitle ? o.title : "", name, unit) + (/^\d+/.test(bundle) ? ` (${bundle} zusammen)` : ""), price,
+        oldPrice: old && old > price ? old : null, oldPriceType: old && old > price && /UVP/i.test(o.formattedOldPrice || "") ? "UVP" : null,
+        cardPrice: normal && card && card < normal ? card : null, cardLabel: card ? "Kaufland Card" : null, onlyWithCard: !normal,
+        validFrom: o.salesFrom || o.dateFrom || null, validUntil: o.salesTo || o.dateTo || null, image: o.listImage || null, url: KAUFLAND_URL,
+      });
+    }
+  }
+  return [...items.values()];
+}
+
+/* ── PENNY: Liste (schema.org) + Einzelseite für den alten Preis ──── */
+function pennyItems(html) {
+  const items = new Map();
+  for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
+    let j; try { j = JSON.parse(m[1]); } catch { continue; }
+    for (const o of walk(j)) {
+      const f = [].concat(o.offers || [])[0], price = num(f?.price);
+      if (o["@type"] !== "Product" || !price || !/^https:\/\/www\.penny\.de\/angebote\//.test(o.url || "") || items.has(o.url)) continue;
+      const app = /app/i.test(f.description || "");
+      items.set(o.url, {
+        id: o.url, title: fullTitle("", o.name, clean(o.description).match(/^je\s+([^(]*\d[^(]*?)\s*(?:\(|$)/)?.[1] || ""), price, oldPrice: null, oldPriceType: null,
+        // In der Liste steht bei App-Artikeln nur der App-Preis; den Normalpreis liefert die Einzelseite
+        listPrice: price, onlyWithCard: app, cardLabel: app ? "PENNY App" : null, cardPrice: null,
+        validFrom: f.validFrom || null, validUntil: f.validThrough || null, image: [].concat(o.image || [])[0] || null, url: o.url,
+      });
+    }
+  }
+  return [...items.values()];
+}
+/** Preisblasen der PENNY-Einzelseite: {price, oldPrice, uvp, app} oder null */
+function pennyPrices(html) {
+  const from = html.indexOf("detail-block__bubble"); if (from < 0) return null;
+  const end = html.indexOf("detail-block__media-container", from);
+  const text = clean(unescapeHtml(html.slice(html.indexOf(">", from) + 1, end < 0 ? from + 4000 : end).replace(/<[^>]*(?:>|$)/g, " ")));
+  const P = "(\\d+(?:[.,-]\\d{2})?)", hit = re => amount(text.match(new RegExp(re, "i"))?.[1]);
+  const price = hit(`Angebotspreis\\s*${P}`), app = hit(`App-preis\\s*${P}`);
+  if (!price && !app) return null;
+  const uvp = hit(`(?:Preisempfehlung|UVP)\\s*${P}`);
+  // Streichpreis: Zahl direkt vor „Angebotspreis", die kein App-Preis ist („6.49 € Angebotspreis 4.99€")
+  const struck = hit(`(?:Streichpreis\\s*${P})`) || hit(`(?:^|\\s)${P}\\s*€\\s*Angebotspreis`);
+  const base = price || app, old = [uvp, struck].find(o => o && o > base) || null;
+  return { price, app, oldPrice: old, uvp: !!old && old === uvp, from: /(?:^|\s)ab\s+Angebotspreis/i.test(text) };
+}
+function applyPenny(item, p) {
+  if (!p || p.from) return item; // „ab"-Preis: kein eindeutiger Artikelpreis, daher kein Rabatt
+  const price = p.price || p.app;
+  return { ...item, price, oldPrice: p.oldPrice, oldPriceType: p.oldPrice && p.uvp ? "UVP" : null,
+    onlyWithCard: !p.price, cardPrice: p.price && p.app && p.app < p.price ? p.app : null, cardLabel: p.app ? "PENNY App" : null, checked: true };
+}
+
+/* ── ALDI Süd: Prospekt-Daten Seite für Seite ─────────────────────── */
+const DAY = 86400000;
+const utcDay = iso => new Date(`${iso}T00:00:00Z`);
+/** ISO-Woche: {slug-Teil "kw53-26", montag, samstag} */
+function flyerWeek(iso, plusWeeks = 0) {
+  const d = utcDay(iso), monday = new Date(+d - ((d.getUTCDay() + 6) % 7) * DAY + plusWeeks * 7 * DAY), thu = new Date(+monday + 3 * DAY);
+  const week = Math.ceil(((thu - Date.UTC(thu.getUTCFullYear(), 0, 1)) / DAY + 1) / 7);
+  return { slug: `kw${String(week).padStart(2, "0")}-${String(thu.getUTCFullYear()).slice(2)}`, monday: monday.toISOString().slice(0, 10), saturday: new Date(+monday + 5 * DAY).toISOString().slice(0, 10) };
+}
+function aldiSuedItems(hotspots, { slug, page, monday, saturday }) {
+  const out = [];
+  for (const q of [].concat(hotspots || []).filter(h => h?.type === "product").flatMap(h => h.products || [])) {
+    const list = num(q.price), sale = num(q.discountedPrice), price = sale || list;
+    if (!price || !q.title || q.removedFromFeed || /^recipe/i.test(q.webshopIdentifier || "")) continue; // Rezepte
+    // „29.12." → Datum im Jahr, das zur Prospektwoche passt
+    const dm = String(q.customLabel1 || "").match(/^(\d{1,2})\.(\d{1,2})\./);
+    const start = dm && [0, 1, -1].map(y => `${+monday.slice(0, 4) + y}-${dm[2].padStart(2, "0")}-${dm[1].padStart(2, "0")}`).find(x => Math.abs(utcDay(x) - utcDay(monday)) <= 10 * DAY);
+    out.push({
+      id: String(q.webshopIdentifier || q.id), title: fullTitle(q.brand, q.title, clean(q.customLabel2).replace(/^je\b\s*/i, "")), price,
+      oldPrice: sale && list > sale ? list : null, oldPriceType: null, validFrom: start || monday, validUntil: saturday,
+      image: q.photoSharingUrl || null, url: `https://prospekt.aldi-sued.de/${slug}/page/${page}`,
+    });
+  }
+  return out;
+}
+async function aldiSuedOffers(get, today, delayMs, log) {
+  const items = new Map();
+  for (const plus of [0, 1]) {
+    const w = flyerWeek(today, plus);
+    if (w.saturday < today) continue;
+    const slug = `${w.slug}-op-mp`, base = `https://prospekt.aldi-sued.de/${slug}`;
+    let pages; try { pages = JSON.parse(await get(`${base}/data.json`)).numPages; } catch { log(`  ℹ️  [ALDI Süd] ${slug} noch nicht verfügbar`); continue; }
+    let failed = 0;
+    for (let n = 1; n <= Math.min(pages || 0, 80); n++) {
+      await sleep(delayMs / 3);
+      try { for (const i of aldiSuedItems(JSON.parse(await get(`${base}/page/${n}/hotspots_data.json`)), { slug, page: n, ...w })) if (!items.has(i.id)) items.set(i.id, i); }
+      catch { failed++; }
+    }
+    log(`  📄 [ALDI Süd] ${slug}: ${pages} Seiten${failed ? `, ${failed} nicht lesbar` : ""}`);
+  }
+  return [...items.values()];
+}
+async function pennyOffers(get, previous, delayMs, log) {
+  const items = pennyItems(await get("https://www.penny.de/angebote")), prev = new Map(previous.filter(o => o.storeId === "penny" && o.checked).map(o => [`${o.url}|${o.listPrice}|${o.validFrom}`, o]));
+  let loaded = 0, failed = 0, row = 0;
+  const out = [];
+  for (const i of items) {
+    const p = prev.get(`${i.url}|${i.listPrice}|${i.validFrom}`);
+    if (p) { out.push({ ...i, price: num(p.price.replace(",", ".")), oldPrice: p.oldPrice ? num(p.oldPrice.replace(",", ".")) : null, oldPriceType: p.oldPriceType, cardPrice: p.cardPrice ? num(p.cardPrice.replace(",", ".")) : null, cardLabel: p.cardLabel, onlyWithCard: !!p.onlyWithCard, checked: true }); continue; }
+    if (row >= 8) { out.push(i); continue; } // Einzelseiten nicht erreichbar: Liste trotzdem behalten
+    await sleep(delayMs / 2);
+    try { out.push(applyPenny(i, pennyPrices(await get(i.url)))); loaded++; row = 0; } catch { out.push(i); failed++; row++; }
+  }
+  log(`  📄 [PENNY] ${loaded} Einzelseiten neu gelesen, ${items.length - loaded - failed} aus dem letzten Lauf übernommen${failed ? `, ${failed} nicht lesbar` : ""}`);
+  return out;
+}
+
 /* ── In das Format von prospekt-angebote.json ─────────────────────── */
 function toOffer(store, storeId, i) {
   return {
@@ -135,13 +270,16 @@ function toOffer(store, storeId, i) {
     oldPrice: i.oldPrice ? euro(i.oldPrice) : null, oldPriceType: i.oldPriceType,
     discountPercent: i.oldPrice ? Math.round((1 - i.price / i.oldPrice) * 100) : null,
     validFrom: i.validFrom, validUntil: i.validUntil, scrapedAt: new Date().toISOString(), branch: null, plz: null,
+    // Preis nur mit Karte/App: cardPrice = zusätzlicher Kartenpreis, onlyWithCard = price gilt NUR mit Karte/App
+    ...(i.cardPrice ? { cardPrice: euro(i.cardPrice) } : {}), ...(i.cardLabel ? { cardLabel: i.cardLabel } : {}), ...(i.onlyWithCard ? { onlyWithCard: true } : {}),
+    ...(i.listPrice ? { listPrice: i.listPrice, checked: !!i.checked } : {}),
   };
 }
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 /** Alle direkt lesbaren Angebote. Ein Fehler bei einem Markt stoppt den anderen nicht. */
-async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml } = {}) {
-  const today = isoDay(Date.now() / 1000), out = [];
+async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml, previous = [], today = isoDay(Date.now() / 1000) } = {}) {
+  const out = [];
   const add = (store, id, items) => {
     const fresh = items.filter(i => !i.validUntil || i.validUntil >= today);
     out.push(...fresh.map(i => toOffer(store, id, i)));
@@ -159,6 +297,13 @@ async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml
     }
     log(`✅ [LIDL] ${add("LIDL", "lidl", [...items.values()])}`);
   } catch (e) { log(`✗ [LIDL] ${e.message}`); }
+  for (const [name, id, load] of [
+    ["Kaufland", "kaufland", async () => kauflandItems(await get(KAUFLAND_URL))],
+    ["ALDI Süd", "aldi_s", () => aldiSuedOffers(get, today, delayMs, log)],
+    ["PENNY", "penny", () => pennyOffers(get, previous, delayMs, log)],
+  ]) {
+    try { log(`✅ [${name}] ${add(name, id, await load())}`); } catch (e) { log(`✗ [${name}] ${e.message}`); }
+  }
   return out;
 }
 
@@ -173,4 +318,4 @@ async function directProduct(storeKey, url, get = fetchHtml) {
   return { title: fullTitle(ld.brand, ld.name, ""), price: euro(ld.price), oldPrice: null, discountPercent: null, image: ld.image, variants: [], storage: null };
 }
 
-module.exports = { productFromJsonLd, aldiNordItems, lidlCampaignLinks, lidlTiles, directOffers, directProduct, fullTitle, fetchHtml };
+module.exports = { productFromJsonLd, aldiNordItems, lidlCampaignLinks, lidlTiles, kauflandItems, pennyItems, pennyPrices, applyPenny, flyerWeek, aldiSuedItems, directOffers, directProduct, fullTitle, fetchHtml };

@@ -2,7 +2,7 @@
 const test = require("node:test"), assert = require("node:assert/strict");
 const { parseOfferPrice } = require("../preis.js");
 const { planBatch, mergeResult, finalize, pickPrice, keyOf } = require("../scrape-markets.js");
-const { aldiNordItems, lidlTiles, lidlCampaignLinks, productFromJsonLd, directOffers, directProduct } = require("../marktdaten.js");
+const { kauflandItems, pennyItems, pennyPrices, applyPenny, flyerWeek, aldiSuedItems, aldiNordItems, lidlTiles, lidlCampaignLinks, productFromJsonLd, directOffers, directProduct } = require("../marktdaten.js");
 const now = new Date().toISOString();
 
 test("Preise: Pfand, Grundpreis und Menge sind kein Verkaufspreis", () => {
@@ -66,4 +66,48 @@ test("schema.org-Produktdaten", async () => {
   assert.equal(productFromJsonLd(ld).price, 12.95);
   assert.equal((await directProduct("lidl", "u", async () => ld)).title, "FRATI Lugana");
   assert.equal(await directProduct("lidl", "u", async () => "<html>"), null);
+});
+
+// ── Kaufland, PENNY, ALDI Süd (Aufbau wie auf den echten Seiten vom 27.12.2026) ──
+const kl = o => ({ klNr: "1", salesFrom: "2026-12-28", salesTo: "2027-01-02", listImage: "i", unit: "je 200-g-Packg.", title: "PATROS", subtitle: "Feta ", price: 1.99, formattedOldPrice: "2.99", ...o });
+const kPage = offers => `<script>window.SSR = window.SSR || {}; window.SSR['x-1'] = ${JSON.stringify({ component: "OfferTemplate", props: { note: "Klammer } im \"Text\"", offerData: { cycles: [{ categories: [{ offers }] }] } } })};foo()</script>`;
+test("Kaufland: Name, alter Preis, UVP, Kartenpreis getrennt, Mengenangebot gekennzeichnet, keine Doppelten", () => {
+  const r = kauflandItems(kPage([kl({ loyaltyFormattedPrice: "1.69*" }), kl({ loyaltyFormattedPrice: "1.69*" }), kl({ klNr: "2", price: 7.99, formattedOldPrice: "UVP 12.99", title: null }),
+    kl({ klNr: "3", price: 3, formattedOldPrice: "3.96", bbyMessage: ["4 Stück", "entspr. pro Fl. 0.75"] }), kl({ klNr: "4", price: 0, formattedOldPrice: null, loyaltyFormattedPrice: "0.99*", loyaltyFormattedOldPrice: "1.29" }), kl({ klNr: "5", price: 0 })]));
+  assert.equal(r.length, 4);
+  assert.deepEqual([r[0].title, r[0].price, r[0].oldPrice, r[0].cardPrice, r[0].cardLabel, r[0].onlyWithCard], ["PATROS Feta, 200-g-Packg.", 1.99, 2.99, 1.69, "Kaufland Card", false]);
+  assert.deepEqual([r[1].title, r[1].oldPrice, r[1].oldPriceType], ["Feta, 200-g-Packg.", 12.99, "UVP"]);
+  assert.match(r[2].title, /\(4 Stück zusammen\)$/);
+  assert.deepEqual([r[3].price, r[3].oldPrice, r[3].onlyWithCard], [0.99, 1.29, true]);
+});
+const bubble = inner => `<div class="detail-block__bubble l-col"> <div class="bubble">${inner}</div> </div> <div class="detail-block__media-container l-col">Angebotspreis 0.01€`;
+const main = p => `<div class="bubble__price"><span class="l-visually-hidden">Angebotspreis ${p}€</span> <span>${p}</span></div>`;
+test("PENNY: Streichpreis, UVP und App-Preis werden unterschieden", () => {
+  assert.deepEqual(pennyPrices(bubble(`<span class="value">6.49</span> <span>€</span>${main("4.99")}`)), { price: 4.99, app: null, oldPrice: 6.49, uvp: false, from: false });
+  assert.deepEqual(pennyPrices(bubble(`<span>UVP</span><span>Unverbindlichle Preisempfehlung</span> <span>0-99</span> <span>€</span>${main("0.69")}`)), { price: 0.69, app: null, oldPrice: 0.99, uvp: true, from: false });
+  const app = pennyPrices(bubble(`<span>Nur mit App</span> <span>App-preis 0.79²€</span> <span>0.79²</span> <span>Unverbindlichle Preisempfehlung 1.49€</span> UVP 1.49 ${main("0.99")}`));
+  assert.deepEqual(app, { price: 0.99, app: 0.79, oldPrice: 1.49, uvp: true, from: false });
+  assert.equal(pennyPrices(bubble(`<span>App-preis 7.99²€</span> <span>7.99²</span> ${main("9.99")}`)).oldPrice, null); // App-Preis ist kein Streichpreis
+  assert.equal(pennyPrices(bubble(`<span class="label">ab</span>${main("3.99")}`)).from, true);
+  assert.equal(pennyPrices("<html>"), null);
+  const item = applyPenny({ price: 0.79, onlyWithCard: true }, app);
+  assert.deepEqual([item.price, item.cardPrice, item.onlyWithCard], [0.99, 0.79, false]);
+});
+const pList = `<script type="application/ld+json">${JSON.stringify({ "@graph": [{ "@type": "Product", name: "NIMM 2 Lachgummi", description: "je 200 g (1 kg = 4.95)", url: "https://www.penny.de/angebote/x/nimm2", image: "i", offers: { price: "0.79", description: "Nur mit App", validFrom: "2026-12-28", validThrough: "2027-01-02" } }] })}</script>`;
+test("PENNY: Liste mit Größe; unveränderte Artikel werden nicht erneut abgerufen", async () => {
+  assert.deepEqual([pennyItems(pList)[0].title, pennyItems(pList)[0].onlyWithCard], ["NIMM 2 Lachgummi, 200 g", true]);
+  let detail = 0;
+  const get = async u => { if (u === "https://www.penny.de/angebote") return pList; if (u.includes("nimm2")) { detail++; return bubble(`<span>App-preis 0.79²€</span> ${main("0.99")}`); } throw new Error("HTTP 403"); };
+  const o = { log() {}, delayMs: 0, get, today: "2026-12-27" }, first = await directOffers(o), second = await directOffers({ ...o, previous: first });
+  assert.equal(detail, 1);
+  assert.deepEqual([second[0].price, second[0].cardPrice, second[0].cardLabel, second[0].onlyWithCard], ["0,99 €", "0,79 €", "PENNY App", undefined]);
+});
+test("ALDI Süd: Prospektwoche über den Jahreswechsel, Rezepte zählen nicht", () => {
+  assert.deepEqual(flyerWeek("2026-12-27", 1), { slug: "kw53-26", monday: "2026-12-28", saturday: "2027-01-02" });
+  assert.equal(flyerWeek("2027-01-04").slug, "kw01-27");
+  const w = { ...flyerWeek("2026-12-28"), slug: "kw53-26-op-mp", page: 8 };
+  const r = aldiSuedItems([{ type: "externalLink" }, { type: "product", products: [
+    { title: "Shrimps-Salat", brand: "ALMARE", price: "2.19", discountedPrice: "1.69", webshopIdentifier: "1_kw53", customLabel1: "28.12.", customLabel2: "je 200-g-Becher" },
+    { title: "Raclette", webshopIdentifier: "recipe-1" }, { title: "Tacos", price: "1.19", webshopIdentifier: "2_kw53", customLabel1: "2.1." }] }], w);
+  assert.deepEqual(r.map(i => [i.title, i.price, i.oldPrice, i.validFrom, i.validUntil]), [["ALMARE Shrimps-Salat, 200-g-Becher", 1.69, 2.19, "2026-12-28", "2027-01-02"], ["Tacos", 1.19, null, "2027-01-02", "2027-01-02"]]);
 });

@@ -414,3 +414,5 @@ vermutest (z. B. Kaufland, dm, Rossmann), und arbeite dich von dort aus vor.
 - **Richtige Preise:** `preis.js` erkennt Pfand, Mengen und Grundpreise (gleiche Logik wie `src/offers.js` in FoCoSm).
 - `oldPriceType: "UVP"` heißt: Vergleich mit der Preisempfehlung des Herstellers, nicht mit dem früheren Marktpreis.
 - Tests: `node --test`
+- **Kaufland, PENNY und ALDI Süd** werden ebenfalls direkt gelesen. Kaufland: bundesweite Standardseite, Preise können je Filiale abweichen. PENNY: der alte Preis kommt von der Einzelseite (`www.penny.de` erlaubt das laut robots.txt, `shop.penny.de` bleibt ausgenommen). ALDI Süd: Prospekt der laufenden und der nächsten Woche.
+- `cardPrice`/`cardLabel`: zusätzlicher Preis mit Karte oder App. `onlyWithCard: true`: `price` gilt NUR mit Karte/App.
