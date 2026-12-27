@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "scrape": "node scrape-markets.js",
+    "test": "node --test",
     "convert": "node convert-to-focosm.js"
   },
   "dependencies": {

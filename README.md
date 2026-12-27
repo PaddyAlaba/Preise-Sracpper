@@ -406,3 +406,11 @@ Browser inspizieren und die Selektoren anpassen) kann ich dir nicht
 abnehmen, weil ich die Seiten selbst nicht sehen kann. Am effizientesten:
 fang mit 2–3 Märkten an, bei denen du einen zentralen Online-Shop
 vermutest (z. B. Kaufland, dm, Rossmann), und arbeite dich von dort aus vor.
+
+## Änderungen am 27.12.2026
+
+- **Katalog wächst wieder:** `scrape-markets.js` liest wieder `product-urls.json` und ergänzt `markt-produkte.json`, statt sie zu überschreiben (Fehler seit 07.08.2026).
+- **ALDI Nord und LIDL ohne Browser:** `marktdaten.js` liest Preise, alte Preise und Gültigkeit aus den mitgelieferten Seitendaten.
+- **Richtige Preise:** `preis.js` erkennt Pfand, Mengen und Grundpreise (gleiche Logik wie `src/offers.js` in FoCoSm).
+- `oldPriceType: "UVP"` heißt: Vergleich mit der Preisempfehlung des Herstellers, nicht mit dem früheren Marktpreis.
+- Tests: `node --test`

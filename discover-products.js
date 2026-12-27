@@ -52,7 +52,9 @@ const START_PAGES = [
   { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/neu-im-sortiment" },
   { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" }, // echter Online-Shop (EDEKA Südwest), nicht die dezentrale Hauptseite
   { store: "netto",     url: "https://www.netto-online.de/angebote/c-N07" }, // ✅ präzisere, echte Angebots-Kategorieseite
-  { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
+  // Lebensmittel-Seiten von LIDL (27.12.2026 geprüft). Die alte Adresse ".../aktuelle-angebote/s10006803" gibt es nicht mehr.
+  { store: "lidl",      url: "https://www.lidl.de/h/alkoholfreies/h10067585" },
+  { store: "lidl",      url: "https://www.lidl.de/h/suesswaren-snacks/h10096205" },
   // "penny" bewusst entfernt: shop.penny.de verbietet automatisierten Zugriff
   // ausdrücklich über robots.txt (bestätigt 25.07.2026) – das respektieren wir.
   { store: "norma",     url: "https://www.norma-online.de/de/angebote/" },

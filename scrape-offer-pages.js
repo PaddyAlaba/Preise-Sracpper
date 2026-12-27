@@ -35,6 +35,8 @@ const fs = require("fs");
 const STORES = require("./stores.config.js");
 const { acceptCookieConsent } = require("./cookie-consent.js");
 const { GLOBUS_LOCATIONS } = require("./globus-locations.js");
+const { parseOfferPrice, euro } = require("./preis.js");
+const { directOffers } = require("./marktdaten.js");
 
 // Nur Märkte, deren konfigurierte Angebots-URL tatsächlich eine echte
 // Prospekt-/Rabatt-Übersichtsseite ist (nicht der allgemeine Produktkatalog).
@@ -42,7 +44,9 @@ const { GLOBUS_LOCATIONS } = require("./globus-locations.js");
 // Startseiten – hier noch einmal explizit als "das ist eine Angebotsseite"
 // gekennzeichnet.
 const OFFER_PAGES = [
-  { store: "lidl",      url: "https://www.lidl.de/de/aktuelle-angebote/s10006803" },
+  // ALDI Nord und LIDL stehen hier nicht: Sie werden ohne Browser direkt aus den
+  // mitgelieferten Daten gelesen (marktdaten.js). Die alte LIDL-Adresse
+  // ".../aktuelle-angebote/s10006803" gibt es nicht mehr (HTTP 404, 27.12.2026).
   { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/angebote" },
   { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" },
   { store: "mueller",   url: "https://www.mueller.de/prospekte/" }, // ✅ verifiziert (27.07.2026): echte strukturierte Preise (UVP + aktueller Preis), NICHT /angebote/
@@ -217,33 +221,21 @@ function buildTileExtractor() {
 
 /**
  * Wandelt die rohen priceTexts einer Kachel in {price, oldPrice} um.
- * Durchgestrichene Preise gelten als "alter Preis", der Rest als aktueller
- * Preis (kleinster nicht-durchgestrichener Wert, falls mehrere gefunden werden
- * – z.B. Grundpreis pro kg neben dem eigentlichen Verkaufspreis).
+ * Früher zählte der kleinste Zahlenwert – dadurch wurden Pfand („+ 0,25 €"),
+ * Mengen („0,015 l (463,33 € je 1 l)") und Grundpreise zu Verkaufspreisen.
+ * Jetzt: zuerst klar ausgeschriebene Preise, Grundpreise nur umgerechnet mit
+ * der Packungsgröße; ist nichts eindeutig, wird die Kachel übersprungen.
  */
 function resolveTilePrices(tile) {
-  const parseNum = (t) => parseFloat(t.replace(",", ".").match(/[\d.]+/)?.[0]);
-  const struck = tile.priceTexts.filter(p => p.strikethrough);
-  let normal = tile.priceTexts.filter(p => !p.strikethrough);
-  // Rückfall: Falls ALLE gefundenen Preise als "durchgestrichen" erkannt wurden
-  // (z.B. weil ein CSS-Rahmen um die ganze Preis-Box fälschlich als
-  // line-through erkannt wurde), lieber den kleinsten Preis trotzdem als
-  // aktuellen Preis verwenden, statt die ganze Kachel wegzuwerfen.
-  if (!normal.length && struck.length) normal = struck;
-  if (!normal.length) return null;
-  // Aktueller Preis: kleinster normaler Preis (Grundpreise pro kg/L sind meist höher als der Stückpreis, außer bei sehr kleinen Mengen –
-  // in der Praxis meist der zuerst gefundene, daher als Fallback den ersten nehmen, wenn "kleinster" unplausibel wirkt)
-  const normalNums = normal.map(p => ({ num: parseNum(p.text), text: p.text })).filter(p => !isNaN(p.num));
-  if (!normalNums.length) return null;
-  const price = normalNums.sort((a,b) => a.num - b.num)[0];
-  // "Alter Preis" nur zählen, wenn er NICHT dieselbe Preis-Liste ist, aus der
-  // wir gerade den aktuellen Preis genommen haben (verhindert, dass sich ein
-  // Preis selbst als "alten Preis" markiert im Rückfall-Fall oben).
-  const oldPrice = (struck.length && normal !== struck) ? struck[0] : null;
-  return {
-    price: price.text.includes("€") ? price.text : price.text + " €",
-    oldPrice: oldPrice ? (oldPrice.text.includes("€") ? oldPrice.text : oldPrice.text + " €") : null,
-  };
+  const isUnit = t => /=|\bje\b|\/\s*\d*\s*(?:kg|g|l|ml|st|stk|stück|wl|m|blatt)\b/i.test(t);
+  const read = p => ({ n: parseOfferPrice(p.text.replace(/^UVP:?\s*/i, ""), tile.name), unit: isUnit(p.text), old: p.strikethrough || /vorher|ehemals|ehemalig|statt/i.test(p.text) });
+  const all = tile.priceTexts.map(read).filter(p => p.n);
+  const olds = all.filter(p => p.old), now = all.filter(p => !p.old);
+  const plain = now.filter(p => !p.unit);
+  const price = (plain.length ? plain : now).map(p => p.n).sort((a, b) => a - b)[0];
+  if (!price) return null;
+  const old = olds.map(p => p.n).find(n => n > price && price / n >= 0.1);
+  return { price: euro(price), oldPrice: old ? euro(old) : null };
 }
 
 async function scrapeOfferPage(page, storeKey, url, stats, plz = null) {
@@ -416,6 +408,7 @@ async function scrapeOfferPage(page, storeKey, url, stats, plz = null) {
 }
 
 async function main() {
+  const direct = await directOffers();
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({
     userAgent:
@@ -425,7 +418,7 @@ async function main() {
   });
   const page = await context.newPage();
 
-  const allResults = [];
+  const allResults = [...direct];
   const stats = { pagesVisited: 0 };
   for (const { store, url, plz } of OFFER_PAGES) {
     const results = await scrapeOfferPage(page, store, url, stats, plz);
@@ -435,11 +428,13 @@ async function main() {
 
   await browser.close();
 
+  if (!allResults.length) { console.log("⚠️  Kein einziges Angebot gefunden – alte Datei bleibt bestehen."); return; }
   fs.writeFileSync("prospekt-angebote.json", JSON.stringify(allResults, null, 2), "utf-8");
   console.log(`\n✅ Fertig. ${allResults.length} echte Prospekt-Angebot(e) gefunden → prospekt-angebote.json`);
 }
 
-main().catch(err => {
+module.exports = { resolveTilePrices };
+if (require.main === module) main().catch(err => {
   console.error("Unerwarteter Fehler:", err);
   process.exit(1);
 });
