@@ -35,6 +35,11 @@ on:
     - cron: "0 5 * * *"      # täglich 5:00 Uhr UTC (6:00/7:00 Uhr deutscher Zeit) – ca. 2.400-2.700 Min./Monat
     # - cron: "0 5 */2 * *"  # ← SPARSAMER: nur jeden 2. Tag, ca. 1.200-1.350 Min./Monat (sicher unter 2.000)
   workflow_dispatch:        # erlaubt manuellen Start über die GitHub-Oberfläche
+    inputs:
+      nur_veroeffentlichen:
+        description: "Nichts auslesen, nur die vorhandenen Daten neu veröffentlichen"
+        type: boolean
+        default: false
 
 # Verhindert, dass sich zwei Läufe überschneiden (z.B. geplanter Lauf +
 # gleichzeitiger manueller Start). Ein neuer Lauf wartet, bis der vorherige
@@ -54,6 +59,8 @@ jobs:
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v5
+        with:
+          ref: main   # aktueller Stand beim Start. Ohne das gilt der Stand vom Auslösen; hat ein Lauf gewartet, ist der veraltet (Konflikt am 27.12.2026)
 
       - name: Node.js einrichten
         uses: actions/setup-node@v6
@@ -61,43 +68,52 @@ jobs:
           node-version: "22"
 
       - name: Abhängigkeiten installieren
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: npm install
 
       - name: Playwright-Browser installieren
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: npx playwright install --with-deps chromium
 
       - name: Produkt-URLs entdecken (Kategorieseiten durchsuchen)
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: node discover-products.js
         continue-on-error: true  # falls keine Kategorieseiten konfiguriert sind, soll das den Lauf nicht abbrechen
         timeout-minutes: 28       # bei bis zu 150 Seiten braucht die Entdeckung deutlich mehr Zeit als vorher
 
       - name: Scraper ausführen
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: node scrape-markets.js
         timeout-minutes: 90       # realistische Kalkulation für 300 Produkte (siehe scrape-markets.js) – nicht der absolute Worst-Case
 
       - name: Echte Prospekt-Angebote von den Übersichtsseiten lesen
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: node scrape-offer-pages.js
         continue-on-error: true  # neue, noch nicht final geschärfte Selektoren – soll den restlichen Lauf nicht abbrechen
-        timeout-minutes: 110       # erhöht: jetzt 64 einzelne GLOBUS-Markthallen zusätzlich zu den anderen Märkten (siehe globus-locations.js)
+        timeout-minutes: 110       # Kaufland (789 Filiallisten) und PENNY (44 Regionen) brauchen Zeit
 
       # ── Müller-Sonderweg: Prospekt liegt als PDF vor, nicht als normale
       # HTML-Seite (siehe README, Abschnitt "Müller-PDF-Prospekt"). Eigener,
       # unabhängiger Pfad mit Python + pdfplumber statt Playwright/HTML.
       - name: Müller-Prospekt-PDF-Adresse finden
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: node find-mueller-pdf-url.js
         continue-on-error: true
         timeout-minutes: 5
 
       - name: Python einrichten (nur für Müller-PDF-Auswertung)
+        if: ${{ !inputs.nur_veroeffentlichen }}
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Python-Abhängigkeiten installieren (nur Müller-PDF)
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: pip install --break-system-packages pdfplumber requests
         continue-on-error: true
 
       - name: Müller-Prospekt-PDF auswerten
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: python3 parse-mueller-flyer.py
         continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung – siehe README
         timeout-minutes: 10
@@ -108,19 +124,23 @@ jobs:
       # Nutzer selbst im Browser-Inspektor gefunden. Python-Umgebung ist
       # durch den Müller-Schritt oben schon eingerichtet.
       - name: LIDL-Prospekt-PDF-Adresse finden (Netzwerk-Abhören)
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: node find-schwarz-leaflet-pdf.js
         continue-on-error: true
         timeout-minutes: 5
 
       - name: LIDL-Prospekt-PDF auswerten
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: python3 parse-lidl-flyer.py
         continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung UND ungetestetes Layout – siehe README
         timeout-minutes: 10
 
       - name: In FoCoSm-Format umwandeln
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: node convert-to-focosm.js
 
       - name: Ergebnisse committen
+        if: ${{ !inputs.nur_veroeffentlichen }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -131,11 +151,15 @@ jobs:
           # Sicherheitsnetz: falls zwischenzeitlich (z.B. durch eine manuelle
           # Bearbeitung im Browser) etwas anderes gepusht wurde, zuerst
           # nachziehen (rebase) und dann erneut versuchen – bis zu 3 Versuche.
+          # „-X theirs": Bei Überschneidungen gelten die Daten DIESES Laufs, es bleiben keine Konfliktmarken zurück.
+          ok=""
           for i in 1 2 3; do
-            git pull --rebase origin main && git push && break
+            if git pull --rebase -X theirs origin main && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
             echo "Push fehlgeschlagen, Versuch $i/3 – erneuter Anlauf nach kurzer Pause…"
             sleep 5
           done
+          if [ -z "$ok" ]; then echo "::warning::Ergebnisse konnten nicht im Repository gespeichert werden."; fi
 
       # ─────────────────────────────────────────────────────────────────
       # Dieses Repository bleibt PRIVAT (Code/Selektoren nicht öffentlich).
@@ -171,20 +195,10 @@ jobs:
           # ⚠️ Repository-Pfad unten anpassen!
           PUBLIC_REPO="PaddyAlaba/focosm-preise-daten"
           git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/${PUBLIC_REPO}.git" public-mirror
-          cp markt-produkte.json public-mirror/markt-produkte.json
-          cp prospekt-angebote.json public-mirror/prospekt-angebote.json 2>/dev/null || true
-          cp filialen.json public-mirror/filialen.json 2>/dev/null || true
-          cp preisverlauf.json public-mirror/preisverlauf.json 2>/dev/null || true
-          cp mueller-prospekt-angebote.json public-mirror/mueller-prospekt-angebote.json 2>/dev/null || true
-          cp lidl-prospekt-angebote.json public-mirror/lidl-prospekt-angebote.json 2>/dev/null || true
+          node daten-pruefen.js . public-mirror   # nur einwandfreie Dateien
           cd public-mirror
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add markt-produkte.json
-          git add prospekt-angebote.json 2>/dev/null || true
-          git add filialen.json 2>/dev/null || true
-          git add preisverlauf.json 2>/dev/null || true
-          git add mueller-prospekt-angebote.json 2>/dev/null || true
-          git add lidl-prospekt-angebote.json 2>/dev/null || true
+          git add -A
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           git push

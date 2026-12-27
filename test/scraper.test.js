@@ -197,3 +197,16 @@ test("Preisverlauf: neuer Punkt nur bei Änderung, gleicher Tag wird ersetzt, En
   h = v(h, r("2026-12-20", "5,00 €")); assert.deepEqual(h["https://a/1"], [["2026-12-27", 1.29]]); // älterer Stand zählt nicht
   assert.deepEqual(v(h, r("2026-12-30", "+ 0,25 € Pfand")), h);
 });
+
+test("Veröffentlichung: beschädigte oder geschrumpfte Daten ersetzen keinen guten Stand", () => {
+  const fs = require("node:fs"), os = require("node:os"), path = require("node:path"), { mangel, uebernehmen } = require("../daten-pruefen.js");
+  const von = fs.mkdtempSync(path.join(os.tmpdir(), "von")), nach = fs.mkdtempSync(path.join(os.tmpdir(), "nach"));
+  const p = n => Array.from({ length: n }, (_, i) => ({ storeId: "aldi", title: `A${i}`, price: "1,00 €" })), lies = f => fs.readFileSync(path.join(nach, f), "utf-8");
+  fs.writeFileSync(path.join(nach, "prospekt-angebote.json"), JSON.stringify(p(5)));
+  fs.writeFileSync(path.join(von, "prospekt-angebote.json"), `[\n<<<<<<< HEAD\n${JSON.stringify(p(1)[0])}\n=======\n>>>>>>> x\n]`);
+  fs.writeFileSync(path.join(von, "markt-produkte.json"), JSON.stringify(p(3))); fs.writeFileSync(path.join(nach, "markt-produkte.json"), "[\n<<<<<<< HEAD");
+  assert.deepEqual(uebernehmen(von, nach, () => {}), ["markt-produkte.json"]); // kaputter alter Stand wird ersetzt
+  assert.equal(JSON.parse(lies("prospekt-angebote.json")).length, 5);
+  assert.match(mangel("markt-produkte.json", p(10), p(1000)), /statt 1000/); assert.equal(mangel("markt-produkte.json", p(600), p(1000)), null);
+  assert.match(mangel("markt-produkte.json", [], undefined), /Inhalt/); assert.equal(mangel("lidl-prospekt-angebote.json", [], []), null);
+});

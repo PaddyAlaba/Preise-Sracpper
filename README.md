@@ -430,3 +430,9 @@ Die App fragt nach dem Standort und sucht daraus die nächste Filiale. Der Stand
 - **Norma, ALDI, LIDL und die übrigen Ketten:** Hier wird nur die allgemeine Angebotsseite gelesen. Norma hat regionale Angebote, deren Filialwahl ist noch nicht gelöst.
 - `kaufland-filialen.json` ist eine feste Liste (Stand 27.12.2026). Neue Filialen immer **ans Ende** anfügen, sonst passen die Bitfelder nicht mehr.
 - `preisverlauf.json`: je Produkt ein Punkt pro Preisänderung (`verlauf.js`), höchstens 100. Die App lädt die Datei nur, wenn der Preisverlauf eingeschaltet ist.
+
+### Sichere Veröffentlichung
+
+- `daten-pruefen.js` übernimmt nur gültige Dateien ins öffentliche Repo. Beschädigte oder stark geschrumpfte Dateien (unter 20 % der bisherigen Einträge) bleiben draußen, der letzte gute Stand bleibt online.
+- Jeder Lauf startet mit dem aktuellen Stand von `main`; bei Überschneidungen gelten die Daten des laufenden Laufs.
+- Nur neu veröffentlichen, ohne auszulesen: Actions → Run workflow → „nur die vorhandenen Daten neu veröffentlichen" anhaken.
