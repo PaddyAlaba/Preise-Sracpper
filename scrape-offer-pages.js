@@ -36,7 +36,8 @@ const STORES = require("./stores.config.js");
 const { acceptCookieConsent } = require("./cookie-consent.js");
 const { GLOBUS_LOCATIONS } = require("./globus-locations.js");
 const { parseOfferPrice, euro } = require("./preis.js");
-const { directOffers } = require("./marktdaten.js");
+const { directOffers, fetchHtml } = require("./marktdaten.js");
+const { alleFilialen } = require("./filialen.js");
 
 // Nur Märkte, deren konfigurierte Angebots-URL tatsächlich eine echte
 // Prospekt-/Rabatt-Übersichtsseite ist (nicht der allgemeine Produktkatalog).
@@ -409,7 +410,11 @@ async function scrapeOfferPage(page, storeKey, url, stats, plz = null) {
 
 async function main() {
   let previous = []; try { previous = JSON.parse(fs.readFileSync("prospekt-angebote.json", "utf-8")); } catch { /* erster Lauf */ }
-  const direct = await directOffers({ previous: Array.isArray(previous) ? previous : [] });
+  const lies = f => { try { return JSON.parse(fs.readFileSync(f, "utf-8")); } catch { return null; } };
+  const filialen = await alleFilialen(fetchHtml, lies("filialen.json")), kauflandCache = lies("kaufland-filialen-cache.json") || {};
+  const direct = await directOffers({ previous: Array.isArray(previous) ? previous : [], kauflandFilialen: filialen.kaufland.liste, kauflandCache, pennyRegionen: filialen.penny?.regionen || [] });
+  fs.writeFileSync("filialen.json", JSON.stringify(filialen), "utf-8");
+  if (kauflandCache.at) fs.writeFileSync("kaufland-filialen-cache.json", JSON.stringify(kauflandCache), "utf-8");
   // Märkte, die direkt gelesen wurden, nicht noch einmal über den Browser (sonst doppelt)
   const have = new Set(direct.map(o => o.storeId));
   const browser = await chromium.launch({ headless: true });

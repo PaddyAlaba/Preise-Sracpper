@@ -147,3 +147,53 @@ test("Norma: „–,89“-Preise, statt-Preis und Startdatum", () => {
   assert.deepEqual([a.title, a.price, a.oldPrice, a.oldPriceType, a.validFrom], ["Haribo Fruchtgummi, 150 g", 0.89, 1.19, null, "2026-12-28"]);
   assert.deepEqual([b.oldPrice, b.oldPriceType], [0.99, "UVP"]);
 });
+
+const F = require("../filialen.js"), M = require("../marktdaten.js");
+test("Bitfeld: Filialen werden genau wiedergefunden", () => {
+  const b = F.packBits(20, i => i === 0 || i === 9 || i === 19);
+  assert.deepEqual([...Array(20).keys()].filter(i => F.hasBit(b, i)), [0, 9, 19]);
+});
+const FIL = [[51, 7, "A", "1000", 0], [51.1, 7, "B", "1001", 1], [48, 11, "C", "1002", 2]];
+const klSeite = os => `<script>window.SSR['x'] = ${JSON.stringify({ props: { offerData: { cycles: [{ categories: [{ offers: os }] }] } } })};</script>`;
+const ko = (klNr, price) => ({ klNr, price, title: `Artikel ${klNr}`, unit: "je 1 kg", salesFrom: "2026-12-24", salesTo: "2099-01-01" });
+const klGet = (ausfall = []) => async (url, { cookie } = {}) => {
+  const nr = url.match(/storeName=DE(\d+)/)?.[1];
+  if (ausfall.includes(nr)) throw new Error("HTTP 500");
+  if (nr) return JSON.stringify({ 1000: ["1", "2"], 1001: ["1"], 1002: ["1", "2", "3"] }[nr].map(klNr => ({ klNr })));
+  return klSeite(/DE1002/.test(cookie || "") ? [ko("1", 2.99), ko("2", 1), ko("3", 5)] : [ko("1", 3.49), ko("2", 1)]);
+};
+const wo = i => (i.nurIn ? FIL.filter(f => F.hasBit(i.nurIn, f[4])).map(f => f[2]).join("") : "alle");
+test("Kaufland: Artikel und abweichende Preise je Filiale, regionale Artikel kommen dazu", async () => {
+  const cache = {}, r = await M.kauflandOffers(klGet(), { filialen: FIL, cache, delayMs: 0, log() {} });
+  const von = id => r.filter(i => i.id === id).map(i => [i.price, wo(i)]);
+  assert.deepEqual(von("2"), [[1, "AC"]]);
+  assert.deepEqual(von("3"), [[5, "C"]]);
+  assert.ok(cache.at);
+  const zweiter = await M.kauflandOffers(async (u, o) => { assert.ok(!/kloffers/.test(u)); return klGet()(u, o); }, { filialen: FIL, cache, delayMs: 0, log() {} });
+  assert.deepEqual(zweiter, r);
+});
+test("Kaufland: bei abweichenden Preisen gilt der Preis der nächsten gelesenen Filialseite", () => {
+  const a = (price) => ({ id: "1", price, validFrom: "x", title: "Ananas" }), alle = { 1: F.packBits(3, () => true) };
+  const r = F.kauflandZuordnen([a(3.49)], [{ n: 0, items: [a(3.49)] }, { n: 2, items: [a(2.99)] }], alle, FIL);
+  assert.deepEqual(r.map(i => [i.price, wo(i), i.preisRegional]), [[3.49, "AB", true], [2.99, "C", true]]);
+});
+test("Kaufland: nicht lesbare Filiale blendet nichts aus und wird nicht zwischengespeichert", async () => {
+  const cache = {}, r = await M.kauflandOffers(klGet(["1001"]), { filialen: FIL, cache, delayMs: 0, log() {} });
+  assert.equal(wo(r.find(i => i.id === "2")), "alle"); assert.equal(wo(r.find(i => i.id === "3")), "BC"); assert.equal(cache.at, undefined);
+});
+test("PENNY: Regionen", async () => {
+  const seite = (r, ...n) => `<script type="application/ld+json">${JSON.stringify(n.map(x => ({ "@type": "Product", name: x, url: `https://www.penny.de/angebote/${r}obst/${x}`, offers: { price: "1.49", validFrom: "2026-12-28" } })))}</script>`;
+  const get = async u => u.endsWith("/angebote") ? seite("", "mango") : u.endsWith("01-01") ? seite("15A-01-01/", "mango", "kiwi") : u.endsWith("01-02") ? seite("15A-01-02/", "mango") : Promise.reject(new Error("HTTP 500"));
+  const r = await M.pennyAlleRegionen(get, ["15A-01-01", "15A-01-02", "15A-01-03"], 0, () => {});
+  assert.deepEqual(r.map(i => [i.title, i.nurIn ? [0, 1, 2].filter(n => F.hasBit(i.nurIn, n)) : "alle"]), [["mango", "alle"], ["kiwi", [0, 2]]]);
+});
+
+test("Preisverlauf: neuer Punkt nur bei Änderung, gleicher Tag wird ersetzt, Entferntes fällt heraus", () => {
+  const { verlaufErgaenzen: v } = require("../verlauf.js"), r = (tag, price, url = "https://a/1?x=2") => [{ url, title: "Milch 1 l", price, scrapedAt: `${tag}T05:00:00Z` }];
+  let h = v({ "https://weg/1": [["2026-01-01", 1]] }, r("2026-12-27", "1,29 €"));
+  assert.deepEqual(h, { "https://a/1": [["2026-12-27", 1.29]] });
+  h = v(h, r("2026-12-28", "1,29 €")); h = v(h, r("2026-12-29", "0,99 €")); assert.deepEqual(h["https://a/1"], [["2026-12-27", 1.29], ["2026-12-29", 0.99]]);
+  h = v(h, r("2026-12-29", "1,29 €")); assert.deepEqual(h["https://a/1"], [["2026-12-27", 1.29]]);
+  h = v(h, r("2026-12-20", "5,00 €")); assert.deepEqual(h["https://a/1"], [["2026-12-27", 1.29]]); // älterer Stand zählt nicht
+  assert.deepEqual(v(h, r("2026-12-30", "+ 0,25 € Pfand")), h);
+});

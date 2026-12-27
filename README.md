@@ -417,3 +417,16 @@ vermutest (z. B. Kaufland, dm, Rossmann), und arbeite dich von dort aus vor.
 - **Kaufland, PENNY und ALDI Süd** werden ebenfalls direkt gelesen. Kaufland: bundesweite Standardseite, Preise können je Filiale abweichen. PENNY: der alte Preis kommt von der Einzelseite (`www.penny.de` erlaubt das laut robots.txt, `shop.penny.de` bleibt ausgenommen). ALDI Süd: Prospekt der laufenden und der nächsten Woche.
 - `cardPrice`/`cardLabel`: zusätzlicher Preis mit Karte oder App. `onlyWithCard: true`: `price` gilt NUR mit Karte/App.
 - **Normalpreise (`katalog.js`)**: ALDI Nord und LIDL lesen ganze Sortimentsseiten. Globus: Adressen aus den Listen, Preis von der Produktseite („ab"-Preis ohne gewählte Filiale); je Lauf ein Teil, nach einigen Tagen ist die Auswahl komplett. **Norma**: Angebotsseiten mit „statt"-Preis.
+
+### Filialen nach Standort und Preisverlauf
+
+Die App fragt nach dem Standort und sucht daraus die nächste Filiale. Der Standort bleibt auf dem Handy; dieses Werkzeug liefert nur die Listen.
+
+- `filialen.json`: Filialen mit Koordinaten für Kaufland (789), GLOBUS (60) und PENNY (rund 2.130 Märkte in 44 Regionen).
+- Im Angebot steht `nurIn` (Bitfeld, siehe `filialen.js`) bzw. bei GLOBUS `branch`. Fehlt beides, gilt das Angebot überall.
+- **Kaufland:** Jede Filiale liefert eine Liste ihrer Artikelnummern. Die volle Seite wird nur für wenige Filialen gelesen. Weicht ein Preis ab (`preisRegional`), gilt der Preis der nächsten gelesenen Filiale. Das ist eine Näherung.
+- **PENNY:** Jede Verkaufsregion hat eine eigene Seite `/angebote/<Region>`.
+- **GLOBUS:** 60 statt 64 Märkte. Die Adressen für Chemnitz, Essen, Wesel und Hamburg-Lurup gehören zu keinem Markt aus der Marktauswahl; Essen und Wesel zeigen die Seite eines anderen Markts.
+- **Norma, ALDI, LIDL und die übrigen Ketten:** Hier wird nur die allgemeine Angebotsseite gelesen. Norma hat regionale Angebote, deren Filialwahl ist noch nicht gelöst.
+- `kaufland-filialen.json` ist eine feste Liste (Stand 27.12.2026). Neue Filialen immer **ans Ende** anfügen, sonst passen die Bitfelder nicht mehr.
+- `preisverlauf.json`: je Produkt ein Punkt pro Preisänderung (`verlauf.js`), höchstens 100. Die App lädt die Datei nur, wenn der Preisverlauf eingeschaltet ist.

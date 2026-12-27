@@ -47,7 +47,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 220
+    timeout-minutes: 260
     permissions:
       contents: write   # nötig, damit der Job die Ergebnis-Datei zurück committen darf
 
@@ -78,7 +78,7 @@ jobs:
       - name: Echte Prospekt-Angebote von den Übersichtsseiten lesen
         run: node scrape-offer-pages.js
         continue-on-error: true  # neue, noch nicht final geschärfte Selektoren – soll den restlichen Lauf nicht abbrechen
-        timeout-minutes: 45       # erhöht: jetzt 64 einzelne GLOBUS-Markthallen zusätzlich zu den anderen Märkten (siehe globus-locations.js)
+        timeout-minutes: 85       # erhöht: jetzt 64 einzelne GLOBUS-Markthallen zusätzlich zu den anderen Märkten (siehe globus-locations.js)
 
       # ── Müller-Sonderweg: Prospekt liegt als PDF vor, nicht als normale
       # HTML-Seite (siehe README, Abschnitt "Müller-PDF-Prospekt"). Eigener,
@@ -125,6 +125,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add markt-produkte.json focosm-snippet.txt product-urls.json prospekt-angebote.json mueller-prospekt-angebote.json lidl-prospekt-angebote.json
+          for f in filialen.json kaufland-filialen-cache.json preisverlauf.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           # Nur committen, wenn sich tatsächlich etwas geändert hat
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           # Sicherheitsnetz: falls zwischenzeitlich (z.B. durch eine manuelle
@@ -172,6 +173,8 @@ jobs:
           git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/${PUBLIC_REPO}.git" public-mirror
           cp markt-produkte.json public-mirror/markt-produkte.json
           cp prospekt-angebote.json public-mirror/prospekt-angebote.json 2>/dev/null || true
+          cp filialen.json public-mirror/filialen.json 2>/dev/null || true
+          cp preisverlauf.json public-mirror/preisverlauf.json 2>/dev/null || true
           cp mueller-prospekt-angebote.json public-mirror/mueller-prospekt-angebote.json 2>/dev/null || true
           cp lidl-prospekt-angebote.json public-mirror/lidl-prospekt-angebote.json 2>/dev/null || true
           cd public-mirror
@@ -179,6 +182,8 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add markt-produkte.json
           git add prospekt-angebote.json 2>/dev/null || true
+          git add filialen.json 2>/dev/null || true
+          git add preisverlauf.json 2>/dev/null || true
           git add mueller-prospekt-angebote.json 2>/dev/null || true
           git add lidl-prospekt-angebote.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"

@@ -10,6 +10,7 @@
 const https = require("node:https");
 const zlib = require("node:zlib");
 const { euro } = require("./preis.js");
+const { packBits, kauflandZuordnen, kauflandAuswahl } = require("./filialen.js");
 
 const HEADERS = {
   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -22,15 +23,15 @@ const unescapeHtml = s => s.replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'"
 
 // Bewusst https statt fetch(): LIDL schickt über 16 KB Kopfzeilen, daran bricht fetch() ab
 // („Headers Overflow", festgestellt am 27.12.2026).
-function fetchHtml(url, timeoutMs = 25000, hops = 5) {
+function fetchHtml(url, { cookie = null, timeoutMs = 25000, hops = 5 } = {}) {
   return new Promise((resolve, reject) => {
-    const req = https.get(url, { headers: { ...HEADERS, "Accept-Encoding": "gzip" }, maxHeaderSize: 128 * 1024 }, res => {
+    const req = https.get(url, { headers: { ...HEADERS, "Accept-Encoding": "gzip", ...(cookie ? { Cookie: cookie } : {}) }, maxHeaderSize: 128 * 1024 }, res => {
       const c = res.statusCode;
       if (c >= 300 && c < 400 && res.headers.location) {
         res.resume();
         const to = new URL(res.headers.location, url);
         if (hops <= 0 || to.protocol !== "https:") return reject(new Error("zu viele Weiterleitungen"));
-        return fetchHtml(to.href, timeoutMs, hops - 1).then(resolve, reject);
+        return fetchHtml(to.href, { cookie: to.host === new URL(url).host ? cookie : null, timeoutMs, hops: hops - 1 }).then(resolve, reject);
       }
       if (c !== 200) { res.resume(); return reject(new Error(`HTTP ${c}`)); }
       const body = res.headers["content-encoding"] === "gzip" ? res.pipe(zlib.createGunzip()) : res, parts = [];
@@ -143,6 +144,32 @@ function jsonAt(text, from) {
   }
   return null;
 }
+/** Alle Filialen: die Seite liefert je Filiale eine Nummernliste; volle Seiten nur für Artikel, die sonst fehlen. */
+async function kauflandOffers(get, { filialen, cache, delayMs, log, budgetMs = 30 * 60000 }) {
+  const basis = kauflandItems(await get(KAUFLAND_URL));
+  if (!filialen.length) return basis;
+  const frisch = cache?.at && Date.now() - cache.at < 4 * DAY && cache.anzahl === filialen.length && basis.every(i => cache.nummern[i.id]);
+  if (frisch) { log("  📄 [Kaufland] Filialzuordnung aus dem letzten Lauf übernommen"); return kauflandZuordnen(basis, cache.seiten, cache.nummern, filialen); }
+  const ende = Date.now() + budgetMs, listen = new Array(filialen.length).fill(null);
+  let fehlerReihe = 0;
+  for (const [n, f] of filialen.entries()) {
+    if (Date.now() > ende || fehlerReihe >= 8) break;
+    await sleep(delayMs / 4);
+    try { listen[n] = new Set(JSON.parse(await get(`https://filiale.kaufland.de/.kloffers.storeName=DE${f[3]}.json`)).map(o => String(o.klNr))); if (!listen[n].size) listen[n] = null; fehlerReihe = 0; } catch { fehlerReihe++; }
+  }
+  const gelesen = listen.filter(Boolean).length, seiten = [];
+  // dazu verteilte Stichproben, weil einzelne Preise regional abweichen
+  const probe = filialen.map((_, n) => n).filter(n => listen[n] && n % Math.ceil(filialen.length / 12) === 0);
+  for (const n of new Set([...kauflandAuswahl(new Set(basis.map(i => i.id)), listen, 40), ...probe])) {
+    await sleep(delayMs);
+    try { seiten.push({ n, items: kauflandItems(await get(KAUFLAND_URL, { cookie: `x-aem-variant=DE${filialen[n][3]}` })) }); } catch { /* nächste */ }
+  }
+  log(`  📄 [Kaufland] ${gelesen} von ${filialen.length} Filialen zugeordnet, ${seiten.length} Filialseiten zusätzlich gelesen`);
+  const nummern = {};
+  if (gelesen) for (const id of new Set([...basis, ...seiten.flatMap(s => s.items)].map(i => i.id))) nummern[id] = packBits(filialen.length, n => !listen[n] || listen[n].has(id));
+  if (gelesen === filialen.length && cache) Object.assign(cache, { at: Date.now(), anzahl: filialen.length, nummern, seiten });
+  return kauflandZuordnen(basis, seiten, nummern, filialen);
+}
 function kauflandItems(html) {
   const items = new Map();
   for (const m of html.matchAll(/window\.SSR\[[^\]]+\]\s*=\s*(?=\{)/g)) {
@@ -248,8 +275,26 @@ async function aldiSuedOffers(get, today, delayMs, log) {
   }
   return [...items.values()];
 }
-async function pennyOffers(get, previous, delayMs, log) {
-  const items = pennyItems(await get("https://www.penny.de/angebote")), prev = new Map(previous.filter(o => o.storeId === "penny" && o.checked).map(o => [`${o.url}|${o.listPrice}|${o.validFrom}`, o]));
+/** PENNY hat rund 44 Verkaufsregionen mit je eigener Angebotsseite. regionen = Namen in fester Reihenfolge. */
+async function pennyAlleRegionen(get, regionen, delayMs, log) {
+  const pfad = u => u.replace(/\/angebote\/15A-[\d-]+\//, "/angebote/"), schluessel = i => `${pfad(i.url)}|${i.listPrice}|${i.validFrom}`;
+  const items = new Map(pennyItems(await get("https://www.penny.de/angebote")).map(i => [schluessel(i), i])), wo = new Map(), gelesen = new Set();
+  for (const [r, name] of regionen.entries()) {
+    await sleep(delayMs);
+    let seite; try { seite = pennyItems(await get(`https://www.penny.de/angebote/${name}`)); } catch { continue; }
+    if (!seite.length) continue;
+    gelesen.add(r);
+    for (const i of seite) { const k = schluessel(i); if (!items.has(k)) items.set(k, i); (wo.get(k) || wo.set(k, new Set()).get(k)).add(r); }
+  }
+  if (regionen.length) log(`  📄 [PENNY] ${gelesen.size} von ${regionen.length} Regionen gelesen`);
+  // Nicht lesbare Regionen gelten als „unbekannt" und blenden nichts aus
+  return [...items].map(([k, i]) => {
+    const da = wo.get(k) || new Set();
+    return !gelesen.size || da.size === gelesen.size ? i : { ...i, nurIn: packBits(regionen.length, r => da.has(r) || !gelesen.has(r)) };
+  });
+}
+async function pennyOffers(get, previous, delayMs, log, regionen) {
+  const items = await pennyAlleRegionen(get, regionen, delayMs, log), prev = new Map(previous.filter(o => o.storeId === "penny" && o.checked).map(o => [`${o.url}|${o.listPrice}|${o.validFrom}`, o]));
   let loaded = 0, failed = 0, row = 0;
   const out = [];
   for (const i of items) {
@@ -300,6 +345,8 @@ function toOffer(store, storeId, i) {
     oldPrice: i.oldPrice ? euro(i.oldPrice) : null, oldPriceType: i.oldPriceType,
     discountPercent: i.oldPrice ? Math.round((1 - i.price / i.oldPrice) * 100) : null,
     validFrom: i.validFrom, validUntil: i.validUntil, scrapedAt: new Date().toISOString(), branch: null, plz: null,
+    // nurIn: Bitfeld über die Filialen/Regionen aus filialen.json; fehlt es, gilt das Angebot überall
+    ...(i.nurIn ? { nurIn: i.nurIn } : {}), ...(i.preisRegional ? { preisRegional: true } : {}),
     // Preis nur mit Karte/App: cardPrice = zusätzlicher Kartenpreis, onlyWithCard = price gilt NUR mit Karte/App
     ...(i.cardPrice ? { cardPrice: euro(i.cardPrice) } : {}), ...(i.cardLabel ? { cardLabel: i.cardLabel } : {}), ...(i.onlyWithCard ? { onlyWithCard: true } : {}),
     ...(i.listPrice ? { listPrice: i.listPrice, checked: !!i.checked } : {}),
@@ -308,7 +355,7 @@ function toOffer(store, storeId, i) {
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 /** Alle direkt lesbaren Angebote. Ein Fehler bei einem Markt stoppt den anderen nicht. */
-async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml, previous = [], today = isoDay(Date.now() / 1000) } = {}) {
+async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml, previous = [], today = isoDay(Date.now() / 1000), kauflandFilialen = [], kauflandCache = null, pennyRegionen = [] } = {}) {
   const out = [];
   const add = (store, id, items) => {
     const fresh = items.filter(i => !i.validUntil || i.validUntil >= today);
@@ -328,10 +375,10 @@ async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml
     log(`✅ [LIDL] ${add("LIDL", "lidl", [...items.values()])}`);
   } catch (e) { log(`✗ [LIDL] ${e.message}`); }
   for (const [name, id, load] of [
-    ["Kaufland", "kaufland", async () => kauflandItems(await get(KAUFLAND_URL))],
+    ["Kaufland", "kaufland", () => kauflandOffers(get, { filialen: kauflandFilialen, cache: kauflandCache, delayMs, log })],
     ["ALDI Süd", "aldi_s", () => aldiSuedOffers(get, today, delayMs, log)],
     ["Norma", "norma", () => normaOffers(get, delayMs)],
-    ["PENNY", "penny", () => pennyOffers(get, previous, delayMs, log)],
+    ["PENNY", "penny", () => pennyOffers(get, previous, delayMs, log, pennyRegionen)],
   ]) {
     try { log(`✅ [${name}] ${add(name, id, await load())}`); } catch (e) { log(`✗ [${name}] ${e.message}`); }
   }
@@ -360,4 +407,4 @@ async function directProduct(storeKey, url, get = fetchHtml) {
   return { title: fullTitle(ld.brand, ld.name, ""), price: euro(ld.price), oldPrice: null, discountPercent: null, image: ld.image, variants: [], storage: null };
 }
 
-module.exports = { productFromJsonLd, aldiNordItems, lidlCampaignLinks, lidlTiles, kauflandItems, pennyItems, pennyPrices, applyPenny, flyerWeek, aldiSuedItems, normaPages, normaItems, directOffers, directProduct, packText, fullTitle, fetchHtml };
+module.exports = { productFromJsonLd, aldiNordItems, lidlCampaignLinks, lidlTiles, kauflandItems, kauflandOffers, pennyAlleRegionen, pennyItems, pennyPrices, applyPenny, flyerWeek, aldiSuedItems, normaPages, normaItems, directOffers, directProduct, packText, fullTitle, fetchHtml };

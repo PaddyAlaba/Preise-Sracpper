@@ -1,34 +1,72 @@
 /**
- * globus-locations.js
- * ─────────────────────────────────────────────────────────────────────
- * Vollständige Liste aller GLOBUS-Lebensmittel-Markthallen in Deutschland
- * (NICHT Globus Baumarkt – das ist eine komplett andere Kette).
- *
- * Direkt von der offiziellen Filial-Auswahlseite übernommen:
- * https://www.globus.de/maerkte.php (Stand: 28.07.2026, 62 Standorte)
- *
- * Jede Markthalle hat ihre eigene Angebotsseite unter:
+ * globus-locations.js – die GLOBUS-Markthallen mit eigener Angebotsseite
  *   https://www.globus.de/{slug}/aktuelles-prospekt.php
- *
- * Da GLOBUS filial-spezifische Angebote zeigt (anders als die meisten
- * anderen Märkte), wird hier JEDE Markthalle einzeln abgefragt.
- * ─────────────────────────────────────────────────────────────────────
+ * Grundlage: offizielle Marktauswahl (produkte.globus.de, 27.12.2026), Koordinaten aus der Adresse
+ * (OpenStreetMap/Nominatim, ODbL). Chemnitz, Essen, Wesel und Hamburg-Lurup sind entfallen: Sie stehen
+ * nicht in der Marktauswahl, und ihre Seiten zeigen einen anderen Markt (Essen → Bochum, Wesel → Duisburg).
  */
+const GLOBUS_FILIALEN = { // slug: [Breite, Länge, Name]
+  "bobenheim-roxheim": [49.5818, 8.3527, "Bobenheim-Roxheim"],
+  "bochum": [51.5082, 7.2031, "Bochum"],
+  "braunschweig": [52.2423, 10.5114, "Braunschweig"],
+  "castrop-rauxel": [51.581, 7.3076, "Castrop-Rauxel"],
+  "dudweiler": [49.2899, 7.0264, "Dudweiler"],
+  "duisburg": [51.4802, 6.8114, "Duisburg"],
+  "dutenhofen": [50.5612, 8.6085, "Dutenhofen"],
+  "erfurt-linderbach": [50.9764, 11.1061, "Erfurt-Linderbach"],
+  "erfurt-mittelhausen": [51.0493, 11.0445, "Erfurt-Mittelhausen"],
+  "eschborn": [50.1423, 8.5814, "Eschborn"],
+  "forchheim": [49.7064, 11.0702, "Forchheim"],
+  "freilassing": [47.826, 12.9626, "Freilassing"],
+  "gensingen": [49.8971, 7.9252, "Gensingen"],
+  "gera-trebnitz": [50.8857, 12.1383, "Gera-Trebnitz"],
+  "gruenstadt": [49.5577, 8.1828, "Grünstadt"],
+  "saarbruecken-guedingen": [49.2096, 7.0261, "Saarbrücken-Güdingen"],
+  "halle-dieselstrasse": [51.4559, 11.9925, "Halle Dieselstraße"],
+  "hattersheim": [50.0718, 8.4762, "Hattersheim"],
+  "hermsdorf": [50.8866, 11.8476, "Hermsdorf"],
+  "hockenheim": [49.3354, 8.5324, "Hockenheim"],
+  "homburg-einoed": [49.2634, 7.3352, "Homburg-Einöd"],
+  "hoyerswerda": [51.4299, 14.2389, "Hoyerswerda"],
+  "idar-oberstein": [49.7315, 7.3949, "Idar-Oberstein"],
+  "isserstedt": [50.9581, 11.509, "Isserstedt"],
+  "kaiserslautern": [49.4401, 7.7093, "Kaiserslautern"],
+  "koblenz": [50.3863, 7.5555, "Koblenz-Bubenheim"],
+  "koeln-marsdorf": [50.9219, 6.8532, "Köln-Marsdorf"],
+  "krefeld": [51.3183, 6.599, "Krefeld"],
+  "lahnstein": [50.307, 7.605, "Lahnstein"],
+  "leipzig-seehausen": [51.4011, 12.3951, "Leipzig-Seehausen"],
+  "limburg": [50.398, 8.0769, "Limburg"],
+  "losheim": [49.512, 6.7554, "Losheim"],
+  "ludwigshafen": [49.4866, 8.349, "Ludwigshafen"],
+  "maintal": [50.1305, 8.8669, "Maintal"],
+  "mannheim-vogelstang": [49.5188, 8.5555, "Mannheim-Vogelstang"],
+  "markkleeberg-wachau": [51.2854, 12.4288, "Markkleeberg-Wachau"],
+  "muehldorf": [48.2499, 12.495, "Mühldorf"],
+  "neubrandenburg": [53.5243, 13.2656, "Neubrandenburg"],
+  "neunkirchen": [49.3461, 7.1698, "Neunkirchen"],
+  "neustadt": [49.3395, 8.1612, "Neustadt"],
+  "neutraubling": [48.9819, 12.1918, "Neutraubling"],
+  "plattling": [48.7893, 12.8959, "Plattling"],
+  "rostock-roggentin": [54.0753, 12.2015, "Rostock-Roggentin"],
+  "rostock-sievershagen": [54.1074, 12.0283, "Rostock-Sievershagen"],
+  "ruesselsheim-bauschheim": [49.9669, 8.3897, "Rüsselsheim-Bauschheim"],
+  "saarlouis": [49.3189, 6.7485, "Saarlouis"],
+  "schwandorf": [49.3134, 12.1446, "Schwandorf"],
+  "siegen": [50.8574, 8.01, "Siegen"],
+  "simmern": [49.9756, 7.5536, "Simmern"],
+  "sankt-wendel": [49.4654, 7.1614, "Sankt Wendel"],
+  "theissen-zeitz": [51.0814, 12.1104, "Theissen-Zeitz"],
+  "toenisvorst": [51.3164, 6.4525, "Tönisvorst"],
+  "voelklingen": [49.2489, 6.8502, "Völklingen"],
+  "waechtersbach": [50.2496, 9.2875, "Wächtersbach"],
+  "weischlitz": [50.4384, 12.0914, "Weischlitz"],
+  "wiesbaden": [50.0581, 8.3435, "Wiesbaden"],
+  "wiesental": [49.212, 8.5276, "Wiesental"],
+  "wittlich": [49.9811, 6.9086, "Wittlich"],
+  "zell": [50.0284, 7.1936, "Zell"],
+  "zwickau": [50.7071, 12.4961, "Zwickau"],
+};
+const GLOBUS_LOCATIONS = Object.keys(GLOBUS_FILIALEN);
 
-const GLOBUS_LOCATIONS = [
-  "bobenheim-roxheim", "bochum", "braunschweig", "castrop-rauxel", "chemnitz",
-  "dudweiler", "duisburg", "dutenhofen", "erfurt-linderbach", "erfurt-mittelhausen",
-  "eschborn", "essen", "forchheim", "freilassing", "gensingen", "gera-trebnitz",
-  "gruenstadt", "saarbruecken-guedingen", "halle-dieselstrasse", "hamburg-lurup",
-  "hattersheim", "hermsdorf", "hockenheim", "homburg-einoed", "hoyerswerda",
-  "idar-oberstein", "isserstedt", "kaiserslautern", "koblenz", "koeln-marsdorf",
-  "krefeld", "lahnstein", "leipzig-seehausen", "limburg", "losheim", "ludwigshafen",
-  "maintal", "mannheim-vogelstang", "markkleeberg-wachau", "muehldorf",
-  "neubrandenburg", "neunkirchen", "neustadt", "neutraubling", "plattling",
-  "rostock-roggentin", "rostock-sievershagen", "ruesselsheim-bauschheim",
-  "saarlouis", "schwandorf", "siegen", "simmern", "sankt-wendel",
-  "theissen-zeitz", "toenisvorst", "voelklingen", "waechtersbach", "weischlitz",
-  "wesel", "wiesbaden", "wiesental", "wittlich", "zell", "zwickau",
-];
-
-module.exports = { GLOBUS_LOCATIONS };
+module.exports = { GLOBUS_LOCATIONS, GLOBUS_FILIALEN };

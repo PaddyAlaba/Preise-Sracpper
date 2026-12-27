@@ -176,6 +176,7 @@ async function main() {
   if (browser) await browser.close();
 
   const list = save();
+  if (!CONFIG.only.length) require("./verlauf.js").verlaufSpeichern(list);
   console.log(`\n✅ Katalog: ${list.length} Produkte (vorher ${existing.length}), ${list.filter(r => r.oldPrice || r.previousPrice).length} reduziert`);
   for (const [k, s] of Object.entries(stats)) console.log(`   ${STORES[k].name}: ${s.ok} gelesen, ${s.fehler} Fehler ${s.fehler ? JSON.stringify(s.grund) : ""}`);
 }
