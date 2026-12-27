@@ -167,7 +167,7 @@ async function kauflandOffers(get, { filialen, cache, delayMs, log, budgetMs = 3
   log(`  📄 [Kaufland] ${gelesen} von ${filialen.length} Filialen zugeordnet, ${seiten.length} Filialseiten zusätzlich gelesen`);
   const nummern = {};
   if (gelesen) for (const id of new Set([...basis, ...seiten.flatMap(s => s.items)].map(i => i.id))) nummern[id] = packBits(filialen.length, n => !listen[n] || listen[n].has(id));
-  if (gelesen === filialen.length && cache) Object.assign(cache, { at: Date.now(), anzahl: filialen.length, nummern, seiten });
+  if (gelesen >= filialen.length * 0.97 && cache) Object.assign(cache, { at: Date.now(), anzahl: filialen.length, nummern, seiten });
   return kauflandZuordnen(basis, seiten, nummern, filialen);
 }
 function kauflandItems(html) {

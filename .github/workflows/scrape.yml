@@ -47,7 +47,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 260
+    timeout-minutes: 300
     permissions:
       contents: write   # nötig, damit der Job die Ergebnis-Datei zurück committen darf
 
@@ -78,7 +78,7 @@ jobs:
       - name: Echte Prospekt-Angebote von den Übersichtsseiten lesen
         run: node scrape-offer-pages.js
         continue-on-error: true  # neue, noch nicht final geschärfte Selektoren – soll den restlichen Lauf nicht abbrechen
-        timeout-minutes: 85       # erhöht: jetzt 64 einzelne GLOBUS-Markthallen zusätzlich zu den anderen Märkten (siehe globus-locations.js)
+        timeout-minutes: 110       # erhöht: jetzt 64 einzelne GLOBUS-Markthallen zusätzlich zu den anderen Märkten (siehe globus-locations.js)
 
       # ── Müller-Sonderweg: Prospekt liegt als PDF vor, nicht als normale
       # HTML-Seite (siehe README, Abschnitt "Müller-PDF-Prospekt"). Eigener,
