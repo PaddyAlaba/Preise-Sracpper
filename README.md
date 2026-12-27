@@ -416,3 +416,4 @@ vermutest (z. B. Kaufland, dm, Rossmann), und arbeite dich von dort aus vor.
 - Tests: `node --test`
 - **Kaufland, PENNY und ALDI Süd** werden ebenfalls direkt gelesen. Kaufland: bundesweite Standardseite, Preise können je Filiale abweichen. PENNY: der alte Preis kommt von der Einzelseite (`www.penny.de` erlaubt das laut robots.txt, `shop.penny.de` bleibt ausgenommen). ALDI Süd: Prospekt der laufenden und der nächsten Woche.
 - `cardPrice`/`cardLabel`: zusätzlicher Preis mit Karte oder App. `onlyWithCard: true`: `price` gilt NUR mit Karte/App.
+- **Normalpreise (`katalog.js`)**: ALDI Nord und LIDL lesen ganze Sortimentsseiten. Globus: Adressen aus den Listen, Preis von der Produktseite („ab"-Preis ohne gewählte Filiale); je Lauf ein Teil, nach einigen Tagen ist die Auswahl komplett. **Norma**: Angebotsseiten mit „statt"-Preis.

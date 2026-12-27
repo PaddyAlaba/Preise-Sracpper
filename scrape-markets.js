@@ -22,6 +22,7 @@
 const fs = require("fs");
 const STORES = require("./stores.config.js");
 const { parseOfferPrice, euro } = require("./preis.js");
+const { katalog, globusAdressen } = require("./katalog.js");
 const { directProduct, productFromJsonLd, fullTitle } = require("./marktdaten.js");
 
 const intEnv = (n, d) => { const v = parseInt(process.env[n], 10); return Number.isFinite(v) ? v : d; };
@@ -34,9 +35,10 @@ const CONFIG = {
   urlFile: "product-urls.json",
   maxAgeDays: 45, // Preise, die so lange nicht bestätigt wurden, fliegen raus
 };
-const DIRECT = new Set(["aldi", "lidl"]);
+const DIRECT = new Set(["lidl", "globus"]);
+// Diese Märkte liefert katalog.js vollständig – einzelne Produktseiten sind dort überflüssig
+const BY_CATALOG = new Set(["aldi"]);
 const BLOCK_LIMIT = 8; // so viele Fehlschläge in Folge → Markt für diesen Lauf überspringen
-const MANUAL = [{ store: "aldi", url: "https://www.aldi-nord.de/produkt/oesterreichische-kaesespezialitaet-9319.html" }];
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const keyOf = url => String(url).split(/[?#]/)[0]; // Tracking-Parameter ergeben kein neues Produkt
 const isGood = r => !!(r && !r.error && r.price && r.title);
@@ -130,10 +132,15 @@ async function browserProduct(getPage, store, url) {
 }
 
 async function main() {
-  const started = Date.now(), urls = [...MANUAL, ...readJson(CONFIG.urlFile)], existing = readJson(CONFIG.outFile);
-  const batch = planBatch(urls, existing, CONFIG), results = new Map(existing.map(r => [keyOf(r.url), r]));
+  const started = Date.now(), existing = readJson(CONFIG.outFile), results = new Map(existing.map(r => [keyOf(r.url), r]));
+  // 1) Ganze Sortimentsseiten (viele Preise je Abruf)
+  if (!CONFIG.only.length) for (const r of await katalog()) results.set(keyOf(r.url), mergeResult(results.get(keyOf(r.url)), r));
+  // 2) Übrige Märkte Produkt für Produkt
+  const globus = !CONFIG.only.length || CONFIG.only.includes("globus") ? await globusAdressen().catch(() => []) : [];
+  const urls = [...globus.map(url => ({ store: "globus", url })), ...readJson(CONFIG.urlFile).filter(p => !BY_CATALOG.has(p.store))];
+  const batch = planBatch(urls, existing.filter(r => !BY_CATALOG.has(Object.keys(STORES).find(k => STORES[k].storeId === r.storeId))), CONFIG);
   console.log(`📋 ${urls.length} Adressen, ${existing.length} Produkte im Katalog, dieser Lauf: bis zu ${batch.length} (max. ${CONFIG.budgetMin} Min.)`);
-  const save = () => { const l = finalize(results); fs.writeFileSync(CONFIG.outFile, JSON.stringify(l, null, 2), "utf-8"); return l; };
+  const save = () => { const l = finalize(results); fs.writeFileSync(CONFIG.outFile, `[\n${l.map(x => JSON.stringify(x)).join(",\n")}\n]\n`, "utf-8"); return l; };
 
   let browser = null, page = null;
   const getPage = async () => {

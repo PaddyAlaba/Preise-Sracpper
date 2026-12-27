@@ -263,6 +263,36 @@ async function pennyOffers(get, previous, delayMs, log) {
   return out;
 }
 
+/* ── Norma: Angebotsseiten „ab Montag, 28.12." ────────────────────── */
+function normaPages(html) {
+  return [...new Set([...html.matchAll(/href="(\/de\/angebote\/ab-[a-z]+,-\d\d\.\d\d\.\d\d\/)"/g)].map(m => `https://www.norma-online.de${m[1]}`))];
+}
+function normaItems(html, pageUrl) {
+  const d = pageUrl.match(/-(\d\d)\.(\d\d)\.(\d\d)\/$/), out = [];
+  const plain = t => clean(unescapeHtml(String(t ?? "").replace(/<[^>]*>/g, " ").replace(/&ndash;|&#8211;/g, "–").replace(/&nbsp;/g, " ")));
+  for (const box of html.split(/<article [^>]*produktBoxContainer/).slice(1)) {
+    const part = c => plain(box.match(new RegExp(`class="${c}"[^>]*>([\\s\\S]*?)</`))?.[1]);
+    const price = amount(box.match(/aria-label="(\d+,\d{2}) Euro"/)?.[1]), name = part("produktBox-txt-headline"), href = box.match(/href="(\/de\/angebote\/[^"?]+)"/)?.[1];
+    if (!price || !name || !href) continue;
+    const oldText = part("produktBox-cont-wrapper-uvp").replace(/–,/, "0,"), old = amount(oldText);
+    out.push({
+      id: href, title: fullTitle(part("supplier"), name, part("produktBox-txt-inh").replace(/^je\b\s*/i, "")), price,
+      oldPrice: old && old > price ? old : null, oldPriceType: old && old > price && /UVP/i.test(oldText) ? "UVP" : null,
+      validFrom: d ? `20${d[3]}-${d[2]}-${d[1]}` : null, validUntil: null,
+      image: box.match(/<img src="([^"]+)"/) ? new URL(box.match(/<img src="([^"]+)"/)[1], "https://www.norma-online.de").href : null, url: `https://www.norma-online.de${href}`,
+    });
+  }
+  return out;
+}
+async function normaOffers(get, delayMs) {
+  const items = new Map();
+  for (const u of normaPages(await get("https://www.norma-online.de/de/angebote/"))) {
+    await sleep(delayMs);
+    try { for (const i of normaItems(await get(u), u)) if (!items.has(i.url)) items.set(i.url, i); } catch { /* nächste Seite */ }
+  }
+  return [...items.values()];
+}
+
 /* ── In das Format von prospekt-angebote.json ─────────────────────── */
 function toOffer(store, storeId, i) {
   return {
@@ -300,6 +330,7 @@ async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml
   for (const [name, id, load] of [
     ["Kaufland", "kaufland", async () => kauflandItems(await get(KAUFLAND_URL))],
     ["ALDI Süd", "aldi_s", () => aldiSuedOffers(get, today, delayMs, log)],
+    ["Norma", "norma", () => normaOffers(get, delayMs)],
     ["PENNY", "penny", () => pennyOffers(get, previous, delayMs, log)],
   ]) {
     try { log(`✅ [${name}] ${add(name, id, await load())}`); } catch (e) { log(`✗ [${name}] ${e.message}`); }
@@ -307,6 +338,12 @@ async function directOffers({ log = console.log, delayMs = 3000, get = fetchHtml
   return out;
 }
 
+// „0.5 kg (2,78 € / 1 kg)" → „500 g"
+function packText(t) {
+  const m = clean(t).match(/^(\d+(?:[.,]\d+)?)\s*(kg|l|g|ml)\b/i); if (!m) return "";
+  const n = parseFloat(m[1].replace(",", ".")), u = m[2].toLowerCase();
+  return u === "kg" && n < 1 ? `${Math.round(n * 1000)} g` : u === "l" && n < 1 ? `${Math.round(n * 1000)} ml` : `${String(n).replace(".", ",")} ${u}`;
+}
 /** Produktseite ohne Browser lesen (ALDI Nord, LIDL). null = keine Daten → Browser versuchen. */
 async function directProduct(storeKey, url, get = fetchHtml) {
   const html = await get(url), ld = productFromJsonLd(html);
@@ -315,7 +352,12 @@ async function directProduct(storeKey, url, get = fetchHtml) {
     if (i) return { title: i.title, price: euro(i.price), oldPrice: i.oldPrice ? euro(i.oldPrice) : null, discountPercent: null, image: ld?.image || i.image, variants: [], storage: i.cooled ? "Gekühltes Produkt" : null };
   }
   if (!ld?.name) return null;
+  if (storeKey === "globus") {
+    // „0.5 kg (2,78 € / 1 kg)" auf der Produktseite → „500 g" für Vergleich je kg
+    const box = clean(unescapeHtml(html.slice(html.indexOf("price-unit-reference-content")).slice(0, 3000).replace(/^[\s\S]*?>/, "").replace(/<[^>]*(?:>|$)/g, " ")));
+    return { title: fullTitle(ld.brand, ld.name, packText(box)), price: euro(ld.price), oldPrice: null, discountPercent: null, image: ld.image, variants: [], storage: null, cat: "Lebensmittel" };
+  }
   return { title: fullTitle(ld.brand, ld.name, ""), price: euro(ld.price), oldPrice: null, discountPercent: null, image: ld.image, variants: [], storage: null };
 }
 
-module.exports = { productFromJsonLd, aldiNordItems, lidlCampaignLinks, lidlTiles, kauflandItems, pennyItems, pennyPrices, applyPenny, flyerWeek, aldiSuedItems, directOffers, directProduct, fullTitle, fetchHtml };
+module.exports = { productFromJsonLd, aldiNordItems, lidlCampaignLinks, lidlTiles, kauflandItems, pennyItems, pennyPrices, applyPenny, flyerWeek, aldiSuedItems, normaPages, normaItems, directOffers, directProduct, packText, fullTitle, fetchHtml };

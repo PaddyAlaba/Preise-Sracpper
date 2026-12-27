@@ -111,3 +111,39 @@ test("ALDI Süd: Prospektwoche über den Jahreswechsel, Rezepte zählen nicht", 
     { title: "Raclette", webshopIdentifier: "recipe-1" }, { title: "Tacos", price: "1.19", webshopIdentifier: "2_kw53", customLabel1: "2.1." }] }], w);
   assert.deepEqual(r.map(i => [i.title, i.price, i.oldPrice, i.validFrom, i.validUntil]), [["ALMARE Shrimps-Salat, 200-g-Becher", 1.69, 2.19, "2026-12-28", "2027-01-02"], ["Tacos", 1.19, null, "2027-01-02", "2027-01-02"]]);
 });
+
+// ── Normalpreise von den Sortimentsseiten ──
+const { katalog, globusAdressen, globusUrls, globusLast, aldiPages, aldiCategory } = require("../katalog.js");
+const { normaPages, normaItems, packText } = require("../marktdaten.js");
+const gBox = n => `<a href="https://produkte.globus.de/obst/gurken/${2070000660000 + n}/bio-gurke" title="Bio Gurke" data-product-gtin="1" class="p"></a><div data-value="0.09">0,09 €</div>`;
+test("Globus: Preis kommt von der Produktseite, nie aus der (falschen) Liste", async () => {
+  assert.equal(globusUrls(gBox(1) + gBox(1) + gBox(2) + '<a href="https://produkte.globus.de/obst/">').length, 2);
+  assert.equal(globusLast('<input id="p-last"\n value="73"'), 73); assert.equal(globusLast(""), 1);
+  const ld = `<script type="application/ld+json">${JSON.stringify([{ "@type": "Product", name: "Broccoli, foliert", brand: { name: "keine Marke" }, offers: [{ price: 1.39, priceCurrency: "EUR" }] }])}</script>`;
+  const r = await directProduct("globus", "u", async () => ld + '<span class="price-unit-reference-content" data-x="a"> 0.5 kg (2,78 € / 1 kg)</span>');
+  assert.deepEqual([r.title, r.price], ["Broccoli, foliert, 500 g", "1,39 €"]);
+  assert.equal(await directProduct("globus", "u", async () => ld.replace("1.39", "0")), null); // Preis 0 = nicht im Sortiment
+  assert.deepEqual([packText("1.5 l (x)"), packText("0.09 l"), packText("6 St")], ["1,5 l", "90 ml", ""]);
+});
+test("ALDI-Sortimentsseiten: ohne Doppel- und Markenseiten, Nicht-Lebensmittel erkannt", () => {
+  const u = p => `<loc>https://www.aldi-nord.de/${p}</loc>`;
+  assert.deepEqual(aldiPages(u("sortiment/milchprodukte.html") + u("sortiment/milchprodukte.html") + u("sortiment/aldi-eigenmarken/x.html") + u("ratgeber/x.html")), ["https://www.aldi-nord.de/sortiment/milchprodukte.html"]);
+  assert.equal(aldiCategory("https://www.aldi-nord.de/sortiment/milchprodukte.html"), "Lebensmittel");
+  assert.equal(aldiCategory("https://www.aldi-nord.de/sortiment/haushalt/putzen.html"), "Haushalt & Reinigung");
+});
+test("Seitenlimit gilt; Ausfall eines Marktes stoppt den Rest nicht; Guthabenkarten sind keine Ware", async () => {
+  const seen = [], get = async u => { seen.push(u); return gBox(+(u.match(/p=(\d+)/)?.[1] || 1)) + '<input id="p-last" value="9"'; };
+  assert.equal((await globusAdressen({ get, delayMs: 0, log() {}, areas: [["frische-produkte", 3]] })).length, 3); assert.equal(seen.length, 3);
+  const page = next({ 1: item("1", { categoryIDs: [], currentPrice: { priceValue: 1.29 } }), 2: item("2", { name: "ALDI TALK 15 € Guthabenkarte", currentPrice: { priceValue: 15 } }) });
+  const r = await katalog({ delayMs: 0, log() {}, get: async u => { if (u.includes("lidl")) throw new Error("HTTP 403"); return u.includes("sitemap") ? "<loc>https://www.aldi-nord.de/sortiment/getraenke.html</loc>" : page; } });
+  assert.deepEqual(r.map(i => [i.storeId, i.price, i.cat]), [["aldi", "1,29 €", "Lebensmittel"]]);
+});
+test("Norma: „–,89“-Preise, statt-Preis und Startdatum", () => {
+  const page = "https://www.norma-online.de/de/angebote/ab-montag,-28.12.26/";
+  assert.deepEqual(normaPages('<a href="/de/angebote/ab-montag,-28.12.26/"><a href="/de/angebote/ab-montag,-28.12.26/thema-t-1/">'), [page]);
+  const box = (uvp, p) => `<article class="b463 produktBoxContainer" id="o"><a href="/de/angebote/x-i-1/"><img src="/ext/a.png"/><strong class="supplier">Haribo</strong><h3 class="produktBox-txt-headline">Fruchtgummi</h3>
+    <li class="produktBox-txt-inh">je 150 g</li><li class="produktBox-cont-wrapper-uvp">${uvp}</li><span aria-label="${p} Euro">&ndash;,89</span></article>`;
+  const [a] = normaItems(box("statt 1,19", "0,89"), page), [b] = normaItems(box("UVP &ndash;,99", "0,79"), page);
+  assert.deepEqual([a.title, a.price, a.oldPrice, a.oldPriceType, a.validFrom], ["Haribo Fruchtgummi, 150 g", 0.89, 1.19, null, "2026-12-28"]);
+  assert.deepEqual([b.oldPrice, b.oldPriceType], [0.99, "UVP"]);
+});
