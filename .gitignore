@@ -25,3 +25,4 @@ Thumbs.db
 
 # Heruntergeladener EDEKA-Handzettel: nicht veröffentlichen, nur ausgelesene Texte und Preise
 edeka-prospekt.pdf
+__pycache__/
