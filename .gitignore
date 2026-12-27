@@ -22,3 +22,6 @@ Thumbs.db
 # HINWEIS: markt-produkte.json und focosm-snippet.txt werden BEWUSST
 # committet (das sind die Ergebnis-Dateien, die die App/der Workflow nutzt).
 # Sie stehen daher NICHT in dieser Ignore-Liste.
+
+# Heruntergeladener EDEKA-Handzettel: nicht veröffentlichen, nur ausgelesene Texte und Preise
+edeka-prospekt.pdf

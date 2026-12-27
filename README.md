@@ -436,3 +436,7 @@ Die App fragt nach dem Standort und sucht daraus die nächste Filiale. Der Stand
 - `daten-pruefen.js` übernimmt nur gültige Dateien ins öffentliche Repo. Beschädigte oder stark geschrumpfte Dateien (unter 20 % der bisherigen Einträge) bleiben draußen, der letzte gute Stand bleibt online.
 - Jeder Lauf startet mit dem aktuellen Stand von `main`; bei Überschneidungen gelten die Daten des laufenden Laufs.
 - Nur neu veröffentlichen, ohne auszulesen: Actions → Run workflow → „nur die vorhandenen Daten neu veröffentlichen" anhaken.
+
+## EDEKA (Region Hessenring)
+
+`parse-edeka-flyer.py` liest einmal je Lauf den Handzettel, den EDEKA Hahner (Künzell) offen als PDF anbietet, und übernimmt daraus nur den Regionalprospekt der EDEKA Hessenring (Text und Preise, keine Bilder). Coupon-Preise stehen als `cardPrice` mit `cardLabel: "EDEKA Coupon"` am Angebot. `edeka-gebiet.json` beschreibt das Gebiet nach Landkreisen; an anderen Orten zeigt die App diese Preise nicht. Einzelne Kaufleute können abweichen (`preisRegional`). EDEKA Südwest (Südhessen) hat den PDF-Download abgeschaltet und wird nicht gelesen.

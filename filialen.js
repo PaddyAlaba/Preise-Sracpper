@@ -59,6 +59,7 @@ async function alleFilialen(get, vorher) {
     stand: new Date().toISOString().slice(0, 10),
     kaufland: { liste: require("./kaufland-filialen.json").map((f, n) => [...f, n]) },
     globus: { prospekt: "https://www.globus.de/{key}/aktuelles-prospekt.php", liste: Object.entries(GLOBUS_FILIALEN).map(([slug, [a, b, name]]) => [a, b, name, slug]) },
+    edeka: require("./edeka-gebiet.json"), // Region der EDEKA Hessenring; „-" = andere EDEKA-Region, dort gelten diese Angebote nicht
     ...(penny ? { penny } : {}),
   };
 }

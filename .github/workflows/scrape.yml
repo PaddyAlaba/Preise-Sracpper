@@ -109,7 +109,7 @@ jobs:
 
       - name: Python-Abhängigkeiten installieren (nur Müller-PDF)
         if: ${{ !inputs.nur_veroeffentlichen }}
-        run: pip install --break-system-packages pdfplumber requests
+        run: pip install --break-system-packages pdfplumber requests numpy scipy
         continue-on-error: true
 
       - name: Müller-Prospekt-PDF auswerten
@@ -135,6 +135,13 @@ jobs:
         continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung UND ungetestetes Layout – siehe README
         timeout-minutes: 10
 
+      # ── EDEKA Hessenring: Regionalprospekt als PDF (siehe Kopf von parse-edeka-flyer.py)
+      - name: EDEKA-Prospekt-PDF auswerten
+        if: ${{ !inputs.nur_veroeffentlichen }}
+        run: python3 parse-edeka-flyer.py
+        continue-on-error: true  # bei Fehlern bleibt die letzte gute Datei
+        timeout-minutes: 10
+
       - name: In FoCoSm-Format umwandeln
         if: ${{ !inputs.nur_veroeffentlichen }}
         run: node convert-to-focosm.js
@@ -145,7 +152,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add markt-produkte.json focosm-snippet.txt product-urls.json prospekt-angebote.json mueller-prospekt-angebote.json lidl-prospekt-angebote.json
-          for f in filialen.json kaufland-filialen-cache.json preisverlauf.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in edeka-prospekt-angebote.json filialen.json kaufland-filialen-cache.json preisverlauf.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           # Nur committen, wenn sich tatsächlich etwas geändert hat
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           # Sicherheitsnetz: falls zwischenzeitlich (z.B. durch eine manuelle
