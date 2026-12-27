@@ -4,6 +4,7 @@
  * wenn sich der Preis ändert; bis dahin gilt der letzte weiter. So bleibt die Datei klein.
  */
 const fs = require("node:fs");
+const { sicherSchreiben } = require("./schreiben.js");
 const { parseOfferPrice } = require("./preis.js");
 const MAX_PUNKTE = 100;
 const adresse = u => String(u).split(/[?#]/)[0];
@@ -23,9 +24,12 @@ function verlaufErgaenzen(alt, katalog) {
   return neu;
 }
 function verlaufSpeichern(katalog, datei = "preisverlauf.json") {
-  let alt = {}; try { alt = JSON.parse(fs.readFileSync(datei, "utf-8")); } catch { /* erster Lauf */ }
+  let alt = {};
+  if (fs.existsSync(datei)) try { alt = JSON.parse(fs.readFileSync(datei, "utf-8")); if (!alt || typeof alt !== "object" || Array.isArray(alt)) throw new Error("unerwarteter Inhalt"); } catch (e) {
+    console.log(`::warning::${datei} ist beschädigt (${e.message}) und bleibt unverändert. Bitte aus der Git-Historie wiederherstellen.`); return null; // nie mit leerer Historie überschreiben
+  }
   const neu = verlaufErgaenzen(alt, katalog);
-  fs.writeFileSync(datei, `{\n${Object.entries(neu).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(",\n")}\n}\n`, "utf-8");
+  sicherSchreiben(datei, `{\n${Object.entries(neu).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(",\n")}\n}\n`);
   return neu;
 }
 module.exports = { verlaufErgaenzen, verlaufSpeichern };

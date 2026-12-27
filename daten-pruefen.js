@@ -10,12 +10,13 @@ const liste = min => d => Array.isArray(d) && d.length >= min && d.filter(produk
 const DATEIEN = {
   "markt-produkte.json": liste(1), "prospekt-angebote.json": liste(1),
   "mueller-prospekt-angebote.json": Array.isArray, "lidl-prospekt-angebote.json": Array.isArray,
-  "filialen.json": d => ["kaufland", "globus"].every(k => d?.[k]?.liste?.length) && Object.values(d).every(m => !m?.liste || m.liste.every(f => Number.isFinite(f[0]) && Number.isFinite(f[1]))),
+  "filialen.json": d => ["kaufland", "globus"].every(k => d?.[k]?.liste?.length) && Object.values(d).every(m => !m?.liste || m.liste.every(f => Number.isFinite(f?.[0]) && Number.isFinite(f[1]))),
   "preisverlauf.json": d => !!d && typeof d === "object" && !Array.isArray(d) && Object.values(d).every(Array.isArray),
 };
 const SCHRUMPF = new Set(["markt-produkte.json", "prospekt-angebote.json", "preisverlauf.json"]);
 const lesen = f => { try { return JSON.parse(fs.readFileSync(f, "utf-8")); } catch { return undefined; } };
-const groesse = d => (Array.isArray(d) ? d.length : Object.keys(d || {}).length);
+// Verlauf: Preispunkte zählen, nicht Produkte. Sonst fiele eine verlorene Historie nicht auf
+const groesse = d => (Array.isArray(d) ? d.length : Object.values(d || {}).reduce((n, l) => n + (l?.length || 1), 0));
 
 /** null = in Ordnung, sonst der Grund für die Ablehnung */
 function mangel(name, neu, alt) {

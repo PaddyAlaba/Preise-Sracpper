@@ -35,10 +35,12 @@ function packAmount(text, base) {
 /** Verkaufspreis in Euro oder null, wenn er sich nicht sicher bestimmen lässt. */
 function parseOfferPrice(raw, title = "") {
   if (raw == null) return null;
-  if (typeof raw === "number") return raw > 0 ? raw : null;
+  if (typeof raw === "number") return raw > 0 && Number.isFinite(raw) ? raw : null;
   let s = String(raw).replace(/[\u00a0\u202f\s]+/g, " ").trim();
   if (!s) return null;
-  if (/versand|spare /i.test(s)) return null; // Versand-Werbung
+  if (/versand|spare /i.test(s) || /^[-–−]\s?\d/.test(s)) return null; // Versand-Werbung bzw. Abzug („-1,99 €")
+  s = s.replace(/(^|[^\d,.])[-–—]\s?,\s?(\d{2})(?!\d)/g, "$10,$2").replace(/(\d),\s?[-–—]{1,2}(?=\s|€|$)/g, "$1,00"); // „–,79 €", „2,– €"
+  if (new RegExp(`^€\\s*(?:${NUM})$`).test(s)) s = `${s.slice(1).trim()} €`; // „€ 1,99"
   s = s.replace(new RegExp(`niedrigster preis:?\\s*(?:${NUM})\\s*€\\*?`, "gi"), " ").trim(); // 30-Tage-Tiefstpreis
   s = s.replace(new RegExp(`\\+?\\s*(?:${NUM})\\s*€\\s*Pfand(?:\\s+(?:EINWEG|MEHRWEG))?`, "gi"), " ").trim();
   if (!s) return null;

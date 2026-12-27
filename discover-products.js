@@ -39,6 +39,7 @@
 
 const { chromium } = require("playwright");
 const fs = require("fs");
+const { sicherSchreiben } = require("./schreiben.js");
 const STORES = require("./stores.config.js");
 const { acceptCookieConsent } = require("./cookie-consent.js");
 
@@ -304,7 +305,7 @@ async function main() {
     return true;
   });
 
-  fs.writeFileSync("product-urls.json", JSON.stringify(deduped, null, 2), "utf-8");
+  sicherSchreiben("product-urls.json", JSON.stringify(deduped, null, 2));
   console.log(`\n✅ Fertig. ${deduped.length} eindeutige Produkt-URLs gefunden (${stats.pagesVisited} Seiten besucht) → product-urls.json`);
   console.log("   Als Nächstes: node scrape-markets.js (liest product-urls.json automatisch mit ein)");
 }

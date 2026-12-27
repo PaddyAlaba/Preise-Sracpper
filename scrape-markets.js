@@ -21,6 +21,7 @@
  */
 const fs = require("fs");
 const STORES = require("./stores.config.js");
+const { sicherSchreiben } = require("./schreiben.js");
 const { parseOfferPrice, euro } = require("./preis.js");
 const { katalog, globusAdressen } = require("./katalog.js");
 const { directProduct, productFromJsonLd, fullTitle } = require("./marktdaten.js");
@@ -140,7 +141,7 @@ async function main() {
   const urls = [...globus.map(url => ({ store: "globus", url })), ...readJson(CONFIG.urlFile).filter(p => !BY_CATALOG.has(p.store))];
   const batch = planBatch(urls, existing.filter(r => !BY_CATALOG.has(Object.keys(STORES).find(k => STORES[k].storeId === r.storeId))), CONFIG);
   console.log(`📋 ${urls.length} Adressen, ${existing.length} Produkte im Katalog, dieser Lauf: bis zu ${batch.length} (max. ${CONFIG.budgetMin} Min.)`);
-  const save = () => { const l = finalize(results); fs.writeFileSync(CONFIG.outFile, `[\n${l.map(x => JSON.stringify(x)).join(",\n")}\n]\n`, "utf-8"); return l; };
+  const save = () => { const l = finalize(results); sicherSchreiben(CONFIG.outFile, `[\n${l.map(x => JSON.stringify(x)).join(",\n")}\n]\n`); return l; };
 
   let browser = null, page = null;
   const getPage = async () => {

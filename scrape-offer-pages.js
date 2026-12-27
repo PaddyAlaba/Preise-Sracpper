@@ -32,6 +32,7 @@
 
 const { chromium } = require("playwright");
 const fs = require("fs");
+const { sicherSchreiben } = require("./schreiben.js");
 const STORES = require("./stores.config.js");
 const { acceptCookieConsent } = require("./cookie-consent.js");
 const { parseOfferPrice, euro } = require("./preis.js");
@@ -409,8 +410,8 @@ async function main() {
   const lies = f => { try { return JSON.parse(fs.readFileSync(f, "utf-8")); } catch { return null; } };
   const filialen = await alleFilialen(fetchHtml, lies("filialen.json")), kauflandCache = lies("kaufland-filialen-cache.json") || {};
   const direct = await directOffers({ previous: Array.isArray(previous) ? previous : [], kauflandFilialen: filialen.kaufland.liste, kauflandCache, pennyRegionen: filialen.penny?.regionen || [] });
-  fs.writeFileSync("filialen.json", JSON.stringify(filialen), "utf-8");
-  if (kauflandCache.at) fs.writeFileSync("kaufland-filialen-cache.json", JSON.stringify(kauflandCache), "utf-8");
+  sicherSchreiben("filialen.json", JSON.stringify(filialen));
+  if (kauflandCache.at) sicherSchreiben("kaufland-filialen-cache.json", JSON.stringify(kauflandCache));
   // Märkte, die direkt gelesen wurden, nicht noch einmal über den Browser (sonst doppelt)
   const have = new Set(direct.map(o => o.storeId));
   const browser = await chromium.launch({ headless: true });
@@ -434,7 +435,7 @@ async function main() {
   await browser.close();
 
   if (!allResults.length) { console.log("⚠️  Kein einziges Angebot gefunden – alte Datei bleibt bestehen."); return; }
-  fs.writeFileSync("prospekt-angebote.json", JSON.stringify(allResults, null, 2), "utf-8");
+  sicherSchreiben("prospekt-angebote.json", JSON.stringify(allResults, null, 2));
   console.log(`\n✅ Fertig. ${allResults.length} echte Prospekt-Angebot(e) gefunden → prospekt-angebote.json`);
 }
 
