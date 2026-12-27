@@ -189,11 +189,15 @@
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/einmal-handschuhe-1036292.html"
+    "url": "https://www.aldi-nord.de/produkt/fruehstuecksbackwaren-3515.html"
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/fruehstuecksbackwaren-3515.html"
+    "url": "https://www.aldi-nord.de/produkt/gyoza-dumplings-1023449.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/einmal-handschuhe-1036292.html"
   },
   {
     "store": "aldi",
@@ -201,11 +205,11 @@
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/brotaufstrich-6682.html"
+    "url": "https://www.aldi-nord.de/produkt/mediterrane-kaesecreme-1044893.html"
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/gyoza-dumplings-1023449.html"
+    "url": "https://www.aldi-nord.de/produkt/brotaufstrich-6682.html"
   },
   {
     "store": "aldi",
@@ -214,10 +218,6 @@
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/eierspaetzle-schupfnudeln-6697.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/mediterrane-kaesecreme-1044893.html"
   },
   {
     "store": "aldi",
@@ -253,14 +253,6 @@
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/cremiger-quark-genuss-5078.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/brioche-sandwich-1044207.html"
-  },
-  {
-    "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/franzoesische-schokobroetchen-9478.html"
   },
   {
@@ -285,6 +277,10 @@
   },
   {
     "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/cremiger-quark-genuss-5078.html"
+  },
+  {
+    "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/gnocchi-tagliatelle-4896.html"
   },
   {
@@ -294,6 +290,10 @@
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/rindersaftschinken-3823.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/backpulver-3121.html"
   },
   {
     "store": "aldi",
@@ -310,10 +310,6 @@
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/dauerwurst-6707.html"
-  },
-  {
-    "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/backpulver-3121.html"
   },
   {
     "store": "aldi",
@@ -342,6 +338,10 @@
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/weizen-baguettebroetchen-1720.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/brioche-sandwich-1044207.html"
   },
   {
     "store": "aldi",
@@ -437,15 +437,15 @@
   },
   {
     "store": "aldi",
-    "url": "https://www.aldi-nord.de/produkt/delice-pralinen-70prozent-cacao-1043055.html"
-  },
-  {
-    "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/raumduft-1034717.html"
   },
   {
     "store": "aldi",
     "url": "https://www.aldi-nord.de/produkt/lil-rouge-pomegranate-1043732.html"
+  },
+  {
+    "store": "aldi",
+    "url": "https://www.aldi-nord.de/produkt/delice-pralinen-70prozent-cacao-1043055.html"
   },
   {
     "store": "aldi",
@@ -3173,10 +3173,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-steckenpferd-mit-sound/p/4068134215994"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-isana-cremedusche-ube-lavender-dream/p/4068134244871"
   },
   {
@@ -3246,6 +3242,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-kinder-zahnarztset/p/4068134216021"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-koro-protein-bar-vanilla-cookie-dough-style/p/4255582819656"
   },
   {
     "store": "rossmann",
@@ -3441,10 +3441,6 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-koro-protein-bar-vanilla-cookie-dough-style/p/4255582819656"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-ganze-himbeeren-in-zartbitterschokolade/p/4068134229823"
   },
   {
@@ -3510,10 +3506,6 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-sensorik-bausteine-diamanten/p/4068134208767"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-essig--und-oelsprueher/p/4068134206794"
   },
   {
     "store": "rossmann",
@@ -3649,15 +3641,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-festive-duo-geschenkset/p/4255912907824"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-enerbio-ganze-himbeeren-in-weisser-schokolade-mit-beerengeschmack/p/4068134229816"
   },
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/lebensmittel-koro-crispy-protein-bar-salted-caramel-style/p/4255582819953"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/make-up-doonails-soft-gel-press-ons-festive-duo-geschenkset/p/4255912907824"
   },
   {
     "store": "rossmann",
@@ -3681,11 +3673,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-koro-protein-bar-deluxe-vegan-peanut/p/4255582814163"
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-edelstahl-salz--u-pfeffermuehle/p/4068134206787"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-edelstahl-salz--u-pfeffermuehle/p/4068134206787"
+    "url": "https://www.rossmann.de/de/lebensmittel-koro-protein-bar-deluxe-vegan-peanut/p/4255582814163"
   },
   {
     "store": "rossmann",
@@ -3697,11 +3689,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-gillette-venus-rasierklinge-winter-glow-comfort-glide-3-stk/p/8006530526524"
+    "url": "https://www.rossmann.de/de/lebensmittel-koro-protein-pop-chips-mit-sour-cream/p/4260654787757"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-koro-protein-pop-chips-mit-sour-cream/p/4260654787757"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-gillette-venus-rasierklinge-winter-glow-comfort-glide-3-stk/p/8006530526524"
   },
   {
     "store": "rossmann",
@@ -3733,11 +3725,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-elektrische-warmhalteplatte/p/4068134206657"
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-kuckucksuhr-gruen/p/4068134213310"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-kuckucksuhr-gruen/p/4068134213310"
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-elektrische-warmhalteplatte/p/4068134206657"
   },
   {
     "store": "rossmann",
@@ -3765,19 +3757,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-koro-soja-protein-crispies-60--protein/p/4255582816228"
-  },
-  {
-    "store": "rossmann",
     "url": "https://www.rossmann.de/de/haushalt-alouette-feuchtes-toilettenpapier-deluxe-bio-mandeloel-maxi-pack/p/4068134256003"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/lebensmittel-3bears-overnight-oats-haselnuss-kakao/p/4260462987547"
-  },
-  {
-    "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-funk-wetterstation-schwarz/p/4068134213211"
   },
   {
     "store": "rossmann",
@@ -3785,7 +3765,15 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-always-ultimate-night-max-protection-binde-mit-fluegeln-monatspaket-5-stueck/p/8700216907538"
+    "url": "https://www.rossmann.de/de/lebensmittel-3bears-overnight-oats-haselnuss-kakao/p/4260462987547"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-koro-soja-protein-crispies-60--protein/p/4255582816228"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-ideenwelt-funk-wetterstation-schwarz/p/4068134213211"
   },
   {
     "store": "rossmann",
@@ -3793,7 +3781,7 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/haushalt-mysoda-glassy-latte-inkl-co2-zylinder-und-1l-wasserflasche/p/6430052007858"
+    "url": "https://www.rossmann.de/de/pflege-und-duft-always-ultimate-night-max-protection-binde-mit-fluegeln-monatspaket-5-stueck/p/8700216907538"
   },
   {
     "store": "rossmann",
@@ -3802,6 +3790,10 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-isana-bodylotion-hydration/p/4068134241412"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/haushalt-mysoda-glassy-latte-inkl-co2-zylinder-und-1l-wasserflasche/p/6430052007858"
   },
   {
     "store": "rossmann",
@@ -3814,6 +3806,14 @@
   {
     "store": "rossmann",
     "url": "https://www.rossmann.de/de/pflege-und-duft-dr-althea-345-relief-cream/p/8809447256429"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/lebensmittel-koro-bio-energy-ball-salted-pistachio/p/4260654789898"
+  },
+  {
+    "store": "rossmann",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-bio-fruechte-getreideriegel-pflaume-banane/p/4068134245397"
   },
   {
     "store": "rossmann",
@@ -3933,11 +3933,11 @@
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-neonail-uv-nagellack-top---top-glow-gold-flakes/p/5907052819541"
+    "url": "https://www.rossmann.de/de/make-up-nyx-professional-makeup-soft-matte-lip-cream-61-montreal/p/0800897156077"
   },
   {
     "store": "rossmann",
-    "url": "https://www.rossmann.de/de/make-up-nyx-professional-makeup-soft-matte-lip-cream-61-montreal/p/0800897156077"
+    "url": "https://www.rossmann.de/de/make-up-neonail-uv-nagellack-top---top-glow-gold-flakes/p/5907052819541"
   },
   {
     "store": "rossmann",
@@ -4361,6 +4361,10 @@
   },
   {
     "store": "lidl",
+    "url": "https://www.lidl.de/p/parkside-performance-20-v-akku-kombihammer-ppakh-20-li-a1-ohne-akku-ohne-ladegeraet/p100405657"
+  },
+  {
+    "store": "lidl",
     "url": "https://www.lidl.de/p/parkside-performance-12-v-akku-bohrschrauber-starterset-pbspa-12-e4-mit-akkus-und-ladegeraet/p100395732"
   },
   {
@@ -4378,10 +4382,6 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/parkside-performance-herren-arbeitsbundhose-mit-cordura-knieverstaerkung/p100370146?selectedAttr=P_FARBE%7Cgrau"
-  },
-  {
-    "store": "lidl",
-    "url": "https://www.lidl.de/p/parkside-performance-20-v-akku-kombihammer-ppakh-20-li-a1-ohne-akku-ohne-ladegeraet/p100405657"
   },
   {
     "store": "lidl",
@@ -4466,6 +4466,10 @@
   {
     "store": "lidl",
     "url": "https://www.lidl.de/p/parkside-performance-schwerlast-arbeitsbock/p100395759"
+  },
+  {
+    "store": "lidl",
+    "url": "https://www.lidl.de/p/parkside-performance-herren-softshellweste/p100409955?selectedAttr=P_FARBE%7Cgelb"
   },
   {
     "store": "lidl",
