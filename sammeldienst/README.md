@@ -10,6 +10,6 @@ Nimmt einzelne, anonyme Preise von Nutzern an, die das Teilen in FoCoSm eingesch
 
 **Oder am PC** (Node.js ab 22.19): in diesem Ordner `node freischalten.mjs`.
 
-Die Adresse gehört danach an zwei Stellen: GitHub → Settings → Secrets and variables → Actions → Variables → `SAMMEL_URL` und App → `SHARE_URL` in `src/sharePrices.js`.
+**Läuft unter** https://preise-sracpper.focosm-app.workers.dev. Eine andere Adresse gehört an zwei Stellen: `.github/workflows/scrape.yml` (`SAMMEL_URL`) und in der App in `.env.production` und `.env.development` (`VITE_SHARE_URL`).
 
 Bevor andere Nutzer mitmachen: Datenschutzerklärung bereitstellen.

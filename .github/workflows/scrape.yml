@@ -112,13 +112,13 @@ jobs:
         continue-on-error: true  # bei Fehlern bleibt die letzte gute Datei
         timeout-minutes: 10
 
-      # ── Anonyme Preise der Nutzer vom Sammeldienst (Ordner sammeldienst/). Ohne die Repository-Variable SAMMEL_URL passiert nichts
+      # ── Anonyme Preise der Nutzer vom Sammeldienst (Ordner sammeldienst/). Andere Adresse: Repository-Variable SAMMEL_URL
       - name: Preise der Nutzer holen
         if: ${{ !inputs.nur_veroeffentlichen }}
         id: nutzer
         run: node nutzer-preise.js
         env:
-          SAMMEL_URL: ${{ vars.SAMMEL_URL }}
+          SAMMEL_URL: ${{ vars.SAMMEL_URL || 'https://preise-sracpper.focosm-app.workers.dev' }}
         continue-on-error: true  # bei Fehlern bleibt die letzte gute Datei
         timeout-minutes: 3
 

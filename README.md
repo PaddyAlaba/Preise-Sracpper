@@ -453,4 +453,4 @@ Seit 28.12.2026 entfallen die PDF-Schritte für Müller (Seite sperrt den Abruf)
 
 ## Preise der Nutzer
 
-`nutzer-preise.js` holt anonyme Preise vom Sammeldienst (siehe `sammeldienst/README.md`). Solange die Variable `SAMMEL_URL` fehlt, passiert nichts.
+`nutzer-preise.js` holt anonyme Preise vom Sammeldienst (siehe `sammeldienst/README.md`).
