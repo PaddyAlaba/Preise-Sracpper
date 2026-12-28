@@ -13,7 +13,7 @@ ZIEL, TAGE = "open-preise.json", 180
 # „Netto" ohne Zusatz ist die dänische Kette mit eigenem Sortiment und zählt deshalb nicht
 KETTEN = [("rewe", "REWE", r"^rewe\b(?!.*to go)"), ("edeka", "EDEKA", r"^(edeka|e[- ]center)\b"), ("netto", "Netto", r"^netto (marken|city)"), ("kaufland", "Kaufland", r"^kaufland\b"), ("penny", "PENNY", r"^penny\b"),
           ("marktkauf", "Marktkauf", r"^marktkauf\b"), ("nahkauf", "nahkauf", r"^nahkauf\b"), ("mueller", "Müller", r"^müller$"), ("norma", "Norma", r"^norma\b"), ("famila", "famila", r"^famila\b")]
-SPALTEN = ["id", "type", "product_code", "product_name", "price", "price_is_discounted", "price_per", "currency", "date", "duplicate_of", "location_id", "location_type", "location_osm_name", "location_osm_brand", "location_osm_address_country_code",
+SPALTEN = ["id", "type", "product_code", "product_name", "price", "price_is_discounted", "price_per", "currency", "date", "duplicate_of", "location_id", "location_type", "location_osm_name", "location_osm_brand", "location_osm_address_country_code", "location_osm_address_postcode",
            "product_product_name", "product_brands", "product_product_quantity", "product_product_quantity_unit", "product_quantity"]
 
 def kette(z):
@@ -38,13 +38,13 @@ def auswahl(zeilen, heute):
         d, p = str(z["date"] or "")[:10], float(z["price"] or 0)
         if z["price_is_discounted"] or z["price_per"] == "KILOGRAM" or not ab <= d <= heute.isoformat() or not .05 <= p <= 200: continue
         alle.setdefault(z["product_code"], []).append(p); k = kette(z)
-        if k: gruppen.setdefault((k, z["product_code"]), []).append((d, z["id"], p, z))
+        if k: gruppen.setdefault((k, z["product_code"], (z["location_osm_address_postcode"] or "")[:2]), []).append((d, z["id"], p, z))
     out = []
-    for ((sid, store), ean), L in gruppen.items():
+    for ((sid, store), ean, _), L in gruppen.items():
         d, _, p, z = max(L, key=lambda x: x[:2]); n = name(z); mitte = statistics.median(alle[ean])
         if not n or not mitte / 2.5 <= p <= mitte * 2.5: continue   # Ausreißer: Mehrfachpackung oder Tippfehler
-        out.append(dict(store=store, storeId=sid, title=n, price=f"{p:.2f} €".replace(".", ","), scrapedAt=f"{d}T12:00:00.000Z", ean=ean, url=f"https://prices.openfoodfacts.org/products/{ean}", maerkte=len({x[3]["location_id"] for x in L})))
-    return sorted(out, key=lambda o: (o["storeId"], o["title"].lower(), o["ean"]))
+        out.append(dict(store=store, storeId=sid, title=n, price=f"{p:.2f} €".replace(".", ","), scrapedAt=f"{d}T12:00:00.000Z", plz=z["location_osm_address_postcode"] if re.fullmatch(r"\d{5}", z["location_osm_address_postcode"] or "") else None, ean=ean, url=f"https://prices.openfoodfacts.org/products/{ean}", maerkte=len({x[3]["location_id"] for x in L})))
+    return sorted(out, key=lambda o: (o["storeId"], o["title"].lower(), o["ean"], o["plz"] or ""))   # je Produkt und PLZ-Region (erste zwei Ziffern) der neueste
 def main():
     import pyarrow.parquet as pq
     pfad = sys.argv[1] if len(sys.argv) > 1 else "open-prices.parquet"

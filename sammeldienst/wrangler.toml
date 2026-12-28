@@ -1,0 +1,16 @@
+name = "focosm-preise"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# Keine Protokolle: Der Dienst soll nichts über einzelne Anfragen aufheben
+[observability]
+enabled = false
+
+# Nummer aus „npx wrangler d1 create focosm-preise" eintragen
+[[d1_databases]]
+binding = "DB"
+database_name = "focosm-preise"
+database_id = "HIER-EINTRAGEN"
+
+[triggers]
+crons = ["23 3 * * *"]   # täglich alte Preise löschen

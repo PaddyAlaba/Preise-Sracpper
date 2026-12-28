@@ -450,3 +450,7 @@ Seit 28.12.2026 entfallen die PDF-Schritte für Müller (Seite sperrt den Abruf)
 ## Normalpreise aus Open Prices
 
 `open-prices.py` lädt täglich den offenen Export von [Open Prices](https://prices.openfoodfacts.org) (kein Schlüssel nötig) und schreibt `open-preise.json`: Normalpreise der letzten 180 Tage für REWE, EDEKA, Netto, Kaufland, PENNY und kleinere Ketten. Die Preise stammen aus Bons und Preisschildern von Freiwilligen in Märkten irgendwo in Deutschland. Lizenz: ODbL 1.0, siehe `OPEN-PREISE-LIZENZ.md`.
+
+## Preise der Nutzer
+
+`nutzer-preise.js` holt anonyme Preise vom Sammeldienst (siehe `sammeldienst/README.md`). Solange die Variable `SAMMEL_URL` fehlt, passiert nichts.

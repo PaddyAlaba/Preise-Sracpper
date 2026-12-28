@@ -112,6 +112,16 @@ jobs:
         continue-on-error: true  # bei Fehlern bleibt die letzte gute Datei
         timeout-minutes: 10
 
+      # ── Anonyme Preise der Nutzer vom Sammeldienst (Ordner sammeldienst/). Ohne die Repository-Variable SAMMEL_URL passiert nichts
+      - name: Preise der Nutzer holen
+        if: ${{ !inputs.nur_veroeffentlichen }}
+        id: nutzer
+        run: node nutzer-preise.js
+        env:
+          SAMMEL_URL: ${{ vars.SAMMEL_URL }}
+        continue-on-error: true  # bei Fehlern bleibt die letzte gute Datei
+        timeout-minutes: 3
+
       - name: In FoCoSm-Format umwandeln
         if: ${{ !inputs.nur_veroeffentlichen }}
         run: node convert-to-focosm.js
@@ -122,7 +132,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add markt-produkte.json focosm-snippet.txt product-urls.json prospekt-angebote.json mueller-prospekt-angebote.json lidl-prospekt-angebote.json
-          for f in open-preise.json edeka-prospekt-angebote.json filialen.json kaufland-filialen-cache.json preisverlauf.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in nutzer-preise.json open-preise.json edeka-prospekt-angebote.json filialen.json kaufland-filialen-cache.json preisverlauf.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           # Nur committen, wenn sich tatsächlich etwas geändert hat
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           # Sicherheitsnetz: falls zwischenzeitlich (z.B. durch eine manuelle
@@ -186,5 +196,5 @@ jobs:
       - name: Bericht
         if: ${{ !cancelled() && !inputs.nur_veroeffentlichen }}
         env:
-          SCHRITTE: '{"Produktadressen":"${{ steps.adressen.outcome }}","Produktkatalog":"${{ steps.katalog.outcome }}","Prospekt-Angebote":"${{ steps.angebote.outcome }}","EDEKA-Prospekt":"${{ steps.edeka.outcome }}","Open Prices":"${{ steps.offen.outcome }}","Veröffentlichung":"${{ steps.oeffentlich.outcome }}"}'
+          SCHRITTE: '{"Produktadressen":"${{ steps.adressen.outcome }}","Produktkatalog":"${{ steps.katalog.outcome }}","Prospekt-Angebote":"${{ steps.angebote.outcome }}","EDEKA-Prospekt":"${{ steps.edeka.outcome }}","Open Prices":"${{ steps.offen.outcome }}","Preise der Nutzer":"${{ steps.nutzer.outcome }}","Veröffentlichung":"${{ steps.oeffentlich.outcome }}"}'
         run: node bericht.js
