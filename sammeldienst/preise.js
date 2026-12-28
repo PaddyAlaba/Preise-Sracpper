@@ -69,6 +69,7 @@ export default {
         return antwort(200, { ok: true });
       }
       if (req.method === "GET" && url.pathname === "/v1/export") return antwort(200, zusammenfassen((await env.DB.prepare("SELECT markt, plz, artikel, name, kg, monat, cent, n FROM preise").all()).results));
+      if (req.method === "GET" && url.pathname === "/") return antwort(200, { dienst: "FoCoSm-Preise", gespeichert: "Markt, PLZ des Marktes, Artikel, Preis, Monat", geloescht: `nach ${MONATE} Monaten` });
       return antwort(404, { fehler: "unbekannt" });
     } catch { return antwort(500, { fehler: "Fehler im Dienst" }); } // keine Einzelheiten nach außen und keine Eingaben ins Protokoll
   },

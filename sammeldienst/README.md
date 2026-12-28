@@ -6,7 +6,7 @@ Nimmt einzelne, anonyme Preise von Nutzern an, die das Teilen in FoCoSm eingesch
 
 ## Freischalten (einmalig)
 
-**Im Browser, auch am Handy:** dash.cloudflare.com → Workers & Pages → Create application → GitHub → dieses Projekt wählen. Name `focosm-preise`, Deploy command `npx wrangler deploy`. Datenbank (in der EU) und Tabellen entstehen von selbst.
+**Im Browser, auch am Handy:** dash.cloudflare.com → Workers & Pages → Create application → GitHub → dieses Projekt wählen. Name `preise-sracpper`, Deploy command `npx wrangler deploy`. Datenbank (in der EU) und Tabellen entstehen von selbst.
 
 **Oder am PC** (Node.js ab 22.19): in diesem Ordner `node freischalten.mjs`.
 
