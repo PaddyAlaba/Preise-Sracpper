@@ -180,7 +180,7 @@ eingetragenen Produkte über alle Märkte hinweg.
 In `.github/workflows/scrape.yml`:
 ```yaml
 schedule:
-  - cron: "0 5 * * *"   # täglich 5:00 Uhr UTC
+  - cron: "17 0 * * *"  # täglich 0:17 Uhr UTC (GitHub startet oft Stunden später)
 ```
 Mit https://crontab.guru kannst du dir jeden Cron-Ausdruck verständlich
 anzeigen lassen.
@@ -370,7 +370,7 @@ eingetragenen Produkte über alle Märkte hinweg.
 In `.github/workflows/scrape.yml`:
 ```yaml
 schedule:
-  - cron: "0 5 * * *"   # täglich 5:00 Uhr UTC
+  - cron: "17 0 * * *"  # täglich 0:17 Uhr UTC (GitHub startet oft Stunden später)
 ```
 Mit https://crontab.guru kannst du dir jeden Cron-Ausdruck verständlich
 anzeigen lassen.
@@ -440,3 +440,9 @@ Die App fragt nach dem Standort und sucht daraus die nächste Filiale. Der Stand
 ## EDEKA (Region Hessenring)
 
 `parse-edeka-flyer.py` liest einmal je Lauf den Handzettel, den EDEKA Hahner (Künzell) offen als PDF anbietet, und übernimmt daraus nur den Regionalprospekt der EDEKA Hessenring (Text und Preise, keine Bilder). Coupon-Preise stehen als `cardPrice` mit `cardLabel: "EDEKA Coupon"` am Angebot. `edeka-gebiet.json` beschreibt das Gebiet nach Landkreisen; an anderen Orten zeigt die App diese Preise nicht. Einzelne Kaufleute können abweichen (`preisRegional`). EDEKA Südwest (Südhessen) hat den PDF-Download abgeschaltet und wird nicht gelesen.
+
+## Bericht am Ende jedes Laufs
+
+`bericht.js` prüft, ob jeder Markt frische Daten hat, und schreibt eine Tabelle auf die Seite des Laufs. Scheitert ein Schritt oder liefert ein Markt nichts, wird der Lauf rot; gute Daten sind dann trotzdem veröffentlicht. Fällt ein Markt aus, bleiben seine noch gültigen Angebote bis zu 7 Tage stehen.
+
+Seit 28.12.2026 entfallen die PDF-Schritte für Müller (Seite sperrt den Abruf) und LIDL (Download im Prospekt abgeschaltet, `enableDownload: false`). Ältere Abschnitte dazu weiter oben sind überholt. LIDL-Angebote kommen weiter von den Aktionsseiten auf lidl.de.

@@ -45,46 +45,9 @@ const { alleFilialen } = require("./filialen.js");
 // Startseiten – hier noch einmal explizit als "das ist eine Angebotsseite"
 // gekennzeichnet.
 const OFFER_PAGES = [
-  // ALDI Nord und LIDL stehen hier nicht: Sie werden ohne Browser direkt aus den
-  // mitgelieferten Daten gelesen (marktdaten.js). Die alte LIDL-Adresse
-  // ".../aktuelle-angebote/s10006803" gibt es nicht mehr (HTTP 404, 27.12.2026).
+  // Nur noch, was über den Browser wirklich Angebote liefert; alle übrigen Märkte liest marktdaten.js direkt.
+  // Gesperrte Seiten (REWE, Netto, Marktkauf, nahkauf, famila, Müller, EDEKA24) werden seit 28.12.2026 nicht mehr angefragt.
   { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/angebote" },
-  { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" },
-  { store: "mueller",   url: "https://www.mueller.de/prospekte/" }, // ✅ verifiziert (27.07.2026): echte strukturierte Preise (UVP + aktueller Preis), NICHT /angebote/
-  { store: "rewe",      url: "https://www.rewe.de/angebote/" },
-  { store: "dm",        url: "https://www.dm.de/ausverkauf" }, // ✅ Recherche (28.07.2026): dm hat KEINE klassischen Wochenangebote (Dauerpreisgarantie), reguläre Rabatte laufen über "Ausverkauf"
-  { store: "netto",     url: "https://www.netto-online.de/angebote/c-N07" }, // ✅ Recherche (28.07.2026): präzisere, echte Angebots-Kategorieseite
-  // NORMA nutzt KEINE benannten Filial-Adressen (anders als GLOBUS), sondern
-  // eine Postleitzahl-/Koordinaten-Suche. Da eine Vollerfassung aller 1.450+
-  // Filialen unrealistisch wäre (siehe README), wird stattdessen eine
-  // regionale Stichprobe über mehrere PLZ abgedeckt. WICHTIG: Norma hat laut
-  // Recherche (28.07.2026) KEINE Filialen in Hamburg, Bremen und großen
-  // Teilen von Niedersachsen/Westfalen/Hessen – diese Regionen daher bewusst
-  // ausgelassen, Schwerpunkt liegt auf Bayern/Baden-Württemberg/Sachsen/
-  // Thüringen/Saarland, wo Norma tatsächlich vertreten ist.
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "90411" }, // Nürnberg (Stammsitz-Region)
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "80331" }, // München
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "70173" }, // Stuttgart
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "01067" }, // Dresden
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "04103" }, // Leipzig
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "99084" }, // Erfurt
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "93047" }, // Regensburg
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "97070" }, // Würzburg
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "09111" }, // Chemnitz
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "85049" }, // Ingolstadt
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "79098" }, // Freiburg
-  { store: "norma", url: "https://www.norma-online.de/de/angebote/", plz: "66111" }, // Saarbrücken
-  { store: "famila",    url: "https://www.famila.de/angebote/" },
-  { store: "marktkauf", url: "https://www.marktkauf.de/angebote/" },
-  { store: "nahkauf",   url: "https://www.nahkauf.de/angebote/" },
-  { store: "kaufland",  url: "https://filiale.kaufland.de/angebote/uebersicht.html" }, // ✅ verifiziert (25.07.2026): echte Angebotsseite
-  { store: "aldi_s",    url: "https://www.aldi-sued.de/" }, // ✅ verifiziert (25.07.2026): Startseite zeigt bereits Produkte mit "Spare X%"-Kennzeichnung + durchgestrichenem alten Preis direkt im Text
-  // "penny" bewusst NICHT enthalten: shop.penny.de verbietet automatisierten
-  // Zugriff über robots.txt (bestätigt 25.07.2026) – wird respektiert.
-  // GLOBUS bewusst NICHT enthalten: Das Prospekt jeder Markthalle liegt auf ofbt.globus.de, und deren
-  // robots.txt schließt Automaten aus. Die frühere Abfrage der Filialseiten fand deshalb nichts; Treffer gab es
-  // nur auf Seiten ohne eigenen Markt (Essen, Chemnitz …). Die App verlinkt stattdessen das Prospekt der
-  // nächsten Markthalle (filialen.json), Normalpreise kommen aus dem Katalog.
 ];
 
 const DELAY_MS = 3000;
@@ -434,12 +397,21 @@ async function main() {
 
   await browser.close();
 
+  allResults.push(...uebrigeAlte(Array.isArray(previous) ? previous : [], allResults, new Date().toISOString().slice(0, 10)));
   if (!allResults.length) { console.log("⚠️  Kein einziges Angebot gefunden – alte Datei bleibt bestehen."); return; }
   sicherSchreiben("prospekt-angebote.json", JSON.stringify(allResults, null, 2));
   console.log(`\n✅ Fertig. ${allResults.length} echte Prospekt-Angebot(e) gefunden → prospekt-angebote.json`);
 }
 
-module.exports = { resolveTilePrices };
+/** Fällt ein Markt heute ganz aus, bleiben seine noch gültigen Angebote vom letzten Lauf stehen (ohne Enddatum höchstens 7 Tage). */
+function uebrigeAlte(alt, neu, heute, log = console.log) {
+  const da = new Set(neu.map(o => o.storeId)), grenze = new Date(Date.parse(heute) - 7 * 864e5).toISOString().slice(0, 10);
+  const rest = alt.filter(o => o?.storeId && !da.has(o.storeId) && String(o.scrapedAt || "").slice(0, 10) >= grenze && (!o.validUntil || o.validUntil >= heute));
+  for (const id of new Set(rest.map(o => o.storeId))) log(`⚠️  [${id}] heute nichts gelesen: ${rest.filter(o => o.storeId === id).length} noch gültige Angebote vom letzten Lauf behalten`);
+  return rest;
+}
+
+module.exports = { resolveTilePrices, uebrigeAlte };
 if (require.main === module) main().catch(err => {
   console.error("Unerwarteter Fehler:", err);
   process.exit(1);

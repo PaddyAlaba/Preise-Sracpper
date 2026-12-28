@@ -45,27 +45,18 @@ const { acceptCookieConsent } = require("./cookie-consent.js");
 
 // ── Startseite(n) eintragen – z.B. eine oberste Übersichtsseite ──
 const START_PAGES = [
-  { store: "aldi",      url: "https://www.aldi-nord.de/sortiment.html" },          // ✅ bestätigt funktionierend
+  // Nur Seiten, die Adressen liefern. ALDI Nord, Globus und dm kommen vollständig aus katalog.js bzw. den Sitemaps;
+  // Kaufland und Norma aus marktdaten.js. REWE, EDEKA24, Netto, Marktkauf, nahkauf, famila und Müller sperren den Abruf oder
+  // lieferten nie eine Adresse: seit 28.12.2026 werden sie nicht mehr angefragt.
   { store: "aldi_s",    url: "https://www.aldi-sued.de/produkte/dauerhaft-guenstig/k/1588161425467260" }, // ✅ verifiziert erreichbar (25.07.2026); alte URL "/sortiment.html" lieferte 404
-  { store: "kaufland",  url: "https://filiale.kaufland.de/sortiment.html?intcid=Home+Marketplace_None_None_Assortment%3ANavi-Marktplatz" },
-  { store: "rewe",      url: "https://www.rewe.de/angebote/" },
-  { store: "dm",        url: "https://www.dm.de/ausverkauf" }, // ✅ dm hat keine klassischen Wochenangebote, siehe scrape-offer-pages.js
   { store: "rossmann",  url: "https://www.rossmann.de/de/angebote/m/neu-im-sortiment" },
-  { store: "edeka",     url: "https://www.edeka24.de/reduzierte-artikel/" }, // echter Online-Shop (EDEKA Südwest), nicht die dezentrale Hauptseite
-  { store: "netto",     url: "https://www.netto-online.de/angebote/c-N07" }, // ✅ präzisere, echte Angebots-Kategorieseite
   // Lebensmittel-Seiten von LIDL (27.12.2026 geprüft). Die alte Adresse ".../aktuelle-angebote/s10006803" gibt es nicht mehr.
   { store: "lidl",      url: "https://www.lidl.de/h/alkoholfreies/h10067585" },
   { store: "lidl",      url: "https://www.lidl.de/h/suesswaren-snacks/h10096205" },
   // "penny" bewusst entfernt: shop.penny.de verbietet automatisierten Zugriff
   // ausdrücklich über robots.txt (bestätigt 25.07.2026) – das respektieren wir.
-  { store: "norma",     url: "https://www.norma-online.de/de/angebote/" },
-  { store: "globus",    url: "https://www.globus.de/sortiment/index.php" }, // allgemeine Sortiments-Übersicht statt Wochenangebote
-  { store: "famila",    url: "https://www.famila.de/angebote/" },
-  { store: "marktkauf", url: "https://www.marktkauf.de/angebote/" },
-  { store: "nahkauf",   url: "https://www.nahkauf.de/angebote/" },
   // "denns" bewusst entfernt: bestätigt kein allgemeiner Online-Shop
   // vorhanden (siehe stores.config.js) – würde nur Zeit/Budget verschwenden.
-  { store: "mueller",   url: "https://www.mueller.de/prospekte/" }, // ✅ verifiziert (27.07.2026): echte strukturierte Preise, NICHT /angebote/
   // "real" bewusst ausgelassen: real.de existiert seit 2021 nicht mehr
   // eigenständig, sondern leitet zu kaufland.de weiter (siehe stores.config.js,
   // status "defunct") – wird bereits über den "kaufland"-Eintrag abgedeckt.

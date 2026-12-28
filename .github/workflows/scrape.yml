@@ -7,7 +7,7 @@
 # README.md, Abschnitt "In FoCoSm einbinden".
 #
 # WANN ES LÄUFT:
-#   - automatisch jeden Tag um 5:00 Uhr UTC (siehe "cron" unten)
+#   - automatisch jeden Tag ab 0:17 Uhr UTC (siehe "cron" unten)
 #   - zusätzlich jederzeit manuell über den "Run workflow"-Button im
 #     GitHub-Reiter "Actions" (wegen "workflow_dispatch")
 #
@@ -20,20 +20,9 @@ name: Markt-Preise auslesen (alle Ketten)
 
 on:
   schedule:
-    # Zurückgestellt auf den normalen Tagesrhythmus (war "alle 4 Stunden" als
-    # Provisorium für den allerersten Aufbau des Katalogs – das ist längst
-    # erledigt). WICHTIG: Mit den Erweiterungen vom 28.07.2026 (64 GLOBUS-
-    # Standorte, 12 NORMA-Postleitzahlen, zwei PDF-Pipelines) dauert ein
-    # Lauf inzwischen ca. 80-90 Minuten statt vorher ca. 15-20 Minuten. Bei
-    # 30 Läufen/Monat (täglich) wären das ca. 2.400-2.700 Minuten – das
-    # reißt das kostenlose Kontingent von 2.000 Minuten/Monat bei PRIVATEN
-    # Repositories (öffentliche Repos haben unbegrenzte Minuten!). Falls
-    # der Scraper weiterhin in einem privaten Repo läuft, entweder (a)
-    # noch seltener laufen lassen (z.B. jeden 2. Tag, siehe auskommentierte
-    # Zeile unten), oder (b) das Repository auf "öffentlich" stellen (dann
-    # spielt die Laufzeit keine Rolle mehr).
-    - cron: "0 5 * * *"      # täglich 5:00 Uhr UTC (6:00/7:00 Uhr deutscher Zeit) – ca. 2.400-2.700 Min./Monat
-    # - cron: "0 5 */2 * *"  # ← SPARSAMER: nur jeden 2. Tag, ca. 1.200-1.350 Min./Monat (sicher unter 2.000)
+    # GitHub startet geplante Läufe oft Stunden zu spät (im Dezember 2026: 5 bis 7 Stunden), vor allem zur vollen Stunde.
+    # Deshalb kurz nach Mitternacht und zu krummer Minute: Auch mit Verspätung sind die Preise morgens meist da.
+    - cron: "17 0 * * *"      # täglich 0:17 Uhr UTC (1:17/2:17 Uhr deutscher Zeit)
   workflow_dispatch:        # erlaubt manuellen Start über die GitHub-Oberfläche
     inputs:
       nur_veroeffentlichen:
@@ -77,67 +66,40 @@ jobs:
 
       - name: Produkt-URLs entdecken (Kategorieseiten durchsuchen)
         if: ${{ !inputs.nur_veroeffentlichen }}
+        id: adressen
         run: node discover-products.js
         continue-on-error: true  # falls keine Kategorieseiten konfiguriert sind, soll das den Lauf nicht abbrechen
         timeout-minutes: 28       # bei bis zu 150 Seiten braucht die Entdeckung deutlich mehr Zeit als vorher
 
       - name: Scraper ausführen
         if: ${{ !inputs.nur_veroeffentlichen }}
+        id: katalog
         run: node scrape-markets.js
+        continue-on-error: true  # der Bericht am Ende macht den Lauf rot; die übrigen Märkte sollen trotzdem aktuell werden
         timeout-minutes: 90       # realistische Kalkulation für 300 Produkte (siehe scrape-markets.js) – nicht der absolute Worst-Case
 
       - name: Echte Prospekt-Angebote von den Übersichtsseiten lesen
         if: ${{ !inputs.nur_veroeffentlichen }}
+        id: angebote
         run: node scrape-offer-pages.js
         continue-on-error: true  # neue, noch nicht final geschärfte Selektoren – soll den restlichen Lauf nicht abbrechen
         timeout-minutes: 110       # Kaufland (789 Filiallisten) und PENNY (44 Regionen) brauchen Zeit
 
-      # ── Müller-Sonderweg: Prospekt liegt als PDF vor, nicht als normale
-      # HTML-Seite (siehe README, Abschnitt "Müller-PDF-Prospekt"). Eigener,
-      # unabhängiger Pfad mit Python + pdfplumber statt Playwright/HTML.
-      - name: Müller-Prospekt-PDF-Adresse finden
+      - name: Python einrichten (für den EDEKA-Prospekt)
         if: ${{ !inputs.nur_veroeffentlichen }}
-        run: node find-mueller-pdf-url.js
-        continue-on-error: true
-        timeout-minutes: 5
-
-      - name: Python einrichten (nur für Müller-PDF-Auswertung)
-        if: ${{ !inputs.nur_veroeffentlichen }}
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
-      - name: Python-Abhängigkeiten installieren (nur Müller-PDF)
+      - name: Python-Pakete installieren (für den EDEKA-Prospekt)
         if: ${{ !inputs.nur_veroeffentlichen }}
         run: pip install --break-system-packages pdfplumber requests numpy scipy
         continue-on-error: true
 
-      - name: Müller-Prospekt-PDF auswerten
-        if: ${{ !inputs.nur_veroeffentlichen }}
-        run: python3 parse-mueller-flyer.py
-        continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung – siehe README
-        timeout-minutes: 10
-
-      # ── LIDL-Sonderweg: Blätterkatalog lädt intern eine echte PDF-Datei
-      # über eine Schwarz-Konzern-eigene API nach (Netzwerk-Anfrage an
-      # "endpoints.leaflets.schwarz", Feld "pdfUrl" in der Antwort) – vom
-      # Nutzer selbst im Browser-Inspektor gefunden. Python-Umgebung ist
-      # durch den Müller-Schritt oben schon eingerichtet.
-      - name: LIDL-Prospekt-PDF-Adresse finden (Netzwerk-Abhören)
-        if: ${{ !inputs.nur_veroeffentlichen }}
-        run: node find-schwarz-leaflet-pdf.js
-        continue-on-error: true
-        timeout-minutes: 5
-
-      - name: LIDL-Prospekt-PDF auswerten
-        if: ${{ !inputs.nur_veroeffentlichen }}
-        run: python3 parse-lidl-flyer.py
-        continue-on-error: true  # neue, noch nicht final geschärfte Kachel-Erkennung UND ungetestetes Layout – siehe README
-        timeout-minutes: 10
-
       # ── EDEKA Hessenring: Regionalprospekt als PDF (siehe Kopf von parse-edeka-flyer.py)
       - name: EDEKA-Prospekt-PDF auswerten
         if: ${{ !inputs.nur_veroeffentlichen }}
+        id: edeka
         run: python3 parse-edeka-flyer.py
         continue-on-error: true  # bei Fehlern bleibt die letzte gute Datei
         timeout-minutes: 10
@@ -187,7 +149,8 @@ jobs:
       #      Repository-Pfad ersetzen
       # ─────────────────────────────────────────────────────────────────
       - name: Ergebnis-Datei ins öffentliche Mini-Repo veröffentlichen
-        continue-on-error: true  # bricht den restlichen Lauf nicht ab, falls die Einrichtung noch fehlt/fehlerhaft ist
+        id: oeffentlich
+        continue-on-error: true  # der Bericht am Ende macht den Lauf rot
         env:
           PUBLIC_REPO_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN }}
         run: |
@@ -209,3 +172,10 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           git push
+
+      # Übersicht auf der Seite des Laufs; rot, wenn ein Schritt scheiterte oder ein Markt keine frischen Daten hat
+      - name: Bericht
+        if: ${{ !cancelled() && !inputs.nur_veroeffentlichen }}
+        env:
+          SCHRITTE: '{"Produktadressen":"${{ steps.adressen.outcome }}","Produktkatalog":"${{ steps.katalog.outcome }}","Prospekt-Angebote":"${{ steps.angebote.outcome }}","EDEKA-Prospekt":"${{ steps.edeka.outcome }}","Veröffentlichung":"${{ steps.oeffentlich.outcome }}"}'
+        run: node bericht.js
