@@ -51,11 +51,16 @@ export function zusammenfassen(zeilen) {
   return out.sort((a, b) => (a.markt + a.plz + a.name < b.markt + b.plz + b.name ? -1 : 1));
 }
 
+/** Tabellen beim ersten Aufruf anlegen, dann ist zum Einrichten kein weiterer Schritt nötig */
+const fertig = new WeakMap();
+const bereit = db => { if (!fertig.has(db)) fertig.set(db, (async () => { for (const s of SCHEMA) await db.prepare(s).run(); })().catch(e => { fertig.delete(db); throw e; })); return fertig.get(db); };
+
 export default {
   async fetch(req, env, _ctx, jetzt = new Date()) {
     const url = new URL(req.url);
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "POST, GET", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" } });
     try {
+      if (url.pathname.startsWith("/v1/")) await bereit(env.DB);
       if (req.method === "POST" && url.pathname === "/v1/preis") {
         const t = await req.text(); if (t.length > 600) return antwort(413, { fehler: "zu groß" }); let b; try { b = JSON.parse(t); } catch { return antwort(400, { fehler: "ungültig" }); }
         const p = pruefen(b, jetzt); if (!p) return antwort(400, { fehler: "ungültig" });
@@ -67,5 +72,5 @@ export default {
       return antwort(404, { fehler: "unbekannt" });
     } catch { return antwort(500, { fehler: "Fehler im Dienst" }); } // keine Einzelheiten nach außen und keine Eingaben ins Protokoll
   },
-  async scheduled(_e, env) { await aufraeumen(env.DB); },
+  async scheduled(_e, env) { await bereit(env.DB); await aufraeumen(env.DB); },
 };

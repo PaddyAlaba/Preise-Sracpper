@@ -6,15 +6,10 @@ Nimmt einzelne, anonyme Preise von Nutzern an, die das Teilen in FoCoSm eingesch
 
 ## Freischalten (einmalig)
 
-Voraussetzung: Konto bei Cloudflare und Node.js ab Version 22. In diesem Ordner:
+**Im Browser, auch am Handy:** dash.cloudflare.com → Workers & Pages → Create application → GitHub → dieses Projekt wählen. Name `focosm-preise`, Root directory `sammeldienst`, Deploy command `npx wrangler deploy`. Datenbank (in der EU) und Tabellen entstehen von selbst.
 
-```
-node freischalten.mjs
-```
+**Oder am PC** (Node.js ab 22.19): in diesem Ordner `node freischalten.mjs`.
 
-Der Browser öffnet sich zur Anmeldung, danach läuft alles von selbst: Datenbank in der EU anlegen, Dienst veröffentlichen, prüfen. Am Ende steht die Adresse da. Sie gehört an zwei Stellen:
-
-- GitHub: Settings → Secrets and variables → Actions → Variables → `SAMMEL_URL`
-- App: `SHARE_URL` in `src/sharePrices.js`
+Die Adresse gehört danach an zwei Stellen: GitHub → Settings → Secrets and variables → Actions → Variables → `SAMMEL_URL` und App → `SHARE_URL` in `src/sharePrices.js`.
 
 Bevor andere Nutzer mitmachen: Datenschutzerklärung bereitstellen.
