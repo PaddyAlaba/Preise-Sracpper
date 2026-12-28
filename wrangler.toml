@@ -1,0 +1,19 @@
+# Für die Einrichtung ohne „Root directory“. Gleicher Inhalt wie sammeldienst/wrangler.toml, nur mit Pfad
+name = "focosm-preise"
+main = "sammeldienst/worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+# Keine Protokolle: Der Dienst soll nichts über einzelne Anfragen aufheben
+[observability]
+enabled = false
+
+# Ohne Nummer legt Cloudflare die Datenbank beim ersten Veröffentlichen selbst an, fest in der EU
+[[d1_databases]]
+binding = "DB"
+database_name = "focosm-preise"
+jurisdiction = "eu"
+
+[triggers]
+crons = ["23 3 * * *"]   # täglich alte Preise löschen

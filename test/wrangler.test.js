@@ -1,0 +1,2 @@
+const test = require("node:test"), assert = require("node:assert/strict"), fs = require("node:fs"), path = require("node:path");
+test("beide Cloudflare-Einstellungen sind gleich, bis auf den Pfad", () => { const l = f => fs.readFileSync(path.join(__dirname, "..", f), "utf-8").split("\n").filter(z => z && !z.startsWith("#")); assert.deepEqual(l("wrangler.toml").map(z => z.replace("sammeldienst/", "")), l("sammeldienst/wrangler.toml")); });
