@@ -9,7 +9,7 @@ const produkt = x => x && typeof x === "object" && x.storeId && x.title && x.pri
 const liste = min => d => Array.isArray(d) && d.length >= min && d.filter(produkt).length >= d.length * 0.9;
 const DATEIEN = {
   "markt-produkte.json": liste(1), "prospekt-angebote.json": liste(1),
-  "mueller-prospekt-angebote.json": Array.isArray, "lidl-prospekt-angebote.json": Array.isArray, "edeka-prospekt-angebote.json": liste(1),
+  "mueller-prospekt-angebote.json": Array.isArray, "lidl-prospekt-angebote.json": Array.isArray, "edeka-prospekt-angebote.json": liste(1), "open-preise.json": liste(100),
   "filialen.json": d => ["kaufland", "globus"].every(k => d?.[k]?.liste?.length) && Object.values(d).every(m => !m?.liste || m.liste.every(f => Number.isFinite(f?.[0]) && Number.isFinite(f[1]))),
   "preisverlauf.json": d => !!d && typeof d === "object" && !Array.isArray(d) && Object.values(d).every(Array.isArray),
 };

@@ -446,3 +446,7 @@ Die App fragt nach dem Standort und sucht daraus die nächste Filiale. Der Stand
 `bericht.js` prüft, ob jeder Markt frische Daten hat, und schreibt eine Tabelle auf die Seite des Laufs. Scheitert ein Schritt oder liefert ein Markt nichts, wird der Lauf rot; gute Daten sind dann trotzdem veröffentlicht. Fällt ein Markt aus, bleiben seine noch gültigen Angebote bis zu 7 Tage stehen.
 
 Seit 28.12.2026 entfallen die PDF-Schritte für Müller (Seite sperrt den Abruf) und LIDL (Download im Prospekt abgeschaltet, `enableDownload: false`). Ältere Abschnitte dazu weiter oben sind überholt. LIDL-Angebote kommen weiter von den Aktionsseiten auf lidl.de.
+
+## Normalpreise aus Open Prices
+
+`open-prices.py` lädt täglich den offenen Export von [Open Prices](https://prices.openfoodfacts.org) (kein Schlüssel nötig) und schreibt `open-preise.json`: Normalpreise der letzten 180 Tage für REWE, EDEKA, Netto, Kaufland, PENNY und kleinere Ketten. Die Preise stammen aus Bons und Preisschildern von Freiwilligen in Märkten irgendwo in Deutschland. Lizenz: ODbL 1.0, siehe `OPEN-PREISE-LIZENZ.md`.

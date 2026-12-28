@@ -93,7 +93,7 @@ jobs:
 
       - name: Python-Pakete installieren (für den EDEKA-Prospekt)
         if: ${{ !inputs.nur_veroeffentlichen }}
-        run: pip install --break-system-packages pdfplumber requests numpy scipy
+        run: pip install --break-system-packages pdfplumber requests numpy scipy pyarrow
         continue-on-error: true
 
       # ── EDEKA Hessenring: Regionalprospekt als PDF (siehe Kopf von parse-edeka-flyer.py)
@@ -101,6 +101,14 @@ jobs:
         if: ${{ !inputs.nur_veroeffentlichen }}
         id: edeka
         run: python3 parse-edeka-flyer.py
+        continue-on-error: true  # bei Fehlern bleibt die letzte gute Datei
+        timeout-minutes: 10
+
+      # ── Normalpreise für REWE, Netto, EDEKA … aus dem offenen Tagesexport von Open Prices (ODbL, siehe Kopf von open-prices.py)
+      - name: Open Prices auswerten
+        if: ${{ !inputs.nur_veroeffentlichen }}
+        id: offen
+        run: python3 open-prices.py
         continue-on-error: true  # bei Fehlern bleibt die letzte gute Datei
         timeout-minutes: 10
 
@@ -114,7 +122,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add markt-produkte.json focosm-snippet.txt product-urls.json prospekt-angebote.json mueller-prospekt-angebote.json lidl-prospekt-angebote.json
-          for f in edeka-prospekt-angebote.json filialen.json kaufland-filialen-cache.json preisverlauf.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in open-preise.json edeka-prospekt-angebote.json filialen.json kaufland-filialen-cache.json preisverlauf.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           # Nur committen, wenn sich tatsächlich etwas geändert hat
           git diff --cached --quiet || git commit -m "Preise aktualisiert ($(date -u +%Y-%m-%d))"
           # Sicherheitsnetz: falls zwischenzeitlich (z.B. durch eine manuelle
@@ -166,6 +174,7 @@ jobs:
           PUBLIC_REPO="PaddyAlaba/focosm-preise-daten"
           git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/${PUBLIC_REPO}.git" public-mirror
           node daten-pruefen.js . public-mirror   # nur einwandfreie Dateien
+          cp OPEN-PREISE-LIZENZ.md public-mirror/   # Pflichtangabe der ODbL
           cd public-mirror
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -177,5 +186,5 @@ jobs:
       - name: Bericht
         if: ${{ !cancelled() && !inputs.nur_veroeffentlichen }}
         env:
-          SCHRITTE: '{"Produktadressen":"${{ steps.adressen.outcome }}","Produktkatalog":"${{ steps.katalog.outcome }}","Prospekt-Angebote":"${{ steps.angebote.outcome }}","EDEKA-Prospekt":"${{ steps.edeka.outcome }}","Veröffentlichung":"${{ steps.oeffentlich.outcome }}"}'
+          SCHRITTE: '{"Produktadressen":"${{ steps.adressen.outcome }}","Produktkatalog":"${{ steps.katalog.outcome }}","Prospekt-Angebote":"${{ steps.angebote.outcome }}","EDEKA-Prospekt":"${{ steps.edeka.outcome }}","Open Prices":"${{ steps.offen.outcome }}","Veröffentlichung":"${{ steps.oeffentlich.outcome }}"}'
         run: node bericht.js
